@@ -9,8 +9,8 @@
 | Accessed | 2026-12-14 |
 | Source type | News (executive interview) |
 | Independence | INDEPENDENT outlet, but the content relies mainly on the company's own account. |
-| Capture method | AI summary notes (Claude web fetch). **Not a verbatim copy of the page.** |
-| Suggested tier | T2 (partial). Upgrade to T1 by saving the full page text or PDF next to this file. |
+| Capture method | Full-text PDF saved by Alicia: `2026-02-12_MedCity_Goyal-deidentified-data.pdf` (VERBATIM). Notes checked against it on 2026-12-14. |
+| Tier | **T1**: full text in the repo |
 
 > **Verify before quoting.** The quotes and figures below come from an AI reading of the page. Open the URL and check each one word for word before using it in the case. Anything that doesn't match goes in `ai-usage-log.md` as a correction.
 
@@ -27,3 +27,6 @@
 
 ## Why it matters for the case
 Shows the privacy-versus-utility tradeoff from leadership's side. Pairs with the STAT article.
+
+## Verification against the PDF (2026-12-14)
+- ✅ Matches: 100 PB and 28 PB, Orchestrate, Safe Harbor, clean rooms, and all three Goyal quotes.

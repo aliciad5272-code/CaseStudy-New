@@ -115,3 +115,134 @@ Added: #13 MPR News, whistleblower lawsuit (2026-07-09), and #14 MPR News, "If y
 - Minimum-viable check: **still NOT MET** for a T1 protagonist source and a T1 financial source.
 - **Overall: still RED, but only because of the T1 gate.** Saving full-text PDFs of #1 (KFF) and #3 (Mayo 2025 results) should move the case to **YELLOW/GREEN: ready to write**, with Reliability rising as more sources get full text.
 - Caution: #13 and #14 report **allegations in pending litigation**. The case must attribute them ("a former employee alleges…") and include Mayo's denial.
+
+
+---
+
+# Update 2: after Alicia added full-text PDFs of #13 and #14 (2026-12-14)
+
+- T1: 2 (#13 and #14, both MPR News, INDEPENDENT). T2: 12. Total: 14.
+- Verification against the PDFs: all quotes in the notes matched. One description was corrected (SubSalt). Two issues **in the source itself** were found: a conflicting "September 2024" date, and different wording of the same lawsuit quote across the two MPR articles. Both are documented in the source notes.
+
+| Dimension | Score | Gate |
+|-----------|-------|------|
+| Depth | 3/5 | YELLOW |
+| Breadth | 4/5 | GREEN |
+| Reliability | 2/5 → **3/5** | YELLOW (the independent critical sources are now T1) |
+| Completeness | 4/5 | GREEN |
+
+- independent_share = 36%. No cap.
+- Minimum viable: T1 protagonist voice **NOT MET**; T1 financial **NOT MET**; 2+ news from different publications MET.
+- **Overall: RED, held only by the two minimum-viable items.** Next: save PDFs of the KFF Halamka interview (#1) to `sources/transcripts/` and the Mayo 2025 results (#3) to `sources/financial/`.
+
+---
+
+# Update 3: after Alicia added 11 more PDFs (2026-12-14, 5:30 PM ET)
+
+## Source Tier Breakdown
+| Tier | Count | Sources |
+|------|-------|---------|
+| T1 | 11 | #1 KFF (EDITED transcript), #2, #3, #4, #5, #8, #9, #12, #13, #14, #15 (new: Halamka blog) |
+| T2 | 4 | #6 STAT (paywall), #11 McKinsey (first page only), #7 Becker's and #10 Mayo Magazine (no PDF yet) |
+| **Total** | **15** | |
+
+## Verification results (Claude checked every quote and key figure in the notes against the PDFs)
+- All checkable quotes and figures matched, across 10 full-text sources.
+- **Not verifiable:** 5 STAT items and 4 McKinsey figures are not in the PDFs, because of a paywall or first-page-only capture. They are marked in the notes and must not be quoted until verified.
+- **Context fix:** the $9B Bold. Forward. Unbound. program includes construction, so it isn't a pure digital investment.
+- **KFF transcript is EDITED** (AI-assisted, staff-edited, per its own disclosure). Quote with a note.
+
+## Assessment Scores
+| Dimension | Score | Gate | Summary |
+|-----------|-------|------|---------|
+| Depth | 4/5 | GREEN | Full Halamka interview and his own written governance roadmap |
+| Breadth | 4/5 | GREEN | All source types; company, critic, legal, analyst and association views; 2019–2026 |
+| Reliability | 4/5 | GREEN | 11 of 15 full text; quotes checked; only one EDITED source |
+| Completeness | 4/5 | GREEN | Enough for all three required documents; the Supplement is a little thin on competitors |
+| **Average** | **4.0/5** | GREEN | |
+
+## Independence cap
+- Independent: #6 STAT, #7 Becker's, #12 AHA, #13 MPR, #14 MPR = **5 of 15 = 33.3%.** That's exactly 1/3, not above it, so **the overall gate is capped at YELLOW.** (Adding the company-authored Halamka blog moved the share from 36% to 33%.)
+- Meaning: the reasoning and decision narrative can be written now. **Outcome claims** (56M lives, 99.6% de-identified, 22 solutions, cost savings) must be attributed ("Mayo reports…") until an independent source backs them.
+
+## Minimum Viable Source Check
+| Requirement | Status |
+|---|---|
+| T1 protagonist voice | **MET**: #1 KFF (edited transcript) and #15 blog |
+| T1 financial source | **MET**: #2 and #3 |
+| 2+ news/industry from different publications | MET |
+
+## Go / No-Go
+**YELLOW: you can start writing, with caution.** One more independent source moves it to GREEN. Best options: a competitor or industry piece for the Supplement (e.g., independent coverage of Truveta or Epic Cosmos), or the full STAT article read through a free account.
+
+---
+
+# Update 4: after Alicia added 7 more PDFs (2026-12-14, about 5:40 PM ET)
+
+New: #16 Mayo Clinic Proceedings: Digital Health framework (2025), #17 npj Health Systems (2026), #18 Platform homepage, #19 Halamka faculty profile, #20 Halamka column (Mar 2026), #21 National Academy of Medicine case study (2022). #10 Mayo Magazine upgraded to T1.
+
+## Tier breakdown
+| Tier | Count |
+|---|---|
+| T1 | 18 |
+| T2 | 3 (#6 STAT paywall, #7 Becker's no PDF, #11 McKinsey page 1 only) |
+| **Total** | **21** |
+
+## Verification
+- All quotes in the new notes were checked word for word against the PDFs.
+- #10 Mayo Magazine: all quotes and figures match **except "9 of 10 would recommend," which is not in the PDF.** Dropped.
+- **Patient-count inconsistency across sources:** 1.2M records (NAM 2022, citing Furst 2021), 10M patients (Becker's 2022; Halamka blog 2024), 15.1M records (npj 2026), 40M federated records (Mayo Magazine 2024), 56M "patient lives" (2024 results). These measure different things (Mayo's own patients vs. the partner network vs. reach). **The case must name the measure each time** and not treat them as one growing number.
+- Leadership change spotted: the Platform CMO is now Gelareh Zadeh (#20), not Clark Otley (CMO at launch, #5).
+
+## Scores
+| Dimension | Score | Gate |
+|---|---|---|
+| Depth | 5/5 | GREEN: two peer-reviewed papers, three protagonist-authored pieces, a full interview |
+| Breadth | 4/5 | GREEN: still light on competitors |
+| Reliability | 4/5 | GREEN: 18 of 21 full text |
+| Completeness | 4/5 | GREEN |
+| **Average** | **4.25** | GREEN |
+
+## Independence cap
+- Independent: #6, #7, #12, #13, #14, #21 = **6 of 21 = 29%** (down from 33%, because 5 of the 7 new sources are Mayo's own). That's between 1/5 and 1/3, so **the cap is YELLOW.**
+- To get above 1/3, you need 5 more independent sources with no more company ones (11/26 = 42%), or about 4 at minimum (10/25 = 40%). The **best targets** are competitor and industry pieces for the Technical Supplement (Truveta, Epic Cosmos, CHAI coverage) and independent coverage of the Microsoft partnership (June 2026).
+
+## Go / No-Go
+**YELLOW: proceed with writing.** The evidence for the narrative is strong. Mayo's outcome claims must be attributed to Mayo. Independent sources for the Technical Supplement are still needed.
+
+---
+
+# Update 5: after Alicia added 4 more PDFs (2026-12-14, about 5:45 PM ET)
+
+New: #22 Mayo and Microsoft release (Jun 2026), #23 Epic Cosmos paper (ACI Open 2026, **abstract only**), #24 Becker's on the Microsoft deal (Sep 2026), #25 Truveta paper (JAMIA Open 2026).
+
+## Tier breakdown
+T1: 21 | T2: 4 (#6 STAT, #7 Becker's 2022, #11 McKinsey, #23 Cosmos abstract) | **Total: 25**
+
+## Verification
+- All quotes and figures in the 4 new notes match the PDFs.
+- **Consistency fix:** #7 (Becker's 2022 profile) was reclassified from INDEPENDENT to INTERESTED. Like #8, #9 and #24, it only relays Mayo's own executive. Applying one rule to all interview-only trade articles is more defensible than counting the outlet alone.
+- **New discrepancy, the Platform launch year:** 2019 (MPR #13/#14; npj #17 "Since 2019"; Farrugia in #22, "Seven years ago" in 2026) vs. 2020 (Becker's #7; Mayo Magazine #10; Halamka started as president Jan 1, 2020, #5). Suggested wording: "announced in 2019 and launched under Halamka in January 2020."
+- **Different "AI solutions" counts:** 22 Platform-driven solutions in clinical practice (2025 results, #3) vs. 128 clinical AI solutions in practice (Tripathi, #24). Different scopes; name the measure.
+
+## Scores
+| Dimension | Score | Gate |
+|---|---|---|
+| Depth | 5/5 | GREEN |
+| Breadth | 5/5 | GREEN: competitors (Epic Cosmos, Truveta) and the Microsoft strategy now covered |
+| Reliability | 4/5 | GREEN |
+| Completeness | 5/5 | GREEN: the Technical Supplement's competitive landscape is now supported |
+| **Average** | **4.75** | GREEN |
+
+## Independence cap
+- Independent: #6 STAT, #12 AHA, #13 MPR, #14 MPR, #21 NAM = **5 of 25 = 20%.** That's exactly 1/5, so the cap is **YELLOW**, right at the line. One more company or interested source would drop it to RED.
+- The 4 new sources are all COMPANY or INTERESTED. Competitor papers are written by the competitors' own staff.
+- **To reach GREEN (above 1/3), about 8 more independent sources are needed** (13/33 = 39%). Realistic targets:
+  1. Independent news on the Microsoft deal (e.g., STAT, Axios, Modern Healthcare, CNBC, WSJ)
+  2. Independent academic comparisons of Cosmos, Truveta and MCP, or commentary on health-system data platforms
+  3. KFF Health News or other investigative coverage of hospital data sharing
+  4. Court documents from Eto v. Mayo (PACER, or MPR's embedded filing)
+  5. Independent analyst or think-tank reports on health AI governance (e.g., Brookings, Peterson Health Technology Institute, GAO)
+
+## Go / No-Go
+**YELLOW: proceed with writing.** The content is excellent (4.75/5), but balance is at the minimum. Write Mayo, Microsoft, Epic and Truveta claims as attributed claims. Add independent sources while drafting, before verification.

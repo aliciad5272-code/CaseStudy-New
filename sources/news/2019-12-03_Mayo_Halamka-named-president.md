@@ -9,8 +9,8 @@
 | Accessed | 2026-12-14 |
 | Source type | Company press release |
 | Independence | COMPANY. Mayo Clinic's own announcement. |
-| Capture method | AI summary notes (Claude web fetch). **Not a verbatim copy of the page.** |
-| Suggested tier | T2 (partial). Upgrade to T1 by saving the full page text or PDF next to this file. |
+| Capture method | Full-text PDF saved by Alicia: `2019-12-03_Mayo_Halamka-named-president.pdf` (VERBATIM). Notes checked against it on 2026-12-14. |
+| Tier | **T1**: full text in the repo |
 
 > **Verify before quoting.** The quotes and figures below come from an AI reading of the page. Open the URL and check each one word for word before using it in the case. Anything that doesn't match goes in `ai-usage-log.md` as a correction.
 
@@ -25,3 +25,6 @@
 
 ## Why it matters for the case
 Use for the protagonist's background and the Platform's start date.
+
+## Verification against the PDF (2026-12-14)
+- ✅ Matches: start date (written "Jan. 1, 2020"), Clark Otley, the BIDMC CIO role of more than 20 years, and both quotes.

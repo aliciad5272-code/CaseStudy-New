@@ -9,8 +9,8 @@
 | Accessed | 2026-12-14 |
 | Source type | News (analysis) |
 | Independence | INDEPENDENT: public radio newsroom, with outside experts quoted. One expert (Singletary) runs a health-data company and is INTERESTED. |
-| Capture method | AI summary notes (Claude web fetch). **Not a verbatim copy of the page.** |
-| Suggested tier | T2 (partial). Upgrade to T1 by saving the full page text or PDF next to this file. |
+| Capture method | Full-text PDF saved by Alicia: `2026-08-20_MPR_race-to-use-AI-tensions.pdf` (VERBATIM). The notes below were checked against it on 2026-12-14. |
+| Tier | **T1**: full text in the repo |
 
 > **Verify before quoting.** The quotes and figures below come from an AI reading of the page. Open the URL and check each one word for word before using it in the case. Anything that doesn't match goes in `ai-usage-log.md` as a correction.
 
@@ -26,3 +26,11 @@
 
 ## Why it matters for the case
 Frames the case's central dilemma in outside experts' words: speed versus safeguards. Good for the opening scene and the discussion questions.
+
+## Verification against the full-text PDF (2026-12-14)
+- ✅ The Shen, Singletary and "categorically denies" quotes all match word for word.
+- 🔧 Correction to the notes: SubSalt is described in the article as "an AI company and data platform that helps its health care provider clients ensure that patient data is HIPAA-compliant and secure", not simply a "health-data company."
+- Useful additional quotes:
+  - Shen: "Mayo, to its credit, is always at the cutting edge … And they are one of the institutions that is setting the standards for how we implement AI in modern healthcare."
+  - Singletary: "The goal is not no risk when you're processing health data … The cost of inaction today is enormous."
+  - Shen: "AI is not the villain, in my view, but we just have to have these guardrails in place"

@@ -9,8 +9,8 @@
 | Accessed | 2026-12-14 |
 | Source type | Company press release |
 | Independence | COMPANY. Joint announcement by Mayo and Google, the vendor. |
-| Capture method | AI summary notes (Claude web fetch). **Not a verbatim copy of the page.** |
-| Suggested tier | T2 (partial). Upgrade to T1 by saving the full page text or PDF next to this file. |
+| Capture method | Full-text PDF saved by Alicia: `2019-09-10_Mayo_Google-Cloud-partnership.pdf` (VERBATIM). Notes checked against it on 2026-12-14. |
+| Tier | **T1**: full text in the repo |
 
 > **Verify before quoting.** The quotes and figures below come from an AI reading of the page. Open the URL and check each one word for word before using it in the case. Anything that doesn't match goes in `ai-usage-log.md` as a correction.
 
@@ -29,3 +29,6 @@
 
 ## Why it matters for the case
 This is the foundational technology decision. It raises the tension of depending on a big-tech partner for a nonprofit's core data.
+
+## Verification against the PDF (2026-12-14)
+- ✅ Matches: 10-year term, "cornerstone," the Rochester office, and all four executive quotes.

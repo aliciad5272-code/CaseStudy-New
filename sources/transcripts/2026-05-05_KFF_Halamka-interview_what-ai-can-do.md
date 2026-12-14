@@ -9,8 +9,8 @@
 | Accessed | 2026-12-14 |
 | Source type | Executive interview (video/audio podcast with transcript) |
 | Independence | INDEPENDENT host (KFF). The speaker is COMPANY, as Mayo Clinic Platform president. Per KFF, the transcript was AI-assisted and edited by staff, so treat it as EDITED and check quotes against the audio if possible. |
-| Capture method | AI summary notes (Claude web fetch). **Not a verbatim copy of the page.** |
-| Suggested tier | T2 (partial). Upgrade to T1 by saving the full page text or PDF next to this file. |
+| Capture method | Full-text PDF saved by Alicia: `2026-05-05_KFF_Halamka-interview_what-ai-can-do.pdf` (EDITED transcript). Notes checked against it on 2026-12-14. |
+| Tier | **T1**: full text in the repo |
 
 > **Verify before quoting.** The quotes and figures below come from an AI reading of the page. Open the URL and check each one word for word before using it in the case. Anything that doesn't match goes in `ai-usage-log.md` as a correction.
 
@@ -28,3 +28,7 @@
 
 ## Why it matters for the case
 This is the strongest recent primary source for the protagonist's own voice, covering governance, risk and the limits of AI. It is a good basis for a "tension" opening and for the strategic tradeoffs section.
+
+## Verification against the PDF (2026-12-14)
+- ✅ All 6 Halamka quotes match the transcript word for word.
+- ⚠️ The PDF states: "This transcript was created with assistance from AI tools. It was reviewed and edited by KFF Staff." Under the kit's rules this is **EDITED**. When quoting, add a note such as "(KFF edited transcript)", or check against the audio.

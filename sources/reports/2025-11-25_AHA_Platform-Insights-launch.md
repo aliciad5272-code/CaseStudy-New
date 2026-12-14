@@ -9,8 +9,8 @@
 | Accessed | 2026-12-14 |
 | Source type | Industry association brief |
 | Independence | INDEPENDENT industry association (it summarizes Mayo's announcement). |
-| Capture method | AI summary notes (Claude web fetch). **Not a verbatim copy of the page.** |
-| Suggested tier | T2 (partial). Upgrade to T1 by saving the full page text or PDF next to this file. |
+| Capture method | Full-text PDF saved by Alicia: `2025-11-25_AHA_Platform-Insights-launch.pdf` (VERBATIM). Notes checked against it on 2026-12-14. |
+| Tier | **T1**: full text in the repo |
 
 > **Verify before quoting.** The quotes and figures below come from an AI reading of the page. Open the URL and check each one word for word before using it in the case. Anything that doesn't match goes in `ai-usage-log.md` as a correction.
 
@@ -24,3 +24,6 @@
 
 ## Why it matters for the case
 Industry framing of Mayo selling its data capabilities to other systems, which is a new business model.
+
+## Verification against the PDF (2026-12-14)
+- ✅ Matches: 26 PB and Platform_Insights.

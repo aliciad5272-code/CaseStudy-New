@@ -9,8 +9,8 @@
 | Accessed | 2026-12-14 |
 | Source type | Financial (annual results) |
 | Independence | COMPANY. Self-reported results. |
-| Capture method | AI summary notes (Claude web fetch). **Not a verbatim copy of the page.** |
-| Suggested tier | T2 (partial). Upgrade to T1 by saving the full page text or PDF next to this file. |
+| Capture method | Full-text PDF saved by Alicia: `2026-03-03_Mayo_2025-performance.pdf` (VERBATIM). Notes checked against it on 2026-12-14. |
+| Tier | **T1**: full text in the repo |
 
 > **Verify before quoting.** The quotes and figures below come from an AI reading of the page. Open the URL and check each one word for word before using it in the case. Anything that doesn't match goes in `ai-usage-log.md` as a correction.
 
@@ -26,3 +26,7 @@
 
 ## Why it matters for the case
 The most recent financial picture, including the $9B program, and shows the Platform being commercialized.
+
+## Verification against the PDF (2026-12-14)
+- ✅ Matches: $473M, 2.3%, $9B Bold. Forward. Unbound., 22 Platform solutions, 161,590 surgical patients, $1.47B philanthropy, 1.2M digital visits, Orchestrate and Insights, and the Farrugia quote.
+- Context: the page describes the $9B as "the $9 billion investment integrating advanced digital capabilities with modern clinical environments". It covers construction as well as digital, so **don't call it a $9B digital or AI investment.**

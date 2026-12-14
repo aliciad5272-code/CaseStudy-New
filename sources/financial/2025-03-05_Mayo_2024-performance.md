@@ -9,8 +9,8 @@
 | Accessed | 2026-12-14 |
 | Source type | Financial (annual results; Mayo is a nonprofit and does not file with the SEC) |
 | Independence | COMPANY. Self-reported results. Cross-check against the audited financial statements or bond disclosures (EMMA) if possible. |
-| Capture method | AI summary notes (Claude web fetch). **Not a verbatim copy of the page.** |
-| Suggested tier | T2 (partial). Upgrade to T1 by saving the full page text or PDF next to this file. |
+| Capture method | Full-text PDF saved by Alicia: `2025-03-05_Mayo_2024-performance.pdf` (VERBATIM). Notes checked against it on 2026-12-14. |
+| Tier | **T1**: full text in the repo |
 
 > **Verify before quoting.** The quotes and figures below come from an AI reading of the page. Open the URL and check each one word for word before using it in the case. Anything that doesn't match goes in `ai-usage-log.md` as a correction.
 
@@ -27,3 +27,6 @@
 
 ## Why it matters for the case
 Gives scale and economics: a thin operating margin set against heavy digital investment. Useful for the data-points table.
+
+## Verification against the PDF (2026-12-14)
+- ✅ Matches: $275M (1.4%), $1.29B, $1.38B capex, 56M lives, 81 developers, 61 providers, NVIDIA/Aignostics, "the first AI-enabled comprehensive healthcare platform," and both Farrugia quotes.

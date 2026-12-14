@@ -9,8 +9,8 @@
 | Accessed | 2026-12-14 |
 | Source type | Industry/analyst report (survey) |
 | Independence | INTERESTED. McKinsey sells AI consulting services. The survey method is disclosed. |
-| Capture method | AI summary notes (Claude web fetch). **Not a verbatim copy of the page.** |
-| Suggested tier | T2 (partial). Upgrade to T1 by saving the full page text or PDF next to this file. |
+| Capture method | PDF saved by Alicia: `2025-03-26_McKinsey_GenAI-in-healthcare-2025.pdf`. **Partial: the PDF holds only the opening of the article.** Notes checked against what it contains on 2026-12-14. |
+| Tier | **T2**: partial text only |
 
 > **Verify before quoting.** The quotes and figures below come from an AI reading of the page. Open the URL and check each one word for word before using it in the case. Anything that doesn't match goes in `ai-usage-log.md` as a correction.
 
@@ -25,3 +25,7 @@
 
 ## Why it matters for the case
 Market context for the Technical Supplement, including the build-versus-partner choice Mayo faces.
+
+## Verification against the PDF (2026-12-14)
+- ✅ Verifiable: the title, March 26, 2025, the Q4 2024 survey, 150 U.S. leaders, and 85% exploring or adopted.
+- ❌ **Not in the PDF** (it captured only the first page): 64% ROI, 61%/20%/19%, 58%/46%. Download the 7-page article PDF from the page to verify these.

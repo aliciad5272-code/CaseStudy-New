@@ -9,8 +9,8 @@
 | Accessed | 2026-12-14 |
 | Source type | News (executive interview at HLTH) |
 | Independence | INDEPENDENT outlet. The interviewee is COMPANY. |
-| Capture method | AI summary notes (Claude web fetch). **Not a verbatim copy of the page.** |
-| Suggested tier | T2 (partial). Upgrade to T1 by saving the full page text or PDF next to this file. |
+| Capture method | Full-text PDF saved by Alicia: `2026-12-10_ChiefHealthcareExec_Platform-startups.pdf` (VERBATIM). Notes checked against it on 2026-12-14. |
+| Tier | **T1**: full text in the repo |
 
 > **Verify before quoting.** The quotes and figures below come from an AI reading of the page. Open the URL and check each one word for word before using it in the case. Anything that doesn't match goes in `ai-usage-log.md` as a correction.
 
@@ -27,3 +27,7 @@
 
 ## Why it matters for the case
 Very recent, and offers a candid "hype cycle" view. Good for the open ending.
+
+## Verification against the PDF (2026-12-14)
+- ✅ Matches: the three Bethke quotes, 35 subspecialties, 30-week program, two-year pathway, and $1B.
+- Note: the "fail/succeed" quote has an ad break inside it in the PDF ("…fail and some[Advertisement] are going to succeed"). The quote itself is correct.

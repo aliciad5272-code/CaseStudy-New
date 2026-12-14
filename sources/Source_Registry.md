@@ -12,10 +12,10 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 0 | Full-text source in `sources/` folder |
-| T2 — Partial | 14 | Partial text, search-derived, or paywalled |
+| T1 — Primary | 21 | Full-text source in `sources/` folder |
+| T2 — Partial | 4 | Partial text, search-derived, or paywalled |
 | T3 — Referenced | 0 | Cited but not in repo; unverified |
-| **Total** | **14** | |
+| **Total** | **25** | |
 
 ### Tier Definitions
 
@@ -51,11 +51,11 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 ## Primary Interviews & Transcripts
 
-> All 12 entries are AI summary notes (Claude web fetch, 2026-12-14), not verbatim captures. They are T2 until the full text or PDF is saved beside each note, and no quotation may be treated as verbatim until checked against the original.
+> Update 2026-12-14: full-text PDFs are now saved beside most notes, and each note has a "Verification against the PDF" section. Original note: all 12 first entries were AI summary notes (Claude web fetch, 2026-12-14), not verbatim captures. They are T2 until the full text or PDF is saved beside each note, and no quotation may be treated as verbatim until checked against the original.
 
 | # | Source | Tier | Date | Speakers | Independence | Local File | Key Content |
 |---|--------|------|------|----------|--------------|------------|-------------|
-| 1 | KFF, *The Business of Health with Chip Kahn*: "What AI can do and what it can't" | T2 | 2026-05-05 | John Halamka; Chip Kahn (host) | COMPANY voice on an INDEPENDENT platform: the protagonist speaking about his own program. KFF says the transcript is AI-assisted and edited (**EDITED**). | `transcripts/2026-05-05_KFF_Halamka-interview_what-ai-can-do.md` | AI governance (data cards, six risk tiers), limits of AI, consumer LLMs, medical education |
+| 1 | KFF, *The Business of Health with Chip Kahn*: "What AI can do and what it can't" | **T1** (EDITED transcript) | 2026-05-05 | John Halamka; Chip Kahn (host) | COMPANY voice on an INDEPENDENT platform: the protagonist speaking about his own program. KFF says the transcript is AI-assisted and edited (**EDITED**). | `transcripts/2026-05-05_KFF_Halamka-interview_what-ai-can-do.md` | AI governance (data cards, six risk tiers), limits of AI, consumer LLMs, medical education |
 
 ---
 
@@ -63,8 +63,8 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Type | Independence | Local File | Key Data |
 |---|--------|------|------|------|--------------|------------|----------|
-| 2 | Mayo Clinic 2024 performance release | T2 | 2025-03-05 | Annual results (nonprofit; no SEC filing) | COMPANY: self-reported, unaudited summary | `financial/2025-03-05_Mayo_2024-performance.md` | $275M operating income (1.4%); Platform reaches 56M lives, 81 developers, 61 providers |
-| 3 | Mayo Clinic 2025 performance release | T2 | 2026-03-03 | Annual results | COMPANY: self-reported, unaudited summary | `financial/2026-03-03_Mayo_2025-performance.md` | $473M operating income (2.3%); $9B Bold. Forward. Unbound.; 22 Platform solutions in practice |
+| 2 | Mayo Clinic 2024 performance release | **T1** | 2025-03-05 | Annual results (nonprofit; no SEC filing) | COMPANY: self-reported, unaudited summary | `financial/2025-03-05_Mayo_2024-performance.md` | $275M operating income (1.4%); Platform reaches 56M lives, 81 developers, 61 providers |
+| 3 | Mayo Clinic 2025 performance release | **T1** | 2026-03-03 | Annual results | COMPANY: self-reported, unaudited summary | `financial/2026-03-03_Mayo_2025-performance.md` | $473M operating income (2.3%); $9B Bold. Forward. Unbound.; 22 Platform solutions in practice |
 
 ---
 
@@ -72,14 +72,16 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Publication | Author | Independence | Key Content |
 |---|--------|------|------|-------------|--------|--------------|-------------|
-| 4 | Mayo selects Google as strategic partner (`news/2019-09-10_Mayo_Google-Cloud-partnership.md`) | T2 | 2019-09-10 | Mayo Clinic News Network | Mayo Clinic | COMPANY: joint release with the vendor (Google) | 10-year Google Cloud deal; Mayo keeps control of the data |
-| 5 | Halamka named president of Mayo Clinic Platform (`news/2019-12-03_Mayo_Halamka-named-president.md`) | T2 | 2019-12-03 | Mayo Clinic News Network | Traci Klein | COMPANY: press release | Appointment effective 2020-01-01; protagonist background |
-| 6 | Sharing patient data fuels AI innovation and consent concerns (`news/2020-06-03_STAT_Mayo-data-sharing-consent.md`) | T2 | 2020-06-03 | STAT News | Casey Ross | INDEPENDENT: investigative health journalism (may be paywalled) | 16 data-licensing deals; consent critique; Mayo response |
-| 7 | Mayo Clinic Platform leader turning "healthcare data into wisdom" (`news/2022-07-14_Beckers_Halamka-data-into-wisdom.md`) | T2 | 2022-07-14 | Becker's Hospital Review | Giles Bruce | INDEPENDENT outlet, but a profile built largely on the protagonist's own account | Background; 10M de-identified patients; 220M images in Google Cloud |
-| 8 | COO says de-identified data loses utility (`news/2026-02-12_MedCity_Goyal-deidentified-data.md`) | T2 | 2026-02-12 | MedCity News | Arundhati Parmar | INTERESTED: independent outlet relaying a Mayo executive's claims without independent checks | 100 PB EHR data, 28 PB de-identified; clean rooms; Orchestrate |
-| 9 | Mayo Clinic Platform helping health systems and startups (`news/2026-12-10_ChiefHealthcareExec_Platform-startups.md`) | T2 | 2026-12-10 | Chief Healthcare Executive | Ron Southwick | INTERESTED: independent outlet relaying a Mayo VP interview | Accelerator model; "hype cycle" caution |
-| 13 | Lawsuit alleges Mayo cuts corners with AI (`news/2026-07-09_MPR_whistleblower-lawsuit-AI.md`) | T2 | 2026-07-09 | MPR News | Molly Castle Work | INDEPENDENT: public radio; contents are lawsuit ALLEGATIONS | Former AI compliance lead alleges bypassed reviews and a masked error rate; Mayo declines comment |
-| 14 | "If you're not first, you're last": Mayo lawsuit highlights AI race tensions (`news/2026-08-20_MPR_race-to-use-AI-tensions.md`) | T2 | 2026-08-20 | MPR News | Molly Castle Work | INDEPENDENT: public radio; one quoted expert is INTERESTED (health-data company founder) | Speed versus review tension; Mayo "categorically denies"; 33-page response |
+| 4 | Mayo selects Google as strategic partner (`news/2019-09-10_Mayo_Google-Cloud-partnership.md`) | **T1** | 2019-09-10 | Mayo Clinic News Network | Mayo Clinic | COMPANY: joint release with the vendor (Google) | 10-year Google Cloud deal; Mayo keeps control of the data |
+| 5 | Halamka named president of Mayo Clinic Platform (`news/2019-12-03_Mayo_Halamka-named-president.md`) | **T1** | 2019-12-03 | Mayo Clinic News Network | Traci Klein | COMPANY: press release | Appointment effective 2020-01-01; protagonist background |
+| 6 | Sharing patient data fuels AI innovation and consent concerns (`news/2020-06-03_STAT_Mayo-data-sharing-consent.md`) | T2 (PDF partial: paywall / first page only) | 2020-06-03 | STAT News | Casey Ross | INDEPENDENT: investigative health journalism (may be paywalled) | 16 data-licensing deals; consent critique; Mayo response |
+| 7 | Mayo Clinic Platform leader turning "healthcare data into wisdom" (`news/2022-07-14_Beckers_Halamka-data-into-wisdom.md`) | T2 | 2022-07-14 | Becker's Hospital Review | Giles Bruce | INTERESTED (reclassified 2026-12-14 for consistency with #8, #9 and #24): independent outlet, but the profile relays only the protagonist's own account | Background; 10M de-identified patients; 220M images in Google Cloud |
+| 8 | COO says de-identified data loses utility (`news/2026-02-12_MedCity_Goyal-deidentified-data.md`) | **T1** | 2026-02-12 | MedCity News | Arundhati Parmar | INTERESTED: independent outlet relaying a Mayo executive's claims without independent checks | 100 PB EHR data, 28 PB de-identified; clean rooms; Orchestrate |
+| 9 | Mayo Clinic Platform helping health systems and startups (`news/2026-12-10_ChiefHealthcareExec_Platform-startups.md`) | **T1** | 2026-12-10 | Chief Healthcare Executive | Ron Southwick | INTERESTED: independent outlet relaying a Mayo VP interview | Accelerator model; "hype cycle" caution |
+| 13 | Lawsuit alleges Mayo cuts corners with AI (`news/2026-07-09_MPR_whistleblower-lawsuit-AI.pdf` + notes `.md`) | **T1** (VERBATIM PDF) | 2026-07-09 | MPR News | Molly Castle Work | INDEPENDENT: public radio; contents are lawsuit ALLEGATIONS | Former AI compliance lead alleges bypassed reviews and a masked error rate; Mayo declines comment |
+| 14 | "If you're not first, you're last": Mayo lawsuit highlights AI race tensions (`news/2026-08-20_MPR_race-to-use-AI-tensions.pdf` + notes `.md`) | **T1** (VERBATIM PDF) | 2026-08-20 | MPR News | Molly Castle Work | INDEPENDENT: public radio; one quoted expert is INTERESTED (health-data company founder) | Speed versus review tension; Mayo "categorically denies"; 33-page response |
+| 22 | Mayo and Microsoft collaborate on a frontier AI model (`news/2026-06-02_Mayo_Microsoft-frontier-AI-model.pdf` + notes) | **T1** | 2026-06-02 | Mayo Clinic News Network | Andrea Kalmanovitz | COMPANY: joint release with vendor (Microsoft) | Mayo-owned frontier model; Azure Foundry; Farrugia "pipeline to platform" |
+| 24 | Inside Mayo's AI bet with Microsoft (`news/2026-09-08_Beckers_Mayo-Microsoft-AI-bet.pdf` + notes) | **T1** | 2026-09-08 | Becker's Hospital Review | Naomi Diaz | INTERESTED: relays only a Mayo executive (Micky Tripathi, Chief AI Implementation Officer) | 128 AI solutions in practice; shift from point solutions to a foundation model |
 
 ---
 
@@ -87,9 +89,14 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Publisher | Independence | Local File | Key Data |
 |---|--------|------|------|-----------|--------------|------------|----------|
-| 10 | Platform Powers Answers | T2 | 2024-02-22 | Mayo Clinic Magazine | COMPANY: own publication | `reports/2024-02-22_MayoMagazine_Platform-powers-answers.md` | 40M records; 99.6% de-identified (claim); 4B-patient goal; Advanced Care at Home outcomes |
-| 11 | Generative AI in healthcare: trends and outlook 2025 | T2 | 2025-03-26 | McKinsey & Company | INTERESTED: consultancy selling AI services; survey method disclosed | `reports/2025-03-26_McKinsey_GenAI-in-healthcare-2025.md` | 85% exploring or adopted gen AI; 61% partner vs. 20% build |
-| 12 | Mayo unveils global data and insights platform | T2 | 2025-11-25 | AHA Center for Health Innovation | INDEPENDENT: industry association (summarizes Mayo's announcement) | `reports/2025-11-25_AHA_Platform-Insights-launch.md` | Platform_Insights; 26 PB of data offered to other health systems |
+| 10 | Platform Powers Answers | **T1** | 2024-02-22 | Mayo Clinic Magazine | COMPANY: own publication | `reports/2024-02-22_MayoMagazine_Platform-powers-answers.pdf` + notes | 40M records; 99.6% de-identified (claim); 4B-patient goal; Advanced Care at Home outcomes |
+| 11 | Generative AI in healthcare: trends and outlook 2025 | T2 (PDF partial: paywall / first page only) | 2025-03-26 | McKinsey & Company | INTERESTED: consultancy selling AI services; survey method disclosed | `reports/2025-03-26_McKinsey_GenAI-in-healthcare-2025.md` | 85% exploring or adopted gen AI; 61% partner vs. 20% build |
+| 16 | A Comprehensive Approach to Responsible AI Development and Deployment | **T1** | 2025-12 | *Mayo Clinic Proceedings: Digital Health* (peer-reviewed) | COMPANY: Platform leaders' own framework; peer-reviewed | `reports/2025-12_MayoProcDigHealth_responsible-AI-framework.pdf` + notes | Four-phase responsible-AI framework; bias risks |
+| 17 | Accelerating AI innovation in healthcare: real-world clinical research on the Mayo Clinic Platform | **T1** | 2026-02-16 | *npj Health Systems* (Nature Portfolio, peer-reviewed) | COMPANY: Mayo authors incl. Halamka and Goyal; independent journal | `reports/2026-02-16_npj-HealthSystems_MCP-real-world-research.pdf` + notes | 15.1M patients, 12B images, 1.65B notes; four demo projects; stated limitations |
+| 21 | Sharing Health Data (2022), ch. 12: Case Study: Mayo-Google Partnership | **T1** | 2022 | National Academy of Medicine / NAP | INDEPENDENT publisher; content built on interviews with Mayo leaders | `reports/2022_NAM_Sharing-Health-Data_Mayo-Google-case-study.pdf` + notes | Data-behind-glass design; One Table; DaTA Board; governance-versus-speed tradeoff |
+| 23 | Advancing Real-World Evidence Generation: Early Years of Cosmos | T2 (abstract only) | 2026-04-24 | *ACI Open* (Thieme), peer-reviewed | INTERESTED: describes Epic's own platform; author affiliations to confirm in full text | `reports/2026-04-24_ACIOpen_Epic-Cosmos-early-years.pdf` + notes | Competitor: 330+ orgs, 300M+ records; single-vendor bias |
+| 25 | From fragmented records to living evidence: Truveta | **T1** | 2026-07-29 | *JAMIA Open* (Oxford), peer-reviewed | INTERESTED: "All authors are employees of Truveta Inc." | `reports/2026-07-29_JAMIAOpen_Truveta-platform.pdf` + notes | Competitor: 130M patients (1 in 3 Americans); health-system consortium model |
+| 12 | Mayo unveils global data and insights platform | **T1** | 2025-11-25 | AHA Center for Health Innovation | INDEPENDENT: industry association (summarizes Mayo's announcement) | `reports/2025-11-25_AHA_Platform-Insights-launch.md` | Platform_Insights; 26 PB of data offered to other health systems |
 
 ---
 
@@ -97,6 +104,10 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Type | Independence | URL/File | Key Content |
 |---|--------|------|------|------|--------------|----------|-------------|
+| 15 | Halamka et al., "How Do You Construct a Safe, Effective Algorithm?" | **T1** | 2024-11-13 | Protagonist-authored blog (Mayo Clinic Platform) | COMPANY: protagonist writing about his own program | `reports/2024-11-13_MayoPlatform_Halamka-safe-effective-algorithm.pdf` + notes | Validation roadmap; Platform_Connect, Validate and Deploy; "deployment is king" |
+| 18 | Mayo Clinic Platform homepage | **T1** | captured 2026-12-14 | Company website | COMPANY: marketing | `reports/2026-12-14_MayoClinicPlatform_homepage.pdf` + notes | Data Network / AI Solutions / Clinical Integration model |
+| 19 | John D. Halamka faculty profile | **T1** | captured 2026-12-14 | Official bio | COMPANY: official bio | `reports/2026-12-14_Mayo_Halamka-faculty-profile.pdf` + notes | Career dates; $30B ARRA standards role; Diercks President since 2024 |
+| 20 | Halamka & Cerrato, "Meeting the Challenge of Clinical Research in a Digital World" | **T1** | 2026-03-03 | Protagonist-authored column | COMPANY: protagonist on own program | `reports/2026-03-03_MayoPlatform_Halamka-clinical-research-digital-world.pdf` + notes | Cohort built in minutes versus 5 years; external approval process |
 
 ---
 
