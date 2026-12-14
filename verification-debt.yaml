@@ -13,5 +13,40 @@
 #     source_needed: "Q4 earnings report or 10-K filing"
 #     status: unverified
 #     date_added: "2026-02-23"
-last_updated: "2026-02-23"
-items: []
+last_updated: "2026-12-14"
+items:
+  - claim: "STAT (S6) details beyond the opening: <$5M revenue from deals, 321 licensing deals, 2.8M EKGs, Spector-Bagdady and Halamka quotes"
+    document: "Additional Sources"
+    source_needed: "Full STAT article text (free STAT account) saved to sources/news/"
+    status: unverified
+    date_added: "2026-12-14"
+  - claim: "Becker's 2022 profile (S7) figures: 10M patients de-identified in early 2020, 220M images in Google Cloud; quotes 'Machine learning is math, not magic'"
+    document: "Additional Sources"
+    source_needed: "PDF of the Becker's article saved to sources/news/"
+    status: unverified
+    date_added: "2026-12-14"
+  - claim: "McKinsey (S11) figures beyond page 1: 64% positive ROI; 61% partner / 20% build / 19% buy; 58% IT partners / 46% hyperscalers"
+    document: "Additional Sources"
+    source_needed: "Full 7-page McKinsey article PDF"
+    status: unverified
+    date_added: "2026-12-14"
+  - claim: "Epic Cosmos (S23) author affiliations and conflicts of interest"
+    document: "Additional Sources"
+    source_needed: "Full text from PubMed Central (PMC13404524)"
+    status: unverified
+    date_added: "2026-12-14"
+  - claim: "URLs for S15 (mayoclinicplatform.org/?p=4704) and S20 (mayoclinicplatform.org/?p=8826) taken from search results"
+    document: "Additional Sources"
+    source_needed: "Open each link and confirm it is the same article as the saved PDF"
+    status: unverified
+    date_added: "2026-12-14"
+  - claim: "NAM (S21) quote hyphenation: 'decision-making' vs 'decisionmaking' across a PDF line break"
+    document: "Additional Sources"
+    source_needed: "Check the online text at nap.nationalacademies.org/read/27107"
+    status: unverified
+    date_added: "2026-12-14"
+  - claim: "Exact wording of the lawsuit passage quoted by MPR (S13 vs S14 differ)"
+    document: "Additional Sources"
+    source_needed: "Court filing in Eto v. Mayo Clinic"
+    status: flagged
+    date_added: "2026-12-14"

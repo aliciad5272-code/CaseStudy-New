@@ -5,7 +5,7 @@ Each session records what was planned, the main actions and prompts, where the A
 
 ---
 
-## Session 1 — December 14, 2026 (about 4:10–4:35 PM ET)
+## Session 1 — December 14, 2026 (about 4:10–5:45 PM ET)
 
 **Tool:** Claude (Claude Code session working in the local repository folder)
 
@@ -54,6 +54,10 @@ Each session records what was planned, the main actions and prompts, where the A
   - *Caught:* Claude first wrote that the Cosmos paper had "Epic-affiliated authors," but the abstract page doesn't show affiliations. Softened to "to confirm."
   - *Lesson:* sources written by competitors fill content gaps but don't add independence.
 
+- Started the Additional Sources document (Section 1, annotated bibliography, about 1,600 words) in `case-study/MayoClinic_Additional_Sources.md`.
+  - *Caught:* the S4 Google announcement byline is Duska Anastasijevic, not "Mayo Clinic" as Claude's earlier web summary said. Corrected after checking the PDF.
+  - Two URLs (S15, S20) came from search results rather than the saved PDFs and need confirming in a browser.
+
 ### Key prompts
 - "Help walk through this assignment based on the PDF."
 - "Add the following updated documents to my repository … save the originals in a new folder called Originals."
@@ -62,8 +66,32 @@ Each session records what was planned, the main actions and prompts, where the A
 - **Helped:** quick summary of a 12-page instruction PDF, and an early check that the protagonist is current.
 - **Intervened:** I corrected the semester. Claude had guessed Spring 2027; the correct semester is Fall 2026.
 
-### Next session
-- Read `READING_A_CASE.md`.
-- Gather sources into `sources/`: Halamka interviews and keynotes, Mayo annual performance reports, news coverage (Google Cloud partnership, Platform partners), and industry reports on health-care AI and data platforms.
-- Register and assess the sources.
-- Commit in GitHub Desktop.
+### Closing entry: Session 1
+- **Completed:** repository set up and configured; 25 sources gathered, 21 saved as full-text PDFs, all registered and checked against their notes; source assessment at YELLOW (content 4.75/5, independence 20%); Additional Sources Section 1 drafted.
+- **Next:** review Section 1, then draft Sections 2–4 (quotes by theme, data points, timeline). Read `READING_A_CASE.md` before the Main Case. Commit in GitHub Desktop.
+
+---
+
+## Session 2 — December 14, 2026, 5:49 PM ET
+
+**Tool:** Claude (Claude Code session working in the local repository folder)
+
+**Where we left off:** Sources are gathered, verified and assessed (YELLOW), and Section 1 (annotated bibliography) of the Additional Sources document is drafted and waiting for review.
+
+**Plan for today:** Finish the Additional Sources document, Sections 2–4 (key quotes by theme, data points table, timeline), checking every quotation against the saved PDFs as it's written. Then prepare to start the Main Case.
+
+### Actions taken
+- Opened this session with the running-log prompt.
+- Prompt: "Please help me write the Additional Sources document…" Claude drafted Sections 2–4: quotations by theme (34 quotes in 6 themes), the data points table, and a timeline of 35 events. The document is about 4,700 words, within the 3,000–5,000 target.
+  - **Verification:** a script checked every quotation in Section 2 word for word against the text of the saved PDFs. All 34 matched. It also flagged 3 short inline phrases that Claude had worded slightly differently from the source ("in only a few minutes" vs. the source's "only a few minutes"; a paraphrase written in quotation marks; a dash in the KFF title). All three were fixed.
+  - Found a quote in the KFF transcript where Halamka himself raises speed: governance is "a relatively quick process, I mean, a week or two turnaround time". This connects directly to the lawsuit's speed-versus-review tension.
+  - Added a "Known inconsistencies between sources" table (launch year, patient counts, AI-solution counts, lawsuit quote wording, dates).
+  - Logged 7 open items in `verification-debt.yaml` (paywalled STAT details, Becker's 2022, McKinsey figures, Cosmos affiliations, two search-derived URLs, one hyphenation check, and the lawsuit wording).
+
+### Key prompts
+- "Please open ai-usage-log.md and add a new entry for today's session…" (the course's running-log prompt)
+- "Please help me write the Additional Sources document. Start by reviewing what's in sources/ and then compile the key material into a structured bibliography with excerpts and a timeline of significant events."
+
+### Where AI helped / where I intervened
+- **Helped:** organizing 25 sources into themes, and mechanically checking 34 quotes against the PDFs (far faster than by hand).
+- **Caught:** small rewordings inside quotation marks, which is exactly the kind of "silent edit" the kit warns about.

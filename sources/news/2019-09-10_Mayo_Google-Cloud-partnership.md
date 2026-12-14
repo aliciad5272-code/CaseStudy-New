@@ -4,7 +4,7 @@
 |---|---|
 | URL | https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-selects-google-as-strategic-partner-for-health-care-innovation-cloud-computing/ |
 | Publisher / outlet | Mayo Clinic News Network (press release) |
-| Author / speaker | Mayo Clinic |
+| Author / speaker | Duska Anastasijevic (corrected from "Mayo Clinic" after checking the PDF byline) |
 | Published | 2019-09-10 |
 | Accessed | 2026-12-14 |
 | Source type | Company press release |
