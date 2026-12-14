@@ -23,17 +23,17 @@
 # -----------------------------------------------------------------------------
 case:
   # Full company name as it appears in formal documents
-  company_name: "Company Name"           # e.g., "CompanyXYZ, Inc."
+  company_name: "Mayo Clinic"           # e.g., "CompanyXYZ, Inc."
 
   # Short name for file naming and casual references
-  company_short: "Company"               # e.g., "CompanyXYZ"
+  company_short: "Mayo Clinic"               # e.g., "CompanyXYZ"
 
   # Brief description of the case topic
-  topic: "Topic Description"             # e.g., "Enterprise AI Transformation"
+  topic: "Mayo Clinic Platform: Building a Data and AI Platform for Health Care"             # e.g., "Enterprise AI Transformation"
 
   # Primary decision-maker the case follows
-  protagonist_name: "Protagonist Name"   # e.g., "Jane Doe"
-  protagonist_title: "Title"             # e.g., "Chief Operating Officer"
+  protagonist_name: "John Halamka"   # e.g., "Jane Doe"
+  protagonist_title: "President, Mayo Clinic Platform"             # e.g., "Chief Operating Officer"
 
   # Case type: "business" or "public_policy"
   case_type: "business"                  # For public policy cases, set to "public_policy"
@@ -43,13 +43,13 @@ case:
 # -----------------------------------------------------------------------------
 course:
   # Course identifier
-  name: "Course Name"                    # e.g., "ITEC-617"
+  name: "ITEC-617"                    # e.g., "ITEC-617"
 
   # School or program name
-  institution: "Institution"             # e.g., "Kogod School of Business"
+  institution: "Kogod School of Business, American University"             # e.g., "Kogod School of Business"
 
   # When the case will be taught
-  semester: "Semester Year"              # e.g., "Spring 2026"
+  semester: "Fall 2026"              # e.g., "Spring 2026"
 
 # -----------------------------------------------------------------------------
 # DOCUMENT SETTINGS
@@ -65,7 +65,7 @@ documents:
     - additional_sources
     - main_case
     - supplement
-    - teaching_note
+    # teaching_note is optional for ITEC-617 and not graded
 
   # Target word counts, in words. At roughly 250 words per page:
   #   main_case          2,000-3,000  ( 8-12 pp.)   default 2,500 (10 pp.)
@@ -86,11 +86,13 @@ documents:
   #
   # Raise them if your authors have the time and the case genuinely needs the room --
   # /setup-case asks, and you can edit these at any point without redoing anything.
+  # ITEC-617 assignment ranges: Main Case 1,500-3,000; Technical Supplement 500-1,500;
+  # Additional Sources 3,000-5,000. Targets below sit inside those ranges.
   target_word_counts:
     main_case: 2500
-    supplement: 1500
+    supplement: 1200
     teaching_note: 1500
-    additional_sources: 3000
+    additional_sources: 4000
 
   # Classroom session length in minutes (typical: 75-90)
   session_length_minutes: 80
