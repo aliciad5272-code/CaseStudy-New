@@ -71,7 +71,7 @@ Copilot automatically reads `.github/copilot-instructions.md`, which contains th
 
 ## Step 4: Start Your Running Log
 
-The assignment requires you to maintain an `ai-usage-log.md` file recording your AI tool usage throughout the project. Start it at the beginning of every session.
+The assignment requires you to maintain an `ai-usage-log.md` file recording your AI tool usage throughout the project. Start it at the beginning of every session. This file may not exist initially but the AI will create it the first time you prompt it to log.
 
 **Copy and paste this prompt at the start of every Copilot session:**
 
@@ -94,7 +94,15 @@ Copilot will walk you through a short Q&A covering:
 - Your protagonist (the executive who drove the initiative)
 - The course this is for
 
+If Copilot asks about length, answer:
+
+> "Use the word counts in my assignment: Main Case 1,500 to 3,000 words, Technical Supplement 500 to 1,500, Additional Sources 3,000 to 5,000."
+
 Copilot writes the configuration to `case-config.yaml` automatically. This file is read by all subsequent steps, so you do not need to edit it manually.
+
+Then tell Copilot the Teaching Note is optional. The starter kit treats the Teaching Note as required unless you tell it otherwise. This assignment requires three documents. After setup finishes, say:
+
+> "Please set documents.required in case-config.yaml to additional_sources, main_case and supplement only."
 
 **If you already know your company and just want to jump in**, you can say:
 
@@ -129,6 +137,8 @@ Copilot evaluates depth, breadth, and reliability and gives you a **go/no-go** s
 ---
 
 ## Step 7: Write Your Case Study Documents
+
+NOTE: Read READING_A_CASE.md before drafting, and complete and commit VERIFICATION_PLEDGE.md before you submit.
 
 Create the three required documents **in this order**. Each builds on the previous.
 
