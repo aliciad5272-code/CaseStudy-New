@@ -3,11 +3,11 @@
 **Case:** Mayo Clinic Platform: Building a Data and AI Platform for Health Care
 **Protagonist:** John Halamka, M.D., M.S., President, Mayo Clinic Platform
 **Course:** ITEC-617, Kogod School of Business, American University, Fall 2026
-**Compiled:** December 2026 (draft)
+**Compiled:** December 2026 (draft; updated December 14 with S26–S35)
 
-> **How to use this document.** This is the evidence file for the Main Case and the Technical Supplement. Each source has an ID (S1–S25) that matches its number in `sources/Source_Registry.md`. Every quotation and figure used in the other documents should be traceable to one of these IDs. Full-text copies are in the repository's `sources/` folder.
+> **How to use this document.** The evidence file for the Main Case and Technical Supplement. Source IDs (S1–S35; S28 retired) match `sources/Source_Registry.md`, where full texts are saved.
 >
-> **Quotation standard.** Quotations are copied from the saved full-text source files. One source, S1 (KFF), is a transcript that KFF says was "created with assistance from AI tools" and "reviewed and edited by KFF Staff." Its quotations are marked *(edited transcript)*. Items that could not be checked against a saved full text are marked **[unverified]** and should not be quoted in the case.
+> **Quotation standard.** Quotations are copied from the saved full-text source files. One source, S1 (KFF), is a transcript that KFF says was "created with assistance from AI tools" and "reviewed and edited by KFF Staff." Its quotations are marked *(edited transcript)*. Items not checked against a saved full text are marked **[unverified]**.
 
 **Contents**
 1. Annotated Bibliography
@@ -19,21 +19,21 @@
 
 ## 1. Annotated Bibliography
 
-Sources are grouped by type. **Independence** says who produced the source and what stake they have: COMPANY (Mayo Clinic itself), INTERESTED (an outlet or author with a stake, or an article that only relays a company executive), or INDEPENDENT. **Tier** T1 means the full text is saved in the repository; T2 means only part of it is.
+**Independence:** COMPANY (Mayo itself), INTERESTED (a stake, or an article that only relays a company executive), or INDEPENDENT. **Tier:** T1 = full text saved; T2 = partial.
 
 ### 1.1 Executive interviews and protagonist writing
 
 **S1. KFF, "What AI Can Do — And What It Can't," *The Business of Health with Chip Kahn*, AI series episode 2.** May 5, 2026. Guest: John Halamka; host: Chip Kahn.
 https://www.kff.org/other-health/what-ai-can-do-and-what-it-cant/
-Long-form podcast interview with transcript. Halamka covers Mayo's AI governance (data cards, model cards, a six-level risk ranking), the limits of AI, consumer chatbots, reimbursement, and medical education. *COMPANY voice on an independent platform; T1; edited transcript.*
+Podcast interview: Mayo's AI governance (data cards, model cards, six-level risk ranking), AI's limits, reimbursement, medical education. *COMPANY voice on an independent platform; T1; edited transcript.*
 
 **S15. Halamka, J., Cerrato, P., & Makhni, S., "How Do You Construct a Safe, Effective Algorithm?"** Mayo Clinic Platform, November 13, 2024.
 https://www.mayoclinicplatform.org/?p=4704
-Halamka's step-by-step roadmap for building a trustworthy algorithm: problem definition, data access and de-identification, training, "algorithmic audit," regulatory decision, and clinical integration. It names the Platform_Connect, Validate and Deploy products. *COMPANY; T1.*
+Halamka's roadmap for a trustworthy algorithm, from problem definition to "algorithmic audit" and clinical integration. *COMPANY; T1.*
 
 **S20. Halamka, J. & Cerrato, P., "Meeting the Challenge of Clinical Research in a Digital World."** Mayo Clinic Platform, Digital Health Frontier column, March 3, 2026.
 https://www.mayoclinicplatform.org/?p=8826 *(link found by search; confirm in browser)*
-Summarizes the S17 research paper for a general audience. It includes the example of a cohort built in minutes on the Platform versus five years by hand. *COMPANY; T1.*
+Summarizes S17 for a general audience, including a cohort built in minutes versus five years by hand. *COMPANY; T1.*
 
 ### 1.2 Company announcements and profiles
 
@@ -47,11 +47,11 @@ Appointment effective January 1, 2020, with Clark Otley as chief medical officer
 
 **S10. Kula, S., "Platform Powers Answers."** *Mayo Clinic Magazine*, February 22, 2024.
 https://mayomagazine.mayoclinic.org/2024/02/platform-powers-answers/
-Feature with Halamka interview excerpts. Gives the 40 million-record federated repository, the 99.6% de-identification claim, more than 200 AI projects, Advanced Care at Home results, and the goal of reaching 4 billion patients. *COMPANY; T1.*
+Feature with Halamka excerpts: 40 million-record federated repository, 99.6% de-identification claim, 200+ AI projects, goal of 4 billion patients. *COMPANY; T1.*
 
 **S18. Mayo Clinic Platform, homepage.** Captured December 14, 2026.
 https://www.mayoclinicplatform.org/
-The Platform's current description of itself: Data Network, AI-Enabled Solutions, Clinical Integration. Its data counts are jumbled in the saved PDF, so use S17 for figures. *COMPANY; T1.*
+The Platform's self-description. Its data counts are jumbled in the PDF; use S17 for figures. *COMPANY; T1.*
 
 **S19. Mayo Clinic, "John D. Halamka, M.D., M.S." faculty profile.** Captured December 14, 2026.
 https://www.mayo.edu/research/faculty/halamka-john-d-m-d-m-s/bio-20542748
@@ -103,6 +103,22 @@ Outside experts on speed versus ethics review in hospital AI, plus Mayo's denial
 https://www.beckershospitalreview.com/healthcare-information-technology/innovation/inside-mayos-ai-bet-with-microsoft/
 Interview with Micky Tripathi, Mayo's Chief AI Implementation Officer, on moving from "point solutions" to a whole-patient foundation model. *INTERESTED (relays a Mayo executive); T1.*
 
+**S26. Kirwan, H., "Former employee accuses Mayo Clinic leaders of risking patient data in adopting AI."** *Wisconsin Public Radio*, July 17, 2026.
+https://www.wpr.org/news/former-employee-accuses-mayo-clinic-leaders-of-risking-patient-data-in-adopting-ai
+Lawsuit coverage with two outside academics, including a warning about re-identification by AI. Reports that the suit claims de-identification concerns for Mayo Clinic Platform were dismissed. *INDEPENDENT; T1.*
+
+**S31. Owens, C., "The barriers to realizing AI's promise in health care."** *Axios*, October 14, 2026.
+https://www.axios.com/2026/10/14/ai-health-care-promise-spending
+Reports a new PHTI report (not S30): administrative AI spreads because it pays, while clinical AI faces evidence, liability and payment barriers. *INDEPENDENT; T1.*
+
+**S32. Gleeson, C., "Former Mayo Clinic research director sues system over alleged retaliation for raising AI practice concerns."** *Fierce Healthcare*, July 9, 2026.
+https://www.fiercehealthcare.com/ai-and-machine-learning/former-mayo-clinic-research-director-sues-system-over-alleged-retaliation
+The lawsuit's dated timeline, from the complaint, plus Mayo's statement. *INDEPENDENT; T1.*
+
+**S33. Castle Work, M., "Mayo Clinic earned $1.5 billion profit in 2025, but is still below average in charity care."** *MPR News*, March 5, 2026.
+https://www.mprnews.org/story/2026/03/05/mayo-clinic-posts-15b-profit-in-2025-charity-care-remains-below-average
+Mayo's total revenue and profit, with outside analysts. *INDEPENDENT; T2 (PDF pending): figures are [unverified].*
+
 ### 1.5 Research and industry reports
 
 **S11. Pardo Martin, C., Lamb, J., et al., "Generative AI in healthcare: Current trends and future outlook 2025."** McKinsey & Company, March 26, 2025.
@@ -125,6 +141,26 @@ Peer-reviewed brief communication with the most precise data counts (15.1 millio
 https://nap.nationalacademies.org/read/27107
 Policy case study of the "data behind glass" design, the de-identification process, and governance bodies (One Table, the DaTA patient board). *INDEPENDENT publisher, though built on Mayo interviews; T1.*
 
+**S27. Spichak, S., "The First Lawsuits at the Center of Medical AI Adoption."** *Journal of Medical Internet Research* 28:e116575, November 24, 2026. doi:10.2196/116575
+https://www.jmir.org/2026/1/e116575
+Journal news feature placing the Eto case among the first medical-AI lawsuits. It also gives the case's status. *INDEPENDENT; T1.*
+
+**S29. Joyce, C., Economou, N. J., & Silcox, C., "AI Safety in Health Systems: Building Infrastructure and Strengthening Risk Management Practices."** Duke-Margolis Institute for Health Policy, March 26, 2026.
+https://healthpolicy.duke.edu/sites/default/files/2026-03/AI%20Safety%20in%20Health%20Systems%20White%20Paper.pdf
+White paper on gaps in health-system AI safety governance. Funded by the Duke Endowment. *INDEPENDENT; T1.*
+
+**S30. Peterson Health Technology Institute, "Administrative AI: Current Use and Potential Impact."** April 2026.
+https://phti.org/wp-content/uploads/sites/3/2026/04/PHTI-Administrative-AI-Current-Use-and-Potential-Impact.pdf
+Economics of AI in billing and prior authorization; estimates $350 billion a year in administrative waste. *INDEPENDENT; T1.*
+
+**S34. Centers for Medicare & Medicaid Services, "National Health Expenditure Fact Sheet."** Last modified June 24, 2026.
+https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
+*INDEPENDENT (federal); T2 (PDF pending).*
+
+**S35. U.S. Food and Drug Administration, "Artificial Intelligence-Enabled Medical Devices."** Content current as of December 9, 2026.
+https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices
+*INDEPENDENT (federal); T2 (PDF pending).*
+
 ### 1.6 Competitor platforms
 
 **S23. Howat, M., Martell, S., Tarabichi, Y., Kaelber, D. C., Chen, S. S., & Freedman, H., "Advancing Real-World Evidence Generation: Growth and Lessons Learned from the Early Years of Cosmos."** *Applied Clinical Informatics Open* 10(1):e10–e23, April 24, 2026. doi:10.1055/a-2842-3407 (PMC13404524)
@@ -139,9 +175,9 @@ Truveta: a consortium of health systems with 130 million patients. *INTERESTED (
 |---|---|---|
 | COMPANY | 13 | S1 (voice), S2, S3, S4, S5, S10, S15, S16, S17, S18, S19, S20, S22 |
 | INTERESTED | 7 | S7, S8, S9, S11, S23, S24, S25 |
-| INDEPENDENT | 5 | S6, S12, S13, S14, S21 |
+| INDEPENDENT | 14 | S6, S12, S13, S14, S21, S26, S27, S29, S30, S31, S32, S33, S34, S35 |
 
-The evidence base leans heavily on Mayo's own materials. Claims about **results** (reach, accuracy, savings, number of solutions) come almost entirely from Mayo and are written as "Mayo reports…" in the case. The independent sources mainly cover **risk and governance**: consent (S6), the whistleblower allegations (S13, S14), and the governance design (S21).
+Independence: 14 of 34 (41%). Platform **results** still come almost entirely from Mayo and are written as "Mayo reports…". Independent sources cover governance and the lawsuit (S6, S13, S14, S21, S26, S27, S32), industry economics and regulation (S29–S31, S34, S35), and Mayo's finances (S33).
 
 ---
 
@@ -195,11 +231,14 @@ Each quotation is copied from the saved source file. An ellipsis (…) marks omi
 > "Third parties can only take wisdom with them in the form of the finished algorithm or completed analysis."
 > **National Academy of Medicine** case study narrative, describing "data behind glass" (S21, 2022)
 
-> "We think that is interesting, but not sufficient to protect the patient data"
+> "We think that is interesting, but not sufficient to protect the patient data because, especially as you have more and more compute, you can actually figure it out."
 > **Maneesh Goyal, COO, Mayo Clinic Platform**, on HIPAA Safe Harbor de-identification (S8, February 12, 2026)
 
 > "No individual patient record is visible."
 > **Maneesh Goyal** (S8, February 12, 2026)
+
+> "So our tools go in there and replace it with a fictitious person, but leave the clinical notes in there. And then we do a date shift, a randomized date shift of the entire clinical record."
+> **Maneesh Goyal**, on how Mayo de-identifies records (S8, February 12, 2026)
 
 > "In the past two years, 16 companies have gained access to de-identified patient data through licensing deals that have widened Mayo's revenue stream and generated crucial insights for health tech firms eager to commercialize digital products and services. Ethics experts worry, though, that patients' interests are falling by the wayside: They were not notified of the deals or asked to consent to the use of their data for the products under development."
 > **Casey Ross, *STAT*** (S6, June 3, 2020). *Reporter's narrative. The bioethicist and Halamka quotations later in this article are behind the paywall and are **[unverified]**.*
@@ -225,6 +264,18 @@ Each quotation is copied from the saved source file. An ellipsis (…) marks omi
 
 > "AI is not the villain, in my view, but we just have to have these guardrails in place to ensure that in that hunt for the next great health cure fueled by AI, we don't move too fast and look back and say, 'Oh my goodness, what were we doing?'"
 > **Francis Shen** (S14, August 20, 2026)
+
+> "a disturbing set of flaws in Mayo's AI compass"
+> **Lawsuit filed by Traci Tamiko Eto**, as quoted by Fierce Healthcare (S32, July 9, 2026)
+
+> "Ordinarily, if an employee has ethical reservations about how a company is pushing the adoption or progress of AI, they may not have that kind of an option,"
+> **Ben Sobel, assistant professor, University of Wisconsin Law School** (S26, July 17, 2026)
+
+> "It's actually becoming, because the AI systems are quite computationally powerful, more possible to sort of re-identify data points,"
+> **Karola Kreitmair, associate professor, UW-Madison School of Medicine and Public Health** (S26, July 17, 2026)
+
+> "The results of the Mayo Clinic lawsuit may impact how large hospital systems oversee and implement AI and, potentially, whether others blow the whistle in the future."
+> **Simon Spichak, JMIR correspondent** (S27, November 24, 2026)
 
 Mayo Clinic told MPR News that it "categorically denies" the allegations (S14).
 
@@ -267,6 +318,15 @@ Mayo Clinic told MPR News that it "categorically denies" the allegations (S14).
 
 > "By rethinking the role of health systems from passive suppliers into active, incentivized partners, Truveta creates an unprecedented virtuous cycle of data quality and continuous improvement."
 > **Burkhardt et al.**, Truveta employees, on their competing consortium model (S25, July 29, 2026)
+
+> "If we don't start doing something differently, we're going to layer technology on top of existing broken workflows, everything gets more expensive and we don't get the benefits we hope for."
+> **Caroline Pearson, executive director, PHTI** (S31, October 14, 2026)
+
+> "rapid AI deployment by both providers and health plans to support prior authorization and medical billing transactions risks increasing levels of system activity without reducing costs."
+> **Peterson Health Technology Institute** (S30, April 2026)
+
+> "there are no widely adopted organizational practices and procedures to ensure patient safety when clinical AI tools are used."
+> **Joyce, Economou and Silcox, Duke-Margolis** (S29, March 26, 2026)
 
 ---
 
@@ -316,6 +376,8 @@ Mayo Clinic told MPR News that it "categorically denies" the allegations (S14).
 | Outpatient digital appointments | more than 1.04 million (up more than 17%) | 1.2 million (up 17%) |
 | Bold. Forward. Unbound. | — | "$9 billion investment integrating advanced digital capabilities with modern clinical environments". **This includes construction; it is not a $9B AI budget.** |
 
+Independent figures for 2025 (S33, **[unverified]** until the PDF is saved): revenue about $21.5 billion; expenses about $20 billion; net income $1.5 billion; charity care $157 million (0.7% of revenue).
+
 Partnership values: the Google (S4) and Microsoft (S22) agreements disclose **no dollar amounts**.
 
 ### 3.4 Industry and competitors
@@ -327,6 +389,9 @@ Partnership values: the Google (S4) and Microsoft (S22) agreements disclose **no
 | **Epic Cosmos:** contributing organizations / records | over 330 / more than 300 million (39% with more than 5 years of data) | Apr 2026 | S23 |
 | **Truveta:** patients covered | 130 million, "1 in 3 Americans"; founded 2020 by a consortium of health systems | Jul 2026 | S25 |
 | Mayo Clinic Platform: de-identified records | over 15.1 million | Feb 2026 | S17 |
+| U.S. national health expenditure | $5.3 trillion (+7.2%), 18.0% of GDP **[unverified]** | 2024 | S34 |
+| U.S. health-care administrative waste (estimate) | $350 billion a year | 2026 | S30 |
+| AI-enabled devices authorized by the FDA | over 1,700 **[unverified]** | Sep 2026 | S35 |
 
 ### 3.5 Whistleblower allegations (unproven)
 
@@ -335,6 +400,9 @@ Partnership values: the Google (S4) and Microsoft (S22) agreements disclose **no
 | Alleged error rate investigators tried to disguise (MAYA digital assistant) | 67% (alleged) | S13 |
 | Separate whistleblower reports raising similar concerns | 10 (alleged) | S13 |
 | Mayo's written response | 33-page memorandum, late July 2026 | S14 |
+| Claims | Retaliation under the False Claims Act, the ADA and the FMLA | S32 |
+| Internal jobs Eto applied for after her position was eliminated / interviews | 15 / 1 (alleged) | S32 |
+| Status | Mayo's renewed motion to dismiss argued Oct 22, 2026; taken under advisement | S27 |
 
 ### 3.6 Known inconsistencies between sources
 
@@ -344,7 +412,8 @@ Partnership values: the Google (S4) and Microsoft (S22) agreements disclose **no
 | Patient counts | 1.2M / 10M / 15.1M / 40M / 56M | Name the measure every time; prefer S17 |
 | Number of AI solutions | 22 (S3) vs. 128 (S24) | Different scope: Platform-driven vs. all clinical AI |
 | Lawsuit quote wording | "pace on… would" (S13) vs. "pace of… could" (S14) | Quote S13, or paraphrase |
-| Date Eto's job was eliminated | "September 2024" in S13 conflicts with S13's own timeline (after March 2025) | Don't state a date |
+| Date Eto's job was eliminated | "September 2024" in S13 vs. **September 2025** in S27 and S32 | **Resolved:** use September 2025 (two independent sources) |
+| Date of the "poor cultural fit" claim | March 2025 (S13) vs. a performance plan in April 2025 (S32) | May be two events; check the complaint before giving a date |
 | "9 of 10 patients would recommend" Advanced Care at Home | Reported by an earlier AI summary but **not found** in the S10 PDF | Dropped |
 | Platform chief medical officer | Clark Otley at launch (S5); Gelareh Zadeh by 2026 (S20) | Use the right name for the date |
 
@@ -366,25 +435,36 @@ Partnership values: the Google (S4) and Microsoft (S22) agreements disclose **no
 | Jul 2020 | Advanced Care at Home launches | S10 |
 | 2021 | Patient Health Data and Technology Advisory (DaTA) Board created | S21 |
 | 2022 | National Academy of Medicine publishes the Mayo-Google case study, noting the governance tradeoff with "speed and efficiency" | S21 |
-| 2023 | Eto joins Mayo as Director of Research Operations | S13 |
+| Dec 2023 | Eto joins Mayo as Director of Research Operations | S13, S32 |
 | May 2023 | Hospital Israelita Albert Einstein, Sheba Medical Center and University Health Network join the data network (Mercy was first) | S10 |
 | Early 2024 | Eto raises concerns that Platform de-identification processes weren't properly reviewed (alleged) | S13 |
 | 2024 | Halamka named Dwight and Dian Diercks President of Mayo Clinic Platform | S19 |
 | 2024 | Platform reaches 56M patient lives, 9 data partners, 81 developers, 61 providers | S2 |
 | Jul 2024 | A high-risk investigational device allegedly approved without IRB review | S13 |
 | Nov 13, 2024 | Halamka publishes his roadmap for "safe, effective" algorithms | S15 |
-| Early–Mar 2025 | Eto allegedly excluded from meetings after reporting to the legal department; told she was a "poor cultural fit" | S13 |
+| Feb 2025 | Eto files an internal report with Mayo's legal department (alleged) | S32 |
+| Mar–Apr 2025 | Eto allegedly excluded from projects; told she was a "poor cultural fit"; placed on a performance plan | S13, S32 |
+| Sep 2025 | Eto's position eliminated in a restructuring as she returns from medical leave | S27, S32 |
+| Dec 1, 2025 | Eto officially terminated | S32 |
 | **Nov 25, 2025** | Platform_Insights launches, selling data and analytics to health systems worldwide | S12 |
 | Dec 2025 | Platform leaders publish a four-phase responsible-AI framework | S16 |
 | Feb 12, 2026 | COO Goyal describes clean rooms and the Orchestrate cancer-data subscription | S8 |
 | Feb 16, 2026 | npj Health Systems paper: 15.1M patient records, four demonstration studies | S17 |
+| Feb 22, 2026 | Eto files an EEOC charge (right-to-sue letter Apr 17, 2026) | S32 |
 | Mar 3, 2026 | 2025 results: 22 Platform solutions in practice; $9B Bold. Forward. Unbound. program | S3 |
+| Mar 5, 2026 | MPR: Mayo earned $1.5B in 2025; charity care 0.7% of revenue [unverified] | S33 |
+| Mar 26, 2026 | Duke-Margolis white paper finds no widely adopted AI patient-safety practices | S29 |
 | May 5, 2026 | Halamka on KFF podcast: "every algorithm at Mayo has a data card" | S1 |
 | **Jun 2, 2026** | Mayo and Microsoft announce a Mayo-owned frontier AI model for healthcare | S22 |
-| **Jul 2026** (reported Jul 9) | Eto files a federal whistleblower and retaliation lawsuit alleging skipped reviews and a masked error rate | S13 |
+| **Jul 2026** (reported Jul 9; Fierce says "filed Monday") | Eto files a federal whistleblower and retaliation lawsuit alleging skipped reviews and a masked error rate | S13 |
 | Late Jul 2026 | Mayo files a 33-page memorandum disputing the claims; says it "categorically denies" the allegations | S14 |
+| Jul 17, 2026 | WPR coverage with outside academics; re-identification warning | S26 |
 | Aug 20, 2026 | MPR analysis: lawsuit highlights hospitals' race to adopt AI ("if you're not first, you're last") | S14 |
+| Sep 2, 2026 | Mayo renews its motion to dismiss the lawsuit | S27 |
 | Sep 8, 2026 | Mayo's Chief AI Implementation Officer describes the shift from 128 "point solutions" to a whole-patient model | S24 |
+| Oct 14, 2026 | PHTI report (via Axios): payment models block clinical AI | S31 |
+| Oct 22, 2026 | Motion to dismiss argued; taken under advisement | S27 |
+| Nov 24, 2026 | JMIR places the Eto case among the first medical-AI lawsuits | S27 |
 | Dec 10, 2026 | Platform VP Bethke: "we're definitely in the hype cycle" | S9 |
 
 ---

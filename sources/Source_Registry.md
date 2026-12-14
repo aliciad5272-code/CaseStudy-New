@@ -12,10 +12,10 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 21 | Full-text source in `sources/` folder |
-| T2 — Partial | 4 | Partial text, search-derived, or paywalled |
+| T1 — Primary | 27 | Full-text source in `sources/` folder |
+| T2 — Partial | 7 | Partial text, search-derived, or paywalled |
 | T3 — Referenced | 0 | Cited but not in repo; unverified |
-| **Total** | **25** | |
+| **Total** | **34** | |
 
 ### Tier Definitions
 
@@ -82,6 +82,10 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | 14 | "If you're not first, you're last": Mayo lawsuit highlights AI race tensions (`news/2026-08-20_MPR_race-to-use-AI-tensions.pdf` + notes `.md`) | **T1** (VERBATIM PDF) | 2026-08-20 | MPR News | Molly Castle Work | INDEPENDENT: public radio; one quoted expert is INTERESTED (health-data company founder) | Speed versus review tension; Mayo "categorically denies"; 33-page response |
 | 22 | Mayo and Microsoft collaborate on a frontier AI model (`news/2026-06-02_Mayo_Microsoft-frontier-AI-model.pdf` + notes) | **T1** | 2026-06-02 | Mayo Clinic News Network | Andrea Kalmanovitz | COMPANY: joint release with vendor (Microsoft) | Mayo-owned frontier model; Azure Foundry; Farrugia "pipeline to platform" |
 | 24 | Inside Mayo's AI bet with Microsoft (`news/2026-09-08_Beckers_Mayo-Microsoft-AI-bet.pdf` + notes) | **T1** | 2026-09-08 | Becker's Hospital Review | Naomi Diaz | INTERESTED: relays only a Mayo executive (Micky Tripathi, Chief AI Implementation Officer) | 128 AI solutions in practice; shift from point solutions to a foundation model |
+| 26 | Former employee accuses Mayo Clinic leaders of risking patient data in adopting AI (`news/2026-07-17_WPR_lawsuit-patient-data-AI.pdf` + notes `.md`) | **T1** (VERBATIM PDF) | 2026-07-17 | Wisconsin Public Radio | Hope Kirwan | INDEPENDENT: public radio; original reporting with two outside academics (UW Law, UW-Madison medicine); lawsuit contents are ALLEGATIONS | Lawsuit says concerns about de-identification review for Mayo Clinic Platform were dismissed; MAYA error rates; Mayo statement; re-identification risk from AI |
+| 31 | The barriers to realizing AI's promise in health care (`news/2026-10-14_Axios_barriers-AI-promise.pdf` + notes `.md`) | **T1** | 2026-10-14 | Axios | Caitlin Owens | INDEPENDENT: staff reporter; reports a new (Oct 2026) PHTI report and quotes PHTI's director; Mayo not mentioned | Clinical AI blocked by evidence, liability, workflow and payment barriers; admin AI spreads because it pays |
+| 32 | Former Mayo Clinic research director sues system over alleged retaliation for raising AI practice concerns (`news/2026-07-09_Fierce_Mayo-retaliation-suit.pdf` + notes `.md`) | **T1** | 2026-07-09 | Fierce Healthcare | Cailey Gleeson | INDEPENDENT: trade-outlet staff reporter drawing on the complaint; Mayo statement included; contents are ALLEGATIONS | Precise lawsuit timeline (Dec 2023 to Apr 2026); False Claims Act, ADA, FMLA claims; confirms Sept 2025 position elimination |
+| 33 | Mayo Clinic earned $1.5 billion profit in 2025, but is still below average in charity care (`news/2026-03-05_MPR_Mayo-2025-profit-charity-care.md`) | T2 (web-tool reading; PDF pending) | 2026-03-05 | MPR News | Molly Castle Work | INDEPENDENT: public radio; two outside analysts | 2025 revenue ~$21.5B, expenses ~$20B, net income $1.5B; charity care 0.7% of revenue |
 
 ---
 
@@ -97,6 +101,11 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | 23 | Advancing Real-World Evidence Generation: Early Years of Cosmos | T2 (abstract only) | 2026-04-24 | *ACI Open* (Thieme), peer-reviewed | INTERESTED: describes Epic's own platform; author affiliations to confirm in full text | `reports/2026-04-24_ACIOpen_Epic-Cosmos-early-years.pdf` + notes | Competitor: 330+ orgs, 300M+ records; single-vendor bias |
 | 25 | From fragmented records to living evidence: Truveta | **T1** | 2026-07-29 | *JAMIA Open* (Oxford), peer-reviewed | INTERESTED: "All authors are employees of Truveta Inc." | `reports/2026-07-29_JAMIAOpen_Truveta-platform.pdf` + notes | Competitor: 130M patients (1 in 3 Americans); health-system consortium model |
 | 12 | Mayo unveils global data and insights platform | **T1** | 2025-11-25 | AHA Center for Health Innovation | INDEPENDENT: industry association (summarizes Mayo's announcement) | `reports/2025-11-25_AHA_Platform-Insights-launch.md` | Platform_Insights; 26 PB of data offered to other health systems |
+| 27 | The First Lawsuits at the Center of Medical AI Adoption | **T1** (VERBATIM PDF; cookie-banner text interleaved in extraction) | 2026-11-24 | *Journal of Medical Internet Research*, News and Perspectives (Simon Spichak, JMIR Correspondent) | INDEPENDENT: journal correspondent; reports Mayo's position; lawsuit contents are ALLEGATIONS | `reports/2026-11-24_JMIR_first-medical-AI-lawsuits.pdf` + notes | Eto case in context of first medical-AI lawsuits; position eliminated Sept 2025; motion to dismiss argued Oct 22, 2026, under advisement |
+| 29 | AI Safety in Health Systems: Building Infrastructure and Strengthening Risk Management Practices | **T1** | 2026-03-26 | Duke-Margolis Institute for Health Policy (white paper; funded by the Duke Endowment) | INDEPENDENT: university policy institute; Mayo not mentioned; workshop included vendors, FDA, HHS, CHAI | `reports/2026-03-26_DukeMargolis_AI-safety-in-health-systems.pdf` + notes | No widely adopted AI patient-safety practices; fragmented regulation; governance and accountability across tool lifecycle |
+| 30 | Administrative AI: Current Use and Potential Impact | **T1** | 2026-04 | Peterson Health Technology Institute (Industry Insight) | INDEPENDENT: nonprofit research institute (funding not stated in PDF); Mayo not mentioned | `reports/2026-04_PHTI_administrative-AI.pdf` + notes | $350B admin waste; AI in prior auth and billing may raise activity without cutting costs |
+| 34 | National Health Expenditure Fact Sheet | T2 (web-tool reading; PDF pending) | 2026-06-24 (2024 data) | Centers for Medicare & Medicaid Services | INDEPENDENT: federal statistics | `reports/2026-06_CMS_NHE-fact-sheet.md` | NHE $5.3T in 2024, +7.2%, 18.0% of GDP |
+| 35 | Artificial Intelligence-Enabled Medical Devices (resource page) | T2 (web-tool reading; PDF pending) | current as of 2026-12-09 | U.S. FDA, Digital Health Center of Excellence | INDEPENDENT: federal regulator | `reports/2026-12_FDA_AI-enabled-devices-list.md` | Over 1,700 AI-enabled devices authorized as of Sept 2026 |
 
 ---
 
@@ -128,5 +137,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | Vendor technical content | Medium | T2-T3 | INTERESTED by construction; useful for product facts, not for market claims |
 
 ---
+
+> Note: #28 (Lu et al., ACM CSCW 2026, a study of patient consent for sharing de-identified data) was registered and then removed at Alicia's request on 2026-12-14 because it has no connection to Mayo. The number is retired so that #29–#31 keep their IDs.
 
 *Updated by Claude (add-sources procedure). Last updated: 2026-12-14.*

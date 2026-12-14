@@ -18,6 +18,15 @@ Claude found and summarized these candidate sources for you to review. Each file
 | 12 | reports | `2025-03-26_McKinsey_GenAI-in-healthcare-2025.md` | Industry/analyst report (survey) | INTERESTED |
 | 13 | news | `2026-07-09_MPR_whistleblower-lawsuit-AI.md` | News (lawsuit coverage) | INDEPENDENT |
 | 14 | news | `2026-08-20_MPR_race-to-use-AI-tensions.md` | News (analysis) | INDEPENDENT |
+| 26 | news | `2026-07-17_WPR_lawsuit-patient-data-AI.md` (+ PDF, added 2026-12-14) | News (lawsuit coverage, outside experts) | INDEPENDENT |
+| 27 | reports | `2026-11-24_JMIR_first-medical-AI-lawsuits.md` (+ PDF, added 2026-12-14) | Journal news feature | INDEPENDENT |
+| 29 | reports | `2026-03-26_DukeMargolis_AI-safety-in-health-systems.md` (+ PDF, added 2026-12-14) | Policy white paper | INDEPENDENT |
+| 30 | reports | `2026-04_PHTI_administrative-AI.md` (+ PDF, added 2026-12-14) | Nonprofit research report | INDEPENDENT |
+| 31 | news | `2026-10-14_Axios_barriers-AI-promise.md` (+ PDF, added 2026-12-14) | News (report coverage) | INDEPENDENT |
+| 32 | news | `2026-07-09_Fierce_Mayo-retaliation-suit.md` (+ PDF, added 2026-12-14) | News (lawsuit coverage) | INDEPENDENT |
+| 33 | news | `2026-03-05_MPR_Mayo-2025-profit-charity-care.md` (found by Claude while drafting the Supplement; PDF pending) | News (financial analysis) | INDEPENDENT |
+| 34 | reports | `2026-06_CMS_NHE-fact-sheet.md` (found by Claude while drafting the Supplement; PDF pending) | Government statistics | INDEPENDENT |
+| 35 | reports | `2026-12_FDA_AI-enabled-devices-list.md` (found by Claude while drafting the Supplement; PDF pending) | Government regulator | INDEPENDENT |
 
 ## Gaps to fill
 - More executive voice: a video keynote or a second podcast with Halamka (e.g., PlatforMed 2026, Tomorrow's Cure).

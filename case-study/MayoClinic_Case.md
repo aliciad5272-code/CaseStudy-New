@@ -37,3 +37,35 @@ The case for a platform rested on a gap in the industry. Many AI tools never mad
 Mayo's own data had a limit, too. Despite seeing 10 million patients, Mayo "mostly sees people from the Midwest, Arizona and Florida, meaning the data are not representative of populations around the world" [S10]. An algorithm trained on one population could fail on another. "The question is, 'Are we going to be able to take technologies, like emerging AI, and make them fair, appropriate, valid, equitable and safe? How can you reach even beyond Mayo Clinic's extraordinary data and harness the data of the world?'" Halamka asked [S10].
 
 That ambition set the Platform's course. It would need partners, other health systems and technology companies, and partners would need access to patient data.
+
+## 4. Data Behind Glass, 2019–2022
+
+In September 2019, Mayo Clinic and Google announced a 10-year strategic partnership [S4]. Google Cloud would "secure and store Mayo Clinic's data," but Mayo "will continue to control access and use of its patient data" [S4]. Halamka took charge of the new Platform on January 1, 2020 [S5].
+
+The design answered a question every partner would ask: how could outsiders learn from Mayo's records without taking them? Mayo built a private container inside Google Cloud, and "Google is not able to access Mayo data independently since Mayo holds the key" [S21]. Approved partners could use a de-identified copy to build and test algorithms, "but the data never leaves the Mayo container." Partners could "only take wisdom with them in the form of the finished algorithm or completed analysis." Mayo called this "data behind glass" [S21].
+
+De-identification was slow work. Mayo spent January to April 2020 on structured data such as medications and lab results, then April to August on clinical notes, which leaders called "a much more difficult task" [S21]. A note mentioning "this senator" could give a patient away. Data requests went to a review group called "One Table," which reported to Mayo's board of governors. Leaders admitted that "the tradeoff with establishing a multi-level governance structure is speed and efficiency" [S21].
+
+Not everyone was reassured. In June 2020, STAT reported that "16 companies have gained access to de-identified patient data through licensing deals" in the previous two years. Ethics experts worried because patients "were not notified of the deals or asked to consent to the use of their data" [S6]. In STAT's summary, Mayo executives described a "cycle of innovation in which privacy and progress are not mutually exclusive" [S6]. In 2021 Mayo created a patient advisory group, the Health Data and Technology Advisory (DaTA) Board, to weigh in on data sharing [S21].
+
+For other health systems, Mayo's advice was "starting small, thinking big, and moving fast" [S21]. Speed was part of the model from the start.
+
+## 5. Scaling and Selling, 2023–2026
+
+By 2024 the Platform had grown from a Mayo project into a network. Nine data partners on four continents had joined, covering 56 million patient lives, an increase of about 29 million in a single year [S2]. The number of companies building solutions on the Platform nearly doubled, to 81, and 61 health care providers were using Platform-based tools in their workflows [S2]. Mayo's own share was about 15.1 million de-identified patient records [S17].
+
+Mayo then began to sell more of what it had built. Platform_Orchestrate, aimed at drug and device makers, paired Mayo data with Mayo specialists and laboratories, and access was "subscription based" [S8]. Platform_Insights, launched in November 2025, offered health systems worldwide analytics drawn from 26 petabytes of clinical data [S12]. Inside Mayo, 22 Platform-driven solutions were in clinical practice by the end of 2025 [S3].
+
+Growth sharpened the privacy question. Maneesh Goyal, the Platform's chief operating officer, argued that standard HIPAA de-identification was "not sufficient to protect the patient data because, especially as you have more and more compute, you can actually figure it out" [S8]. Mayo's answer was to go further. It replaced each patient with "a fictitious person," shifted every date by a random amount, and kept the data inside a controlled container. "No individual patient record is visible," Goyal said [S8].
+
+The pitch to partners rested on trust. Each new partner, product and data source added value. Each also added another place where that trust could be tested.
+
+## 6. From Google to Microsoft
+
+In 2019 Mayo had made Google Cloud the "cornerstone" of its digital transformation [S4]. The June 2026 announcement went further. Mayo and Microsoft would together build "a frontier AI model designed specifically for healthcare," combining Mayo's expertise and de-identified clinical data with Microsoft's AI and cloud capabilities [S22]. Mayo would own the model. It would be tested first inside Mayo's own clinical environment, and Microsoft planned to offer it to other organizations through its Azure Foundry service [S22]. Neither company disclosed financial terms.
+
+Mayo's CEO, Gianrico Farrugia, framed the deal as the next step in the Platform's story: "Seven years ago, we launched Mayo Clinic Platform to move healthcare from a pipeline to a platform model" [S22]. Microsoft AI's chief executive, Mustafa Suleyman, was blunter: "Frontier medical intelligence is around the corner" [S22].
+
+For Micky Tripathi, the chief AI implementation officer, the model answered a limit of the Platform's success. Mayo had 128 clinical AI tools in practice, but each was a "point solution" for one disease or specialty [S24]. "What if we looked at every patient and their entire story?" he asked [S24].
+
+The deal raised the stakes of every earlier choice. A model built from whole patient histories, and offered to other organizations, would put Mayo's de-identification and review processes under more pressure than ever.

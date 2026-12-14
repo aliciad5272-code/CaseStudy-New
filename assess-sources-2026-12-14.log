@@ -246,3 +246,238 @@ T1: 21 | T2: 4 (#6 STAT, #7 Becker's 2022, #11 McKinsey, #23 Cosmos abstract) | 
 
 ## Go / No-Go
 **YELLOW: proceed with writing.** The content is excellent (4.75/5), but balance is at the minimum. Write Mayo, Microsoft, Epic and Truveta claims as attributed claims. Add independent sources while drafting, before verification.
+
+---
+
+# Update 6: re-run on request (2026-12-14, about 6:10 PM ET)
+
+## What changed since Update 5
+- **No new or changed sources.** All 50 source files in `sources/` have modification times earlier than Update 5. `Source_Registry.md` and `SOURCE_SHORTLIST.md` match the copies used for Update 5 except for line endings.
+- No unregistered files found. `/add-sources` is not needed.
+- Since Update 5, the Additional Sources document was completed and Main Case Sections 1–4 were drafted. Every quote in them matched the source PDFs. No source turned out to be unusable.
+
+## Tier breakdown
+T1: 21 | T2: 4 (#6 STAT, #7 Becker's 2022, #11 McKinsey, #23 Cosmos abstract) | T3: 0 | **Total: 25**
+
+## Scores (unchanged)
+| Dimension | Score | Gate |
+|---|---|---|
+| Depth | 5/5 | GREEN |
+| Breadth | 5/5 | GREEN |
+| Reliability | 4/5 | GREEN: #1 KFF is an EDITED transcript; quotes from it are marked as such |
+| Completeness | 5/5 | GREEN |
+| **Average** | **4.75** | GREEN |
+
+## Independence cap
+- Independent: #6, #12, #13, #14, #21 = **5 of 25 = 20%**, exactly at 1/5. **Cap: YELLOW.**
+- Adding any COMPANY or INTERESTED source without an independent one would drop the share below 20% and the gate to RED.
+- To reach GREEN (above 1/3), about 8 more independent sources are needed (13/33 = 39%). Targets as in Update 5. The most useful ones for the remaining writing are independent coverage of the Microsoft deal (Main Case Section 6) and an independent comparison of Cosmos, Truveta and Mayo Clinic Platform (Technical Supplement).
+
+## Go / No-Go
+**YELLOW: proceed with writing.** Same result as Update 5. Keep writing Mayo, Microsoft, Epic and Truveta claims as attributed claims, and add only independent sources from here on.
+
+---
+
+# Update 7: Alicia uploaded 7 PDFs (2026-12-14, about 6:20 PM ET)
+
+## Upload check
+Each PDF was converted to text and compared word by word with the sources already registered.
+
+| Upload | Matches | Result |
+|---|---|---|
+| npj Health Systems, MCP real-world research | #17 | Duplicate (same text). Not added. |
+| Epic Cosmos, PubMed abstract | #23 | Duplicate (same abstract; still T2). Not added. |
+| Truveta, JAMIA Open (PMC) | #25 | Duplicate (same text). Not added. |
+| Becker's, "Inside Mayo's AI bet with Microsoft" | #24 | Duplicate (same text). Not added. |
+| NAM, *Sharing Health Data*, Mayo-Google chapter | #21 | Duplicate (same text). Not added. |
+| AHA Center for Health Innovation landing page | new | **Not a case source.** No mention of Mayo or Mayo Clinic Platform. Not added. |
+| HBR "Digital Transformation" topic page | new | **Not a case source.** A list of HBR article titles, none about Mayo or health-care data platforms. Not added. |
+
+Tier breakdown unchanged: T1 21 | T2 4 | T3 0 | **Total 25**.
+
+## Independence question raised by the AHA page
+The AHA landing page says the AHA Center for Health Innovation "works with hospital and health system leaders" to help them innovate. #12 is an item from that Center's Market Scan. It mostly restates Mayo's Platform_Insights announcement and links to Mayo's own release, with one paragraph of the AHA's own framing ("platformization").
+- The AHA is a hospital trade association, so it has an interest in how hospitals are portrayed.
+- #7 was reclassified as INTERESTED for relaying only Mayo's own account. Applying the same rule, #12 is arguably INTERESTED.
+- **If #12 is reclassified:** independent share = 4 of 25 = **16%**, below 1/5. **Gate: RED.** Two new independent sources would restore YELLOW (6 of 27 = 22%).
+- **If #12 stays INDEPENDENT:** 5 of 25 = 20%. Gate: YELLOW (unchanged).
+- **Status: pending Alicia's decision.** The registry is unchanged until then.
+
+## Scores (unchanged)
+Depth 5 | Breadth 5 | Reliability 4 | Completeness 5 | **Average 4.75**
+
+## Go / No-Go
+**YELLOW as currently classified, but fragile.** The honest reading of #12 puts the gate at RED. Either way, the next sources added should be independent: news coverage of the June 2026 Microsoft deal, and an independent comparison of data platforms.
+
+---
+
+# Update 8: Alicia added the WPR lawsuit article (2026-12-14, about 6:30 PM ET)
+
+New: **#26 Wisconsin Public Radio, "Former employee accuses Mayo Clinic leaders of risking patient data in adopting AI"** (Hope Kirwan, 2026-07-17). T1, VERBATIM PDF. **INDEPENDENT:** original public radio reporting with Mayo's statement and two outside academics (Ben Sobel, UW Law; Karola Kreitmair, UW-Madison School of Medicine and Public Health). All quotes in the note were checked against the PDF.
+
+## What it adds
+- The first independent source with **outside expert voices** on the lawsuit (Breadth: the critic and academic perspective).
+- WPR reports that the lawsuit says concerns about de-identification review **for the Mayo Clinic Platform** were dismissed. That links the allegations directly to the protagonist's unit.
+- Kreitmair on re-identification risk from powerful AI systems: an independent challenge to "data behind glass."
+
+## Tier breakdown
+T1: 22 | T2: 4 | T3: 0 | **Total: 26**
+
+## Scores
+Depth 5 | Breadth 5 | Reliability 4 | Completeness 5 | **Average 4.75** (unchanged; the source strengthens Breadth, which was already 5)
+
+## Independence cap
+- With #12 counted as INDEPENDENT: #6, #12, #13, #14, #21, #26 = **6 of 26 = 23%.** Cap: **YELLOW** (now above the 1/5 floor rather than on it).
+- With #12 reclassified as INTERESTED (decision still pending): 5 of 26 = **19%.** Cap: **RED.** One more independent source would restore YELLOW (6 of 27 = 22%).
+- To reach GREEN (above 1/3): **5 more** independent sources (11 of 31 = 35%), or **6 more** if #12 is reclassified (11 of 32 = 34%).
+
+## Go / No-Go
+**YELLOW: proceed with writing** as currently classified. The #12 decision decides whether the margin holds.
+
+---
+
+# Update 9: Alicia added the JMIR article (2026-12-14, about 6:35 PM ET)
+
+New: **#27 *Journal of Medical Internet Research*, "The First Lawsuits at the Center of Medical AI Adoption"** (Simon Spichak, JMIR Correspondent, 2026-11-24; doi:10.2196/116575). T1. **INDEPENDENT.** All quotes in the note were checked against the PDF. Two short complaint phrases were checked in layout mode, because a cookie banner is interleaved in the plain-text extraction.
+
+## What it adds
+- **Resolves a known inconsistency:** Eto's position was eliminated in **September 2025**, not "September 2024" as MPR (#13) printed.
+- **Current lawsuit status:** Mayo renewed a motion to dismiss on Sept 2, 2026. It was argued Oct 22, 2026 and taken under advisement. This is the latest independent status in the source base.
+- Industry context: the Eto case alongside the first ambient-AI-scribe lawsuits and the UnitedHealthcare nH Predict case, which helps the Technical Supplement.
+
+## Tier breakdown
+T1: 23 | T2: 4 | T3: 0 | **Total: 27**
+
+## Scores
+Depth 5 | Breadth 5 | Reliability **5** (up from 4: independent cross-checks now exist for the lawsuit facts and resolve a date error; the KFF interview is still EDITED) | Completeness 5 | **Average 5.0**
+
+## Independence cap
+- With #12 counted as INDEPENDENT: #6, #12, #13, #14, #21, #26, #27 = **7 of 27 = 26%.** Cap: **YELLOW.**
+- With #12 reclassified (decision pending): 6 of 27 = 22%. Cap: still **YELLOW**. The RED risk is gone either way.
+- To reach GREEN (above 1/3): **4 more** independent sources (11 of 31 = 35%), or **5 more** if #12 is reclassified (11 of 32 = 34%).
+- Balance note: 5 of the 7 independent sources concern the lawsuit or consent. The next ones should cover the business side: the Microsoft deal, the economics of the industry, or competitors.
+
+## Go / No-Go
+**YELLOW: proceed with writing.** The content scores are now at the maximum. Only the independence share is holding the gate below GREEN.
+
+---
+
+# Update 10: Alicia added the Lu et al. consent study (2026-12-14, about 6:40 PM ET)
+
+New: **#28 Lu et al., "We Need Granular Sharing of De-Identified Data—But Will Patients Engage?"** *Proc. ACM HCI* (CSCW), April 2026, doi:10.1145/3788079. T1, peer-reviewed. **INDEPENDENT:** authors at six universities and medical centers; funded by NIH/NHGRI (R01HG011066); Mayo is not mentioned. Quotes and figures in the note were checked against the PDF.
+
+## What it adds
+- Independent, empirical evidence on the consent tension (16 health-system leaders; 523 patients). Under HIPAA, de-identified data can be used without consent, but that practice is "increasingly being questioned."
+- Every institution studied used all-or-nothing consent. Leaders saw de-identified data as low-risk; patients were less sure.
+- Supports Technical Supplement concepts (de-identification, consent models) and a discussion question.
+
+## Tier breakdown
+T1: 24 | T2: 4 | T3: 0 | **Total: 28**
+
+## Scores
+Depth 5 | Breadth 5 | Reliability 5 | Completeness 5 | **Average 5.0**
+
+## Independence cap
+- With #12 counted as INDEPENDENT: **8 of 28 = 29%.** Cap: **YELLOW.**
+- With #12 reclassified (decision pending): 7 of 28 = 25%. Cap: **YELLOW.**
+- To reach GREEN (above 1/3): **3 more** independent sources (11 of 31 = 35%), or **4 more** if #12 is reclassified (11 of 32 = 34%).
+- Balance: 6 of 8 independent sources concern the lawsuit, consent or data sharing. The remaining gaps are independent coverage of the **business side**: the Microsoft deal, industry economics (e.g., Axios and the PHTI report), and competitors.
+
+## Go / No-Go
+**YELLOW: proceed with writing.** Three more independent business-side sources would make it GREEN.
+
+---
+
+# Update 11: Alicia added 3 business-side sources (2026-12-14, about 6:45 PM ET)
+
+New, all T1 and **INDEPENDENT**, with quotes and figures checked against the PDFs:
+- **#29 Duke-Margolis, "AI Safety in Health Systems"** (white paper, 2026-03-26; funded by the Duke Endowment). Governance benchmark: no widely adopted AI patient-safety practices; fragmented regulation.
+- **#30 PHTI, "Administrative AI: Current Use and Potential Impact"** (April 2026). The upload had a random file name; it was identified from its contents. Industry economics: $350B in administrative waste; AI may raise activity without cutting costs. Funding is not stated in the PDF.
+- **#31 Axios, "The barriers to realizing AI's promise in health care"** (Caitlin Owens, 2026-10-14). Reports a **separate, October 2026 PHTI report**, not #30. Clinical AI faces evidence, liability, workflow and payment barriers.
+
+None mentions Mayo. They support the Technical Supplement (industry economics, governance) rather than Mayo-specific facts.
+
+## Tier breakdown
+T1: 27 | T2: 4 | T3: 0 | **Total: 31**
+
+## Scores
+Depth 5 | Breadth 5 | Reliability 5 | Completeness 5 | **Average 5.0**
+
+## Independence cap
+- With #12 counted as INDEPENDENT: #6, #12, #13, #14, #21, #26, #27, #28, #29, #30, #31 = **11 of 31 = 35.5%.** Above 1/3: **no cap. Gate: GREEN.**
+- With #12 reclassified as INTERESTED (Alicia's decision still pending): 10 of 31 = 32.3%. Cap: **YELLOW.** One more independent source would make it GREEN (11 of 32 = 34.4%).
+- Balance is now better: of the 11, five concern the lawsuit or consent (#6, #13, #14, #26, #27), three cover industry economics and governance (#29, #30, #31), and three cover Mayo's platform and data sharing (#12, #21, #28).
+- Remaining gap: still no independent coverage of the **Microsoft deal** with outside voices.
+
+## Go / No-Go
+**GREEN as currently classified.** The margin is thin: the result depends on the #12 decision. If #12 is reclassified, add one more independent source, ideally on the Microsoft deal, to keep GREEN.
+
+---
+
+# Update 12: #28 removed at Alicia's request (2026-12-14, about 6:50 PM ET)
+
+Alicia removed **#28 (Lu et al., ACM CSCW 2026)**. It was independent but did not mention Mayo. It was removed from the registry and shortlist, and #28 is retired so that #29–#31 keep their IDs. No document cited it.
+
+## Tier breakdown
+T1: 26 | T2: 4 | T3: 0 | **Total: 30**
+
+## Scores
+Depth 5 | Breadth 5 | Reliability 5 | Completeness 5 | **Average 5.0**
+
+## Independence cap
+- With #12 counted as INDEPENDENT: #6, #12, #13, #14, #21, #26, #27, #29, #30, #31 = **10 of 30 = 33.3%, exactly 1/3.** The gate requires *above* 1/3 for no cap, so the cap is **YELLOW**.
+- With #12 reclassified (decision pending): 9 of 30 = 30%. Cap: **YELLOW.**
+- Back to GREEN: **1 more** independent source (11 of 31 = 35.5%), or **2 more** if #12 is reclassified (11 of 32 = 34.4%). Best target: independent coverage of the Microsoft deal, which also fills the remaining content gap.
+
+## Go / No-Go
+**YELLOW: proceed with writing.** One independent source about Mayo, ideally the Microsoft deal, restores GREEN.
+
+---
+
+# Update 13: Alicia added the Fierce Healthcare lawsuit article (2026-12-14, about 6:55 PM ET)
+
+New: **#32 Fierce Healthcare, "Former Mayo Clinic research director sues system over alleged retaliation for raising AI practice concerns"** (Cailey Gleeson, 2026-07-09). T1. **INDEPENDENT:** reported from the complaint, with Mayo's statement. Quotes were checked against the PDF.
+
+## What it adds
+- The most precise independent timeline of the dispute: Eto joined in Dec 2023; reported internally in Feb 2025; was put on a performance plan in Apr 2025; her position was eliminated in Sept 2025; she was terminated Dec 1, 2025; EEOC charge Feb 22, 2026; right-to-sue letter Apr 17, 2026.
+- Lists a **False Claims Act** retaliation claim, which JMIR (#27) omits.
+- A second independent confirmation of the **September 2025** date (MPR's "September 2024" is an error).
+- **New possible discrepancy:** MPR (#13) has a "poor cultural fit" remark in March 2025; Fierce has the performance plan in April 2025. These may be separate events. Check the complaint before giving a date.
+
+## Tier breakdown
+T1: 27 | T2: 4 | T3: 0 | **Total: 31** (#28 retired)
+
+## Scores
+Depth 5 | Breadth 5 | Reliability 5 | Completeness 5 | **Average 5.0**
+
+## Independence cap
+- With #12 counted as INDEPENDENT: #6, #12, #13, #14, #21, #26, #27, #29, #30, #31, #32 = **11 of 31 = 35.5%.** Above 1/3: **no cap. Gate: GREEN.**
+- With #12 reclassified (decision pending): 10 of 31 = 32.3%. **YELLOW**; one more independent source needed.
+- Balance caution: 6 of the 11 independent sources (#6, #13, #14, #26, #27, #32) concern the lawsuit or consent. The Microsoft deal still has no independent coverage with outside voices.
+
+## Go / No-Go
+**GREEN as currently classified**, with no margin to spare if #12 is reclassified.
+
+---
+
+# Update 14: gap-filling sources added while drafting the Technical Supplement (2026-12-14, about 7:10 PM ET)
+
+At Alicia's instruction ("If Claude finds a gap while writing… find the source, add it to sources/, and then continue"), Claude added three sources for numbers the Supplement needed:
+- **#33 MPR News, "Mayo Clinic earned $1.5 billion profit in 2025…"** (2026-03-05). INDEPENDENT. Gap: Mayo's total revenue (Mayo's own release gives only operating income and margin).
+- **#34 CMS National Health Expenditure Fact Sheet** (2024 data). INDEPENDENT (federal). Gap: size of U.S. health spending.
+- **#35 FDA AI-enabled medical devices page** (current as of 2026-12-09). INDEPENDENT (federal). Gap: an update to S15's mid-2024 count of 950.
+
+All three were read through a web tool and are **T2 until Alicia saves PDFs**. Their figures are logged as verification debt.
+
+## Tier breakdown
+T1: 27 | T2: 7 | T3: 0 | **Total: 34** (#28 retired)
+
+## Scores
+Depth 5 | Breadth 5 | Reliability 5 (T2 share rises to 7 of 34, which is still low) | Completeness 5 | **Average 5.0**
+
+## Independence cap
+- With #12 counted as INDEPENDENT: **14 of 34 = 41%.** No cap. **GREEN.**
+- With #12 reclassified: 13 of 34 = 38%. Still **GREEN.** The AHA decision no longer changes the gate.
+
+## Go / No-Go
+**GREEN.**
