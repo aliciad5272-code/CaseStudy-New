@@ -13,9 +13,9 @@ Central registry of all source materials for the case study, with quality tier c
 | Tier | Count | Description |
 |------|-------|-------------|
 | T1 — Primary | 0 | Full-text source in `sources/` folder |
-| T2 — Partial | 14 | Partial text, search-derived, or paywalled |
+| T2 — Partial | 16 | Partial text, search-derived, or paywalled |
 | T3 — Referenced | 0 | Cited but not in repo; unverified |
-| **Total** | **14** | |
+| **Total** | **16** | |
 
 ### Tier Definitions
 
@@ -51,7 +51,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 ## Primary Interviews & Transcripts
 
-> All 12 entries are AI summary notes (Claude web fetch, 2026-12-14), not verbatim captures. They are T2 until the full text or PDF is saved beside each note, and no quotation may be treated as verbatim until checked against the original.
+> Counts describe a fresh Git checkout. Local study extracts are deliberately excluded from Git. See [evidence review](../research/evidence-review.md) before reassessing. Verify all quotations against the publisher; paraphrase the edited KFF transcript.
 
 | # | Source | Tier | Date | Speakers | Independence | Local File | Key Content |
 |---|--------|------|------|----------|--------------|------------|-------------|
@@ -65,6 +65,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 |---|--------|------|------|------|--------------|------------|----------|
 | 2 | Mayo Clinic 2024 performance release | T2 | 2025-03-05 | Annual results (nonprofit; no SEC filing) | COMPANY: self-reported, unaudited summary | `financial/2025-03-05_Mayo_2024-performance.md` | $275M operating income (1.4%); Platform reaches 56M lives, 81 developers, 61 providers |
 | 3 | Mayo Clinic 2025 performance release | T2 | 2026-03-03 | Annual results | COMPANY: self-reported, unaudited summary | `financial/2026-03-03_Mayo_2025-performance.md` | $473M operating income (2.3%); $9B Bold. Forward. Unbound.; 22 Platform solutions in practice |
+| 15 | Mayo Clinic consolidated financial report | T2 | 2026-03-02 | Audited statements, p. 6 | COMPANY: external audit, not a Platform P&L | `financial/2026-03-02_Mayo_audit.md` | 2024 and 2025 operating income bridge |
 
 ---
 
@@ -97,6 +98,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Type | Independence | URL/File | Key Content |
 |---|--------|------|------|------|--------------|----------|-------------|
+| 16 | Eto v. Mayo Clinic | T2 | 2026-11-23 | Federal docket snapshot | INDEPENDENT procedural record, not proof of allegations | `news/2026-11-23_Eto_docket.md` | Entries 27–31; check for later developments |
 
 ---
 
@@ -118,4 +120,4 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 ---
 
-*Updated by Claude (add-sources procedure). Last updated: 2026-12-14.*
+*Updated by Claude and Perplexity. Last updated: 2026-12-14.*

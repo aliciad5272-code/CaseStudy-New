@@ -48,3 +48,10 @@ Each session records what was planned, the main actions and prompts, where the A
 - Gather sources into `sources/`: Halamka interviews and keynotes, Mayo annual performance reports, news coverage (Google Cloud partnership, Platform partners), and industry reports on health-care AI and data platforms.
 - Register and assess the sources.
 - Commit in GitHub Desktop.
+
+## Perplexity review | December 14, 2026, 5:14 PM ET start
+
+- Prior state: Claude had registered 14 partial sources. Request: “Yes, go ahead and work in my GitHub repository alongside Claude”. Goal: strengthen evidence before drafting.
+- Perplexity opened all 14 cited URLs for selected checks, found Mayo’s audited statements and the court docket, and aligned nine conflicting shortlist IDs with the registry. See [the review](research/evidence-review.md) for evidence, limitations and corrections.
+- Useful finding: the audit lets us reconcile operating income without mistaking Mayo-wide results or construction spending for Platform returns. The KFF transcript is edited, so paraphrase rather than claiming audio accuracy.
+- Handoff: four study extracts prepared separately for local use. Git-only counts stay T2. Next: install the local copies, reassess, read READING_A_CASE.md before drafting, and personally check all facts used. This entry records AI work, not a student attestation.
