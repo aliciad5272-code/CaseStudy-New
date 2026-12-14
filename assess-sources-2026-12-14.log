@@ -1,0 +1,117 @@
+# Source Assessment Report
+
+Generated: 2026-12-14
+Case: Mayo Clinic: Mayo Clinic Platform: Building a Data and AI Platform for Health Care
+Protagonist: John Halamka, President, Mayo Clinic Platform
+
+## Source Tier Breakdown
+
+| Tier | Count | Sources |
+|------|-------|---------|
+| T1 — Primary (in repo) | 0 | none |
+| T2 — Partial | 12 | #1–#12 (all are AI summary notes; no full text saved yet) |
+| T3 — Referenced only | 0 | none |
+| **Total** | **12** | |
+
+## Source Type Distribution
+
+| Type | Count | T1 | T2 | T3 |
+|------|-------|----|----|----|
+| Primary Interviews | 1 | 0 | 1 | 0 |
+| Financial Documents | 2 | 0 | 2 | 0 |
+| News Coverage | 6 | 0 | 6 | 0 |
+| Industry Reports | 3 | 0 | 3 | 0 |
+| Other | 0 | 0 | 0 | 0 |
+
+## Assessment Scores
+
+| Dimension | Score | Gate | Summary |
+|-----------|-------|------|---------|
+| Depth | 3/5 | YELLOW | One recent long-form Halamka interview plus several executive quotes, but little first-person account of specific decisions (why Google, why license data, why sell Insights) |
+| Breadth | 3/5 | YELLOW | All four source types are present and span 2019–2026; one critical outside voice (STAT); no competitor, patient or regulator sources |
+| Reliability | 2/5 | RED | Zero T1 sources: every file is an AI summary. The financials are self-reported release text, not audited statements |
+| Completeness | 3/5 | YELLOW | Enough for a draft timeline and data table; thin on competitive landscape for the Supplement |
+| **Overall** | **2.75/5** | **RED (minimum-viable gate fails, see below)** | |
+
+## Source Integrity
+
+| Source | Tier | Independence | Specific interest | Processing |
+|--------|------|--------------|-------------------|------------|
+| 1 KFF / Halamka | T2 | COMPANY voice | Protagonist describing his own program | EDITED (KFF: AI-assisted transcript, staff-edited) |
+| 2 Mayo 2024 results | T2 | COMPANY | Self-reported | Summary notes |
+| 3 Mayo 2025 results | T2 | COMPANY | Self-reported | Summary notes |
+| 4 Google deal release | T2 | COMPANY | Joint release with vendor | Summary notes |
+| 5 Halamka appointment | T2 | COMPANY | Press release | Summary notes |
+| 6 STAT | T2 | INDEPENDENT | None identified | Summary notes |
+| 7 Becker's | T2 | INDEPENDENT | Profile relies on subject's account | Summary notes |
+| 8 MedCity | T2 | INTERESTED | Relays Mayo COO claims unchecked | Summary notes |
+| 9 Chief Healthcare Exec. | T2 | INTERESTED | Relays Mayo VP interview | Summary notes |
+| 10 Mayo Magazine | T2 | COMPANY | Own publication | Summary notes |
+| 11 McKinsey | T2 | INTERESTED | Sells AI consulting | Summary notes |
+| 12 AHA | T2 | INDEPENDENT | Industry association | Summary notes |
+
+- Independent sources: 3 of 12, so **independent_share = 25%**. Cap: **YELLOW**; the outcome and impact layer stays blocked.
+- Sources that cannot support verbatim quotation: **all 12** until checked against the originals. #1 is also EDITED at the source.
+
+## Minimum Viable Source Check
+
+| Requirement | Status | Details |
+|-------------|--------|---------|
+| T1 primary with protagonist voice | **NOT MET** | The KFF interview exists, but only as summary notes. Save the full KFF transcript text into `sources/transcripts/` to meet this. |
+| T1 financial source | **NOT MET** | Save the full 2025 performance page as a PDF, or better, Mayo's audited financial statements (EMMA). |
+| 2+ news/industry from different pubs | MET (as T2) | STAT, Becker's, MedCity, Chief Healthcare Executive, AHA, McKinsey |
+
+## Bias Check
+
+- Company-generated sources: 6 of 12 (50%)
+- Independent sources: 3 of 12 (25%)
+- **Bias risk: MEDIUM-HIGH.** Most outcome figures (56M lives, 99.6% de-identified, 30% lower cost at home) come only from Mayo.
+- Missing perspectives: patients and privacy advocates after 2020, competitors, regulators (FDA, ONC), clinicians, and partner health systems.
+
+## Strengths
+- A clear protagonist with a recent, substantive interview.
+- A real strategic tension is already visible: patient data as a public good versus a revenue asset, and privacy versus utility for partners (STAT vs. MedCity/Goyal).
+- Good timeline coverage: 2019 Google deal → 2020 launch → 2024–25 scale → 2025–26 commercialization (Insights, Orchestrate).
+
+## Gaps and Recommendations
+
+### HIGH PRIORITY (blocking; must fix before writing)
+1. **Upgrade to T1:** open each link and save the full text (Ctrl+P → Save as PDF) into the same folder as its note. Start with the KFF interview transcript (#1) and the Mayo 2025 performance release (#3).
+2. **Independent check on outcomes:** find at least 2 more independent sources on Platform results or criticism, e.g., news coverage of Platform_Insights/Orchestrate from Modern Healthcare, Fierce Healthcare or Axios, or a Lown Institute or academic piece on Mayo data ethics.
+
+### MEDIUM PRIORITY (would strengthen the case)
+- Mayo's audited consolidated financial statements (EMMA, emma.msrb.org, search "Mayo Clinic").
+- Competitor platforms for the Supplement: Truveta, Epic Cosmos, Google/HCA, Cleveland Clinic data initiatives.
+
+### NICE TO HAVE
+- A second Halamka keynote or video (PlatforMed 2026, Tomorrow's Cure podcast).
+- A partner health system's perspective (Mercy, Sheba, UHN, Einstein).
+
+## Go / No-Go Recommendation
+
+**RED: need more sources first (an easy fix).** The source set covers the right ground and the story is there. It fails because nothing is full-text yet, and only 25% of the sources are independent. Saving PDFs of 2–3 existing links clears the minimum-viable gate. Adding 2 independent sources raises the independence share above 1/3 and lifts the cap.
+
+## Suggested Next Steps
+1. Save full-text PDFs of #1 (KFF) and #3 (Mayo 2025 results) into their folders. Ideally do the same for #6 (STAT) and #8 (MedCity).
+2. Search Perplexity for: "Mayo Clinic Platform_Insights" OR "Platform_Orchestrate" news 2026 (Modern Healthcare, Fierce Healthcare, Axios).
+3. Search: "Mayo Clinic" patient data ethics consent 2024 OR 2025 OR 2026.
+4. Re-run the assessment.
+
+
+---
+
+# Update: re-assessment after adding 2 independent sources (2026-12-14, later the same session)
+
+Added: #13 MPR News, whistleblower lawsuit (2026-07-09), and #14 MPR News, "If you're not first, you're last" (2026-08-20). Both INDEPENDENT; both T2.
+
+| Dimension | Before | Now | Why |
+|-----------|--------|-----|-----|
+| Depth | 3 | 3 | No change in protagonist material |
+| Breadth | 3 | 4 | Adds critic, legal and academic voices, and coverage of 2026 events |
+| Reliability | 2 | 2 | Still zero T1 sources |
+| Completeness | 3 | 4 | Now enough for a genuine tension-driven Main Case |
+
+- **independent_share = 5 of 14 = 36%.** That's above 1/3, so **the independence cap is lifted.**
+- Minimum-viable check: **still NOT MET** for a T1 protagonist source and a T1 financial source.
+- **Overall: still RED, but only because of the T1 gate.** Saving full-text PDFs of #1 (KFF) and #3 (Mayo 2025 results) should move the case to **YELLOW/GREEN: ready to write**, with Reliability rising as more sources get full text.
+- Caution: #13 and #14 report **allegations in pending litigation**. The case must attribute them ("a former employee alleges…") and include Mayo's denial.

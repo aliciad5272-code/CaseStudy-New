@@ -13,9 +13,9 @@ Central registry of all source materials for the case study, with quality tier c
 | Tier | Count | Description |
 |------|-------|-------------|
 | T1 — Primary | 0 | Full-text source in `sources/` folder |
-| T2 — Partial | 0 | Partial text, search-derived, or paywalled |
+| T2 — Partial | 14 | Partial text, search-derived, or paywalled |
 | T3 — Referenced | 0 | Cited but not in repo; unverified |
-| **Total** | **0** | |
+| **Total** | **14** | |
 
 ### Tier Definitions
 
@@ -51,8 +51,11 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 ## Primary Interviews & Transcripts
 
+> All 12 entries are AI summary notes (Claude web fetch, 2026-12-14), not verbatim captures. They are T2 until the full text or PDF is saved beside each note, and no quotation may be treated as verbatim until checked against the original.
+
 | # | Source | Tier | Date | Speakers | Independence | Local File | Key Content |
 |---|--------|------|------|----------|--------------|------------|-------------|
+| 1 | KFF, *The Business of Health with Chip Kahn*: "What AI can do and what it can't" | T2 | 2026-05-05 | John Halamka; Chip Kahn (host) | COMPANY voice on an INDEPENDENT platform: the protagonist speaking about his own program. KFF says the transcript is AI-assisted and edited (**EDITED**). | `transcripts/2026-05-05_KFF_Halamka-interview_what-ai-can-do.md` | AI governance (data cards, six risk tiers), limits of AI, consumer LLMs, medical education |
 
 ---
 
@@ -60,6 +63,8 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Type | Independence | Local File | Key Data |
 |---|--------|------|------|------|--------------|------------|----------|
+| 2 | Mayo Clinic 2024 performance release | T2 | 2025-03-05 | Annual results (nonprofit; no SEC filing) | COMPANY: self-reported, unaudited summary | `financial/2025-03-05_Mayo_2024-performance.md` | $275M operating income (1.4%); Platform reaches 56M lives, 81 developers, 61 providers |
+| 3 | Mayo Clinic 2025 performance release | T2 | 2026-03-03 | Annual results | COMPANY: self-reported, unaudited summary | `financial/2026-03-03_Mayo_2025-performance.md` | $473M operating income (2.3%); $9B Bold. Forward. Unbound.; 22 Platform solutions in practice |
 
 ---
 
@@ -67,6 +72,14 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Publication | Author | Independence | Key Content |
 |---|--------|------|------|-------------|--------|--------------|-------------|
+| 4 | Mayo selects Google as strategic partner (`news/2019-09-10_Mayo_Google-Cloud-partnership.md`) | T2 | 2019-09-10 | Mayo Clinic News Network | Mayo Clinic | COMPANY: joint release with the vendor (Google) | 10-year Google Cloud deal; Mayo keeps control of the data |
+| 5 | Halamka named president of Mayo Clinic Platform (`news/2019-12-03_Mayo_Halamka-named-president.md`) | T2 | 2019-12-03 | Mayo Clinic News Network | Traci Klein | COMPANY: press release | Appointment effective 2020-01-01; protagonist background |
+| 6 | Sharing patient data fuels AI innovation and consent concerns (`news/2020-06-03_STAT_Mayo-data-sharing-consent.md`) | T2 | 2020-06-03 | STAT News | Casey Ross | INDEPENDENT: investigative health journalism (may be paywalled) | 16 data-licensing deals; consent critique; Mayo response |
+| 7 | Mayo Clinic Platform leader turning "healthcare data into wisdom" (`news/2022-07-14_Beckers_Halamka-data-into-wisdom.md`) | T2 | 2022-07-14 | Becker's Hospital Review | Giles Bruce | INDEPENDENT outlet, but a profile built largely on the protagonist's own account | Background; 10M de-identified patients; 220M images in Google Cloud |
+| 8 | COO says de-identified data loses utility (`news/2026-02-12_MedCity_Goyal-deidentified-data.md`) | T2 | 2026-02-12 | MedCity News | Arundhati Parmar | INTERESTED: independent outlet relaying a Mayo executive's claims without independent checks | 100 PB EHR data, 28 PB de-identified; clean rooms; Orchestrate |
+| 9 | Mayo Clinic Platform helping health systems and startups (`news/2026-12-10_ChiefHealthcareExec_Platform-startups.md`) | T2 | 2026-12-10 | Chief Healthcare Executive | Ron Southwick | INTERESTED: independent outlet relaying a Mayo VP interview | Accelerator model; "hype cycle" caution |
+| 13 | Lawsuit alleges Mayo cuts corners with AI (`news/2026-07-09_MPR_whistleblower-lawsuit-AI.md`) | T2 | 2026-07-09 | MPR News | Molly Castle Work | INDEPENDENT: public radio; contents are lawsuit ALLEGATIONS | Former AI compliance lead alleges bypassed reviews and a masked error rate; Mayo declines comment |
+| 14 | "If you're not first, you're last": Mayo lawsuit highlights AI race tensions (`news/2026-08-20_MPR_race-to-use-AI-tensions.md`) | T2 | 2026-08-20 | MPR News | Molly Castle Work | INDEPENDENT: public radio; one quoted expert is INTERESTED (health-data company founder) | Speed versus review tension; Mayo "categorically denies"; 33-page response |
 
 ---
 
@@ -74,6 +87,9 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Publisher | Independence | Local File | Key Data |
 |---|--------|------|------|-----------|--------------|------------|----------|
+| 10 | Platform Powers Answers | T2 | 2024-02-22 | Mayo Clinic Magazine | COMPANY: own publication | `reports/2024-02-22_MayoMagazine_Platform-powers-answers.md` | 40M records; 99.6% de-identified (claim); 4B-patient goal; Advanced Care at Home outcomes |
+| 11 | Generative AI in healthcare: trends and outlook 2025 | T2 | 2025-03-26 | McKinsey & Company | INTERESTED: consultancy selling AI services; survey method disclosed | `reports/2025-03-26_McKinsey_GenAI-in-healthcare-2025.md` | 85% exploring or adopted gen AI; 61% partner vs. 20% build |
+| 12 | Mayo unveils global data and insights platform | T2 | 2025-11-25 | AHA Center for Health Innovation | INDEPENDENT: industry association (summarizes Mayo's announcement) | `reports/2025-11-25_AHA_Platform-Insights-launch.md` | Platform_Insights; 26 PB of data offered to other health systems |
 
 ---
 
@@ -102,4 +118,4 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 ---
 
-*Updated by `/add-sources`. Last updated: not yet.*
+*Updated by Claude (add-sources procedure). Last updated: 2026-12-14.*

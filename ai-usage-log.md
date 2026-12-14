@@ -25,6 +25,15 @@ Each session records what was planned, the main actions and prompts, where the A
   - company, topic, protagonist and course (ITEC-617, Fall 2026)
   - Teaching Note removed from the required documents (it is optional)
   - word-count targets set inside the assignment's ranges
+- Source gathering:
+  - Claude searched the web and saved 12 candidate sources as summary notes in `sources/`: 1 interview, 2 financial, 6 news and 3 reports. They are indexed in `sources/SOURCE_SHORTLIST.md`.
+  - *Verification note:* the notes come from an AI reading of each page, not verbatim copies. Every quote and figure must be checked against the original URL before use.
+  - *Caught during the search:* Claude first wrote a made-up "clean" URL for the STAT article. It was replaced with the link the search actually returned.
+- Registered all 12 sources in `sources/Source_Registry.md` and ran the source assessment (`assess-sources-2026-12-14.log`).
+  - Result: **RED**. There are no full-text (T1) sources yet, and only 25% are independent.
+  - *AI limitation noted:* Claude's web research produces summaries, not evidence. The assessment correctly refused to treat them as primary sources.
+- Added 2 independent sources (MPR News, July and August 2026, on a whistleblower lawsuit about Mayo's AI review practices). Independent share rose from 25% to 36%. The gate is still RED until full-text PDFs are saved.
+  - *Judgment call:* Claude skipped a HIT Consultant article on Platform_Orchestrate because it read like a rewritten press release rather than independent reporting.
 
 ### Key prompts
 - "Help walk through this assignment based on the PDF."
