@@ -24,7 +24,7 @@ Several organizations are racing to become the place where health data is turned
 
 | | Mayo Clinic Platform | Epic Cosmos | Truveta |
 |---|---|---|---|
-| **Run by** | Mayo Clinic, a nonprofit health system | Epic Systems, an EHR vendor | A company founded in 2020 by a consortium of health systems |
+| **Run by** | Mayo Clinic, a nonprofit health system | Epic Systems, an EHR vendor | A company founded in 2020 by a consortium of health systems [S25] |
 | **Scale** | 15.1 million Mayo patient records [S17]; 56 million patient lives across 9 network partners (2024) [S2] | More than 300 million deduplicated records from over 330 organizations [S23] | Over 130 million patients, about 1 in 3 Americans [S25] |
 | **Where data sits** | Stays in each partner's controlled container ("data behind glass") [S21, S8] | Sent to a central host at Epic [S23] | Normalized inside each health system's own environment (an "Embassy"), then pooled as de-identified data [S25] |
 | **Edge** | Mayo's clinical experts and validation; Mayo's brand | Scale; reach of Epic's EHR | Daily updates; health systems as incentivized partners |

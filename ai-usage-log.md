@@ -150,6 +150,12 @@ Each session records what was planned, the main actions and prompts, where the A
 
 - Applied the two remaining run-2 fixes: Q3's "data behind glass" now cites [S21], and the KFF timeline row in Additional Sources now carries "(edited transcript)". PDFs regenerated. Claude tried to check the Eto docket on CourtListener and through a web search, but the site refused automated access and no news of a ruling turned up. **I still need to check the docket myself before submitting.**
 
+- Ran the course's check prompt: flag every quote, statistic and date that cannot be traced to a named source. All quotes and statistics traced. Two dates needed attention, and I approved these changes:
+  - "launched in November 2025" became "announced in November 2025". The AHA page (S12) gives only its publication date, November 25, 2025, not a launch date.
+  - "Halamka took charge of the new Platform on January 1, 2020" became "joined Mayo to lead the new Platform". S5 says he would join Mayo on Jan. 1, 2020.
+  - Added [S25] to the Supplement table's "founded in 2020" for Truveta.
+  - PDFs regenerated.
+
 ### Key prompts
 - "Please open ai-usage-log.md and add a new entry for today's session…" (the course's running-log prompt)
 - "Please help me write the Additional Sources document. Start by reviewing what's in sources/ and then compile the key material into a structured bibliography with excerpts and a timeline of significant events."

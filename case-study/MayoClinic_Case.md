@@ -42,7 +42,7 @@ That ambition meant partners, and partners would need access to patient data.
 
 ## 4. Data Behind Glass, 2019–2022
 
-In September 2019, Mayo Clinic and Google announced a 10-year strategic partnership [S4]. Google Cloud would "secure and store Mayo Clinic's data," but Mayo "will continue to control access and use of its patient data" [S4]. Halamka took charge of the new Platform on January 1, 2020 [S5].
+In September 2019, Mayo Clinic and Google announced a 10-year strategic partnership [S4]. Google Cloud would "secure and store Mayo Clinic's data," but Mayo "will continue to control access and use of its patient data" [S4]. Halamka joined Mayo to lead the new Platform on January 1, 2020 [S5].
 
 The design answered a question every partner would ask: how could outsiders learn from Mayo's records without taking them? Mayo built a private container inside Google Cloud, and "Google is not able to access Mayo data independently since Mayo holds the key" [S21]. Approved partners could use a de-identified copy to build and test algorithms, "but the data never leaves the Mayo container." Partners could "only take wisdom with them in the form of the finished algorithm or completed analysis." Mayo called this "data behind glass" [S21].
 
@@ -56,7 +56,7 @@ For other health systems, Mayo's advice was "starting small, thinking big, and m
 
 By 2024 the Platform had grown from a Mayo project into a network. Mayo reported that nine data partners on four continents had joined, covering 56 million patient lives, an increase of about 29 million in a single year [S2]. The number of companies building solutions on the Platform nearly doubled, to 81, and 61 health care providers were using Platform-based tools in their workflows [S2]. Mayo's own share was about 15.1 million de-identified patient records [S17].
 
-Mayo then began to sell more of what it had built. Platform_Orchestrate, aimed at drug and device makers, paired Mayo data with Mayo specialists and laboratories, and access was "subscription based" [S8]. Platform_Insights, launched in November 2025, offered health systems worldwide analytics drawn from 26 petabytes of clinical data [S12]. Inside Mayo, 22 Platform-driven solutions were in clinical practice by the end of 2025 [S3].
+Mayo then began to sell more of what it had built. Platform_Orchestrate, aimed at drug and device makers, paired Mayo data with Mayo specialists and laboratories, and access was "subscription based" [S8]. Platform_Insights, announced in November 2025, offered health systems worldwide analytics drawn from 26 petabytes of clinical data [S12]. Inside Mayo, 22 Platform-driven solutions were in clinical practice by the end of 2025 [S3].
 
 Growth sharpened the privacy question. Maneesh Goyal, the Platform's chief operating officer, argued that standard HIPAA de-identification was "not sufficient to protect the patient data because, especially as you have more and more compute, you can actually figure it out" [S8]. Mayo's answer was to go further. It replaced each patient with "a fictitious person," shifted every date by a random amount, and kept the data inside a controlled container. "No individual patient record is visible," Goyal said [S8].
 
