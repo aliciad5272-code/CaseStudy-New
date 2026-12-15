@@ -1,0 +1,92 @@
+# verify-all report — Mayo Clinic Platform case study
+Date: 2026-12-15
+Verifier: SAME SESSION AS AUTHOR (self-review). This is a DRAFT CHECK, not independent verification.
+AGENTS.md "Who Verifies" applies: re-run verify-all in a fresh session after fixes.
+
+## Frozen tree (recorded before checks, re-checked after; unchanged, so this report is valid)
+| File | Words (wc) | Bytes | Device copy matches |
+|---|---|---|---|
+| case-study/MayoClinic_Case.md | 2,647 | 16,723 | yes |
+| case-study/MayoClinic_Supplement.md | 1,186 | 7,564 | yes |
+| case-study/MayoClinic_Additional_Sources.md | 5,621 (about 4,987 excluding URLs and table pipes) | 37,819 | yes |
+No document was edited during verification.
+
+## Executive Summary
+Overall status: YELLOW (no critical errors found; 9 warnings; 7 open debt items; self-review only)
+
+| Check | Units examined | Result |
+|---|---|---|
+| Quotes (Case, Supplement) | 67 quoted spans (54 Case, 13 Supplement) | PASS: all traced to the source cited in the same paragraph; 3 benign misses |
+| Quotes (Additional Sources) | 111 quoted spans | PASS: 103 traced; 8 misses are T2 titles or the document's own guidance text |
+| Statistics and numbers | 49 figures (27 Case, 22 Supplement) | PASS: every figure appears in a source cited in the same paragraph |
+| Factual sentences (claim-to-source) | 197 sentences (155 Case, 42 Supplement); 115 with no inline citation reviewed by hand | WARN: 4 factual claims need a citation or a rewrite; 19 sentences are author framing (see "Possibly AI-generated") |
+| Edited-source quoting (AGENTS.md) | 4 verbatim quotes from S1 (KFF edited transcript) | WARN: covered by a header note only |
+| Cross-document consistency | 26 figures compared across 3 documents | PASS: no conflicting values |
+| Financials | 4 recomputed (2025 margin, 2024 margin, charity-care share, net income) | PASS with note |
+| Links | 32 unique URLs in Additional Sources | WARN: 30 resolve with matching titles; 2 could not be fetched |
+| Bias / independence | 36 registered sources | PASS: 15 of 36 independent (42%), above the 1/3 threshold |
+| Traceability (Case quote also in Additional Sources) | 67 Case and Supplement quotes | WARN: about 15 Case quotes are not excerpted in Additional Sources |
+| Verification debt | 10 items in verification-debt.yaml | 7 OPEN (6 unverified, 1 flagged) |
+
+## Verification debt summary
+Open: STAT S6 (full text), Becker's S7 (no text), McKinsey S11, Cosmos affiliations S23, S15/S20 URLs, NAM title hyphenation, lawsuit wording S13 vs S14 (flagged).
+New evidence from this run: the S15 and S20 URLs now resolve, and the page titles match the registry
+("How Do You Construct a Safe, Effective Algorithm?" and "Meeting the Challenge of Clinical Research in a Digital World").
+The author can close that item after opening both links herself.
+
+## Critical Issues
+None found.
+
+## Warnings
+W1. Case, Discussion Q3: "Mayo's de-identified data can be used and licensed without asking patients." The sentence has no citation and is in the present tense. S6 (STAT, 2020) supports only a past claim: patients "were not notified of the deals or asked to consent." Cite S6 and date it ("In 2020, STAT reported…"), or soften the wording.
+W2. Case, Section 6: "Neither company disclosed financial terms." No source says this; it is inferred from the absence of terms in S22. Rewrite it as "The announcement did not disclose financial terms [S22]", which the Supplement already does.
+W3. Case, Section 6: "but Google ran the infrastructure." This is a characterization. S4 says Google Cloud was the "cornerstone" of Mayo's digital transformation. Cite S4, or reword it to match S4.
+W4. Supplement, Section 2: "Truveta relies on its member health systems to keep contributing data" and "Mayo also relies on technology giants it cannot replace." Both are uncited analysis. "Cannot replace" is a stronger claim than any source makes. Mark them as analysis or soften them.
+W5. Case, Sections 1 and Q2: S1 is an AI-assisted, edited KFF transcript. The 4 verbatim S1 quotes are covered only by the header note. AGENTS.md allows quoting with an explicit note, so this passes, but a short per-use marker would be safer, for example "(edited transcript)" at first use in Section 1.
+W6. Case, Section 3: "By mid-2024 the FDA had cleared some 950 AI-enabled medical algorithms." S15 says almost 700 as of July 30, 2023, and that "within a year" the number "had grown to 950." "Mid-2024" is a fair inference, but it is not the source's wording. The sentence also has no citation of its own; the [S15] tag is on the next sentence. Add [S15] to this sentence.
+W7. Links: the S17 (nature.com) URL failed at the site and the S27 (jmir.org) URL returned an empty page. Both are probably bot-blocking rather than dead links, and local PDFs exist for both. Open both in a browser before publishing.
+W8. Traceability: about 15 quotes used in the Case are not excerpted in Additional Sources. Examples: the Kalmanovitz statement (S13); Section 3 quotes from S2, S10, S16 and S15; Section 4 quotes from S21, S4, S6 and S8 ("subscription based"); the Mayo statement in S32. Every one is in the source file, but a reader of Additional Sources alone cannot find them. Additional Sources is at its 5,000-word ceiling, so either swap excerpts or accept this.
+W9. Financials, 2024 margin: S36's reconstruction gives 275 / 18,777 = 1.46%. Additional Sources uses Mayo's reported 1.4%, which is correct to the source, but the two round differently. Keep 1.4% (as reported) and do not switch to 1.5%.
+
+## Possibly AI-generated rather than sourced (author framing, no citation)
+These sentences are the author's (my) analysis or narrative connectives, not facts from a source. Narrative framing is normal in a teaching case, but each one should be read and owned by the author:
+- Section 1, closing paragraph (4 sentences): "Mayo had just placed a large new bet… who should decide."
+- Section 3, closing: "That ambition set the Platform's course. It would need partners…"
+- Section 5, closing: "The pitch to partners rested on trust… where that trust could be tested."
+- Section 6, closing: "The deal raised the stakes… more pressure than ever."
+- Section 7: "Whatever the court decided, the case had put a question in public: who checks the checkers?"
+- Section 8: "Mayo's case rested on something else: its clinical experts, its validation process and its name." Also "Against rivals offering more data with less friction… They could also make it slower."
+- Section 9: the three options (keep pace / outside review / change who decides) are the author's construction, not options Mayo or Halamka described.
+- Section 9: "That transformation rested on one asset that could not be rebuilt once lost: patients' trust…"
+- Supplement: "Mayo can absorb those barriers better than most" (the figures after it are sourced; the judgment is not).
+- Supplement: "It competes on depth instead."
+- Supplement glossary: the 9 definitions are general knowledge with no citation, except the HIPAA de-identification rule, which Section 3 cites to S21 and S8.
+No sentence was found that presents an invented fact, quote or number as sourced.
+
+## Bias
+Independence: 15 of 36 (42%), GREEN. The lawsuit material balances outside reporting (S13, S14, S26, S27, S32) against Mayo's statements. The rivals section relies on each rival's own sources (S23, S25), which is acceptable for describing them.
+
+## Detailed results
+- Quotes: script qchk.py; each quoted span was normalized and searched in the text of the sources cited in the same paragraph. Misses: "data behind glass" in Q3 (no citation in that paragraph; the phrase is the section title and comes from S21), the Supplement's case-title reference, and the glossary word "Frontier".
+- Numbers: every figure in the Case and Supplement was searched in the cited sources' text, with commas removed. 49 of 49 were found.
+- Spot checks: the July 2024 device claim (S13), the February 2025 legal report and the April 2025 performance plan (S32), December 2023 hiring (S32), Otley as CMO (S5), the 2008 federal procurement standards (S19), "One Table" reporting to the board of governors (S21), Truveta founded in 2020 (S25), and Cosmos single-vendor bias (S23). All were confirmed in the source text.
+- Financials: 2025 operating margin 473 / (21,526 − 547 − 448) = 2.30%, which matches the stated 2.3%. Charity care 157 / 21,526 = 0.73%, which matches 0.7%. Net income $1.5B matches S33; S36 gives 1,468.
+- Consistency: 15.1M, 56M, 300M, 330, 130M, $21.5B, $1.5B, $473M, 2.3%, $9B, 950, 67%, September 2025, June 2 and 16 companies all agree wherever they appear.
+- Links: from the shell, the proxy blocks these hosts, so links were fetched through the web tool. 30 of 32 returned a page whose title matches the registry entry. The FDA page title now reads "Super Intelligence-Enabled Medical Devices", which is consistent with the "SI-enabled" note in Additional Sources.
+
+## Recommendations (for the author; nothing was changed)
+1. Fix W1, W2, W3 and W6 (each is a one-line edit).
+2. Decide on W4 and W5 (soften wording; add an edited-transcript marker).
+3. Read the "Possibly AI-generated" list and keep, rewrite or cite each item.
+4. Open the S17 and S27 links in a browser. Close the S15/S20 debt item if the links work.
+5. After the fixes, freeze the tree and re-run verify-all in a fresh session (independent verifier).
+
+## Pre-Publication Checklist
+- [x] All quotes trace to a named source
+- [x] All statistics trace to a named source
+- [ ] Uncited factual claims fixed (W1, W2, W3, W6)
+- [ ] Edited-source quotes marked (W5)
+- [ ] Link check complete (2 of 32 pending a manual check)
+- [ ] Verification debt resolved or disclosed (7 open)
+- [ ] Independent re-verification in a fresh session
+- [ ] Author has read and owns all framing sentences

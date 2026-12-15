@@ -6,14 +6,15 @@
 **Compiled:** December 2026 (draft; updated December 14 with S26–S35)
 
 > **How to use this document.** The evidence file for the Main Case and Technical Supplement. Source IDs (S1–S35; S28 retired) match `sources/Source_Registry.md`, where full texts are saved.
->
-> **Quotation standard.** Quotations are copied from the saved full-text source files. One source, S1 (KFF), is a transcript that KFF says was "created with assistance from AI tools" and "reviewed and edited by KFF Staff." Its quotations are marked *(edited transcript)*. Items not checked against a saved full text are marked **[unverified]**.
+
+> **AI-Assisted Case Study**: This case study was developed with AI assistance using the Agentic AI Case Study Development methodology (v4.5.0). All quotes and data points come from publicly available sources listed in the Additional Sources document. Verification to date is a self-review by the AI session that drafted the text; open items are listed in `verification-debt.yaml`. This case is intended for classroom discussion and is not intended to serve as an endorsement, source of primary data, or illustration of effective or ineffective management.
 
 **Contents**
 1. Annotated Bibliography
 2. Key Quotations by Theme
 3. Data Points
 4. Timeline of Significant Events
+5. AI Development Methodology Note
 
 ---
 
@@ -25,29 +26,29 @@
 
 **S1. KFF, "What AI Can Do — And What It Can't," *The Business of Health with Chip Kahn*, AI series episode 2.** May 5, 2026. Guest: John Halamka; host: Chip Kahn.
 https://www.kff.org/other-health/what-ai-can-do-and-what-it-cant/
-Podcast interview: Mayo's AI governance (data cards, model cards, six-level risk ranking), AI's limits, reimbursement, medical education. *COMPANY voice on an independent platform; T1; edited transcript.*
+Podcast interview on Mayo's AI governance (data cards, six-level risk ranking) and AI's limits. *COMPANY voice on an independent platform; T1; edited transcript.*
 
 **S15. Halamka, J., Cerrato, P., & Makhni, S., "How Do You Construct a Safe, Effective Algorithm?"** Mayo Clinic Platform, November 13, 2024.
 https://www.mayoclinicplatform.org/?p=4704
-Halamka's roadmap for a trustworthy algorithm, from problem definition to "algorithmic audit" and clinical integration. *COMPANY; T1.*
+Halamka's roadmap for a trustworthy algorithm. *COMPANY; T1.*
 
 **S20. Halamka, J. & Cerrato, P., "Meeting the Challenge of Clinical Research in a Digital World."** Mayo Clinic Platform, Digital Health Frontier column, March 3, 2026.
 https://www.mayoclinicplatform.org/?p=8826 *(link found by search; confirm in browser)*
-Summarizes S17 for a general audience, including a cohort built in minutes versus five years by hand. *COMPANY; T1.*
+Summarizes S17 for a general audience. *COMPANY; T1.*
 
 ### 1.2 Company announcements and profiles
 
 **S4. Anastasijevic, D., "Mayo Clinic selects Google as strategic partner for health care innovation, cloud computing."** Mayo Clinic News Network, September 10, 2019.
 https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-selects-google-as-strategic-partner-for-health-care-innovation-cloud-computing/
-Announces the 10-year Google Cloud partnership, described as the "cornerstone" of Mayo's digital transformation. *COMPANY (joint release with Google); T1.*
+Announces the 10-year Google Cloud partnership. *COMPANY (joint release with Google); T1.*
 
 **S5. Klein, T., "Dr. John Halamka named president of Mayo Clinic Platform."** Mayo Clinic News Network, December 3, 2019.
 https://newsnetwork.mayoclinic.org/discussion/dr-john-halamka-named-president-of-mayo-clinic-platform/
-Appointment effective January 1, 2020, with Clark Otley as chief medical officer. Summarizes Halamka's career. *COMPANY; T1.*
+Appointment effective January 1, 2020; Clark Otley named chief medical officer. *COMPANY; T1.*
 
 **S10. Kula, S., "Platform Powers Answers."** *Mayo Clinic Magazine*, February 22, 2024.
 https://mayomagazine.mayoclinic.org/2024/02/platform-powers-answers/
-Feature with Halamka excerpts: 40 million-record federated repository, 99.6% de-identification claim, 200+ AI projects, goal of 4 billion patients. *COMPANY; T1.*
+Feature with Halamka excerpts: 40 million-record repository, 99.6% de-identification claim, goal of 4 billion patients. *COMPANY; T1.*
 
 **S18. Mayo Clinic Platform, homepage.** Captured December 14, 2026.
 https://www.mayoclinicplatform.org/
@@ -55,15 +56,15 @@ The Platform's self-description. Its data counts are jumbled in the PDF; use S17
 
 **S19. Mayo Clinic, "John D. Halamka, M.D., M.S." faculty profile.** Captured December 14, 2026.
 https://www.mayo.edu/research/faculty/halamka-john-d-m-d-m-s/bio-20542748
-Official biography with career dates, federal health IT standards roles, and current title (Dwight and Dian Diercks President, 2024 to present). *COMPANY; T1.*
+Official biography: career dates, federal standards roles, current title. *COMPANY; T1.*
 
 **S22. Kalmanovitz, A., "Mayo Clinic and Microsoft collaborate to develop a frontier AI model for healthcare."** Mayo Clinic News Network, June 2, 2026.
 https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-and-microsoft-collaborate-to-develop-a-frontier-ai-model-for-healthcare/
-Announces a Mayo-owned "frontier AI model" built with Microsoft, to be offered through Azure Foundry. *COMPANY (joint release with Microsoft); T1.*
+Announces a Mayo-owned "frontier AI model" built with Microsoft. *COMPANY (joint release with Microsoft); T1.*
 
 ### 1.3 Financial sources
 
-Mayo Clinic is a nonprofit and does not file with the SEC. Its annual performance releases are the main public financial disclosures used here.
+Mayo is a nonprofit and files no SEC reports; its annual releases are the main disclosures.
 
 **S2. Kalmanovitz, A., "Mayo Clinic's strong 2024 performance fueled by dedicated staff, commitment to innovation."** Mayo Clinic News Network, March 5, 2025.
 https://newsnetwork.mayoclinic.org/discussion/mayo-clinics-strong-2024-performance-fueled-by-dedicated-staff-commitment-to-innovation/
@@ -71,25 +72,25 @@ https://newsnetwork.mayoclinic.org/discussion/mayo-clinics-strong-2024-performan
 
 **S3. Vera, J. A., "Mayo Clinic's 2025 performance advances its patient-centered mission."** Mayo Clinic News Network, March 3, 2026.
 https://newsnetwork.mayoclinic.org/discussion/mayo-clinics-2025-performance-advances-its-patient-centered-mission/
-2025 results: $473 million operating income (2.3% margin), the $9 billion Bold. Forward. Unbound. program, and 22 Platform-driven solutions in clinical practice. *COMPANY (self-reported, not audited); T1.*
+2025 results: $473 million operating income (2.3% margin), the $9 billion Bold. Forward. Unbound. program, 22 Platform solutions in practice. *COMPANY (self-reported, not audited); T1.*
 
 ### 1.4 News coverage
 
 **S6. Ross, C., "At Mayo Clinic, sharing patient data with companies fuels AI innovation — and concerns about consent."** *STAT*, June 3, 2020.
 https://www.statnews.com/?p=537676
-Investigative report on Mayo licensing de-identified patient data to 16 companies without notifying patients. *INDEPENDENT; T2 (paywall: only the opening is saved). Items beyond the opening are [unverified].*
+Investigative report on Mayo licensing de-identified data to 16 companies without notifying patients. *INDEPENDENT; T2 (paywall; only the opening saved; the rest [unverified]).*
 
 **S7. Bruce, G., "Mayo Clinic Platform leader Dr. John Halamka is turning 'healthcare data into wisdom.'"** *Becker's Hospital Review*, July 14, 2022.
 https://www.beckershospitalreview.com/innovation/mayo-clinic-platform-leader-john-halamka-md-turning-healthcare-data-into-wisdom.html
-Profile of Halamka with early Platform figures. *INTERESTED (relays only the protagonist's account); T2 (no PDF saved). Items are [unverified] until a PDF is added.*
+Profile of Halamka with early Platform figures. *INTERESTED (relays only the protagonist); T2 (no PDF); [unverified].*
 
 **S8. Parmar, A., "COO of Mayo Clinic Platform Believes De-identified Data Leads to Loss of Utility for Pharma, Other Third Parties."** *MedCity News*, February 12, 2026.
 https://medcitynews.com/2026/02/coo-of-mayo-clinic-platform-believes-de-identified-data-leads-to-loss-of-utility-for-pharma-other-third-parties/
-Interview with Platform COO Maneesh Goyal on de-identification, clean rooms and the Orchestrate product. *INTERESTED (relays a Mayo executive); T1.*
+Interview with COO Maneesh Goyal on de-identification and Orchestrate. *INTERESTED (relays a Mayo executive); T1.*
 
 **S9. Southwick, R., "Mayo Clinic Platform: Helping health systems and startups."** *Chief Healthcare Executive*, December 10, 2026.
 https://www.chiefhealthcareexecutive.com/view/mayo-clinic-platform-helping-health-systems-and-startups/
-Interview with Steve Bethke, VP, on the startup accelerator and the AI "hype cycle." *INTERESTED (relays a Mayo executive); T1.*
+Interview with VP Steve Bethke on the AI "hype cycle." *INTERESTED (relays a Mayo executive); T1.*
 
 **S13. Castle Work, M., "Lawsuit alleges Mayo Clinic cuts corners with AI, putting patient care and privacy at risk."** *MPR News*, July 9, 2026.
 https://www.mprnews.org/story/2026/07/09/lawsuit-alleges-mayo-clinic-cut-corners-with-ai
@@ -101,15 +102,15 @@ Outside experts on speed versus ethics review in hospital AI, plus Mayo's denial
 
 **S24. Diaz, N., "Inside Mayo's AI bet with Microsoft."** *Becker's Hospital Review*, September 8, 2026.
 https://www.beckershospitalreview.com/healthcare-information-technology/innovation/inside-mayos-ai-bet-with-microsoft/
-Interview with Micky Tripathi, Mayo's Chief AI Implementation Officer, on moving from "point solutions" to a whole-patient foundation model. *INTERESTED (relays a Mayo executive); T1.*
+Interview with Micky Tripathi on moving from "point solutions" to a whole-patient model. *INTERESTED (relays a Mayo executive); T1.*
 
 **S26. Kirwan, H., "Former employee accuses Mayo Clinic leaders of risking patient data in adopting AI."** *Wisconsin Public Radio*, July 17, 2026.
 https://www.wpr.org/news/former-employee-accuses-mayo-clinic-leaders-of-risking-patient-data-in-adopting-ai
-Lawsuit coverage with two outside academics, including a warning about re-identification by AI. Reports that the suit claims de-identification concerns for Mayo Clinic Platform were dismissed. *INDEPENDENT; T1.*
+Lawsuit coverage with two outside academics, including a warning about AI re-identification. *INDEPENDENT; T1.*
 
 **S31. Owens, C., "The barriers to realizing AI's promise in health care."** *Axios*, October 14, 2026.
 https://www.axios.com/2026/10/14/ai-health-care-promise-spending
-Reports a new PHTI report (not S30): administrative AI spreads because it pays, while clinical AI faces evidence, liability and payment barriers. *INDEPENDENT; T1.*
+Reports a new PHTI report (not S30): administrative AI pays; clinical AI faces evidence, liability and payment barriers. *INDEPENDENT; T1.*
 
 **S32. Gleeson, C., "Former Mayo Clinic research director sues system over alleged retaliation for raising AI practice concerns."** *Fierce Healthcare*, July 9, 2026.
 https://www.fiercehealthcare.com/ai-and-machine-learning/former-mayo-clinic-research-director-sues-system-over-alleged-retaliation
@@ -123,11 +124,11 @@ Mayo's total revenue and profit, with outside analysts. *INDEPENDENT; T1.*
 
 **S11. Pardo Martin, C., Lamb, J., et al., "Generative AI in healthcare: Current trends and future outlook 2025."** McKinsey & Company, March 26, 2025.
 https://www.mckinsey.com/industries/healthcare/our-insights/generative-ai-in-healthcare-current-trends-and-future-outlook-2025
-Survey of 150 U.S. healthcare leaders on generative AI adoption. *INTERESTED (consultancy that sells AI services); T2 (first page only). Figures beyond the opening are [unverified].*
+Survey of 150 U.S. healthcare leaders on generative AI. *INTERESTED (sells AI services); T2 (first page only; the rest [unverified]).*
 
 **S12. American Hospital Association, "Mayo Clinic Unveils Global Data and Insights Platform to Support Health Systems Worldwide."** AHA Center for Health Innovation Market Scan, November 25, 2025.
 https://www.aha.org/aha-center-health-innovation-market-scan/2025-11-25-mayo-clinic-unveils-global-data-and-insights-platform-support-health
-Industry association brief on Platform_Insights, which offers 26 petabytes of clinical data and analytics to other health systems. *INDEPENDENT; T1.*
+Industry association brief on Platform_Insights (26 petabytes of clinical data). *INDEPENDENT; T1.*
 
 **S16. Makhni, S., Rico, J., Cerrato, P., … Otley, C., Halamka, J., et al., "A Comprehensive Approach to Responsible AI Development and Deployment."** *Mayo Clinic Proceedings: Digital Health* 3(4):100294, December 2025 (online November 4, 2025). doi:10.1016/j.mcpdig.2025.100294
 https://pmc.ncbi.nlm.nih.gov/articles/PMC12634285
@@ -135,15 +136,15 @@ Peer-reviewed paper setting out the Platform's four-phase responsible-AI framewo
 
 **S17. Yu, Y., … Goyal, M., Otley, C. C., Shah, V. H., Halamka, J. D., & Tao, C., "Accelerating AI innovation in healthcare: real-world clinical research applications on the Mayo Clinic Platform."** *npj Health Systems* 3:17, February 16, 2026.
 https://www.nature.com/articles/s44401-026-00068-1
-Peer-reviewed brief communication with the most precise data counts (15.1 million patients) and four demonstration studies, including their stated limitations. *COMPANY (Mayo authors, independent journal); T1.*
+Peer-reviewed paper with the most precise data counts (15.1 million patients) and four demonstration studies. *COMPANY (Mayo authors, independent journal); T1.*
 
 **S21. National Academy of Medicine, *Sharing Health Data: The Why, the Will, and the Way Forward* (2022), Chapter 12, "Case Study: Mayo-Google Partnership."** Interviewees: John Halamka; Jeff Anderson.
 https://nap.nationalacademies.org/read/27107
-Policy case study of the "data behind glass" design, the de-identification process, and governance bodies (One Table, the DaTA patient board). *INDEPENDENT publisher, though built on Mayo interviews; T1.*
+Policy case study of "data behind glass," de-identification and governance (One Table, the DaTA patient board). *INDEPENDENT publisher, though built on Mayo interviews; T1.*
 
 **S27. Spichak, S., "The First Lawsuits at the Center of Medical AI Adoption."** *Journal of Medical Internet Research* 28:e116575, November 24, 2026. doi:10.2196/116575
 https://www.jmir.org/2026/1/e116575
-Journal news feature placing the Eto case among the first medical-AI lawsuits. It also gives the case's status. *INDEPENDENT; T1.*
+Journal feature placing the Eto case among the first medical-AI lawsuits, with its status. *INDEPENDENT; T1.*
 
 **S29. Joyce, C., Economou, N. J., & Silcox, C., "AI Safety in Health Systems: Building Infrastructure and Strengthening Risk Management Practices."** Duke-Margolis Institute for Health Policy, March 26, 2026.
 https://healthpolicy.duke.edu/sites/default/files/2026-03/AI%20Safety%20in%20Health%20Systems%20White%20Paper.pdf
@@ -151,7 +152,7 @@ White paper on gaps in health-system AI safety governance. Funded by the Duke En
 
 **S30. Peterson Health Technology Institute, "Administrative AI: Current Use and Potential Impact."** April 2026.
 https://phti.org/wp-content/uploads/sites/3/2026/04/PHTI-Administrative-AI-Current-Use-and-Potential-Impact.pdf
-Economics of AI in billing and prior authorization; estimates $350 billion a year in administrative waste. *INDEPENDENT; T1.*
+AI in billing and prior authorization; estimates $350 billion a year in administrative waste. *INDEPENDENT; T1.*
 
 **S34. Centers for Medicare & Medicaid Services, "National Health Expenditure Fact Sheet."** Last modified June 24, 2026.
 https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
@@ -177,13 +178,13 @@ Truveta: a consortium of health systems with 130 million patients. *INTERESTED (
 | INTERESTED | 7 | S7, S8, S9, S11, S23, S24, S25 |
 | INDEPENDENT | 14 | S6, S12, S13, S14, S21, S26, S27, S29, S30, S31, S32, S33, S34, S35 |
 
-Independence: 14 of 34 (41%). Platform **results** still come almost entirely from Mayo and are written as "Mayo reports…". Independent sources cover governance and the lawsuit (S6, S13, S14, S21, S26, S27, S32), industry economics and regulation (S29–S31, S34, S35), and Mayo's finances (S33).
+Independence: 14 of 34 here (41%); with S36 and S37 the registry is 15 of 36 (42%). Platform **results** come almost entirely from Mayo; treat them as self-reported.
 
 ---
 
 ## 2. Key Quotations by Theme
 
-Each quotation is copied from the saved source file. An ellipsis (…) marks omitted words. Text in [brackets] was added by the original publisher, not by this author. Quotations from S1 come from an **edited transcript** and are marked as such.
+An ellipsis (…) marks omitted words; [brackets] are the original publisher's.
 
 ### 2.1 The vision: from pipeline to platform
 
@@ -332,7 +333,7 @@ Mayo Clinic told MPR News that it "categorically denies" the allegations (S14).
 
 ## 3. Data Points
 
-**Read before using:** several "size" numbers measure different things. Always name the measure (Mayo's own patients, de-identified records, the partner network's "patient lives") and never present them as one growing number.
+**Read before using:** "size" numbers measure different things (Mayo patients, de-identified records, network "patient lives"); always name the measure.
 
 ### 3.1 Scale of data and reach
 
@@ -469,4 +470,26 @@ Partnership values: the Google (S4) and Microsoft (S22) agreements disclose **no
 
 ---
 
-*AI assistance disclosure: this document was compiled with Claude (Anthropic) from source files saved in the repository. Every quotation was checked word for word against the saved source text. Items that could not be checked are marked [unverified].*
+## AI Development Methodology Note
+
+1. **Sources:** gathered and saved by the author; S36 and S37 came from a separate evidence review recorded in `ai-usage-log.md`.
+2. **Writing:** Claude extracted quotations and data and drafted each section; the author reviewed each one.
+3. **Quotations:** copied from saved full texts and checked by script. S1 is a KFF transcript "created with assistance from AI tools" and "reviewed and edited by KFF Staff"; its quotations are marked *(edited transcript)*. Items without a saved full text are **[unverified]**.
+4. **Checks (December 15, 2026):** verify-all, validate-financials, assess-bias; self-reviews, independent re-verification pending. Debt resolved: 3 of 10.
+
+### Limitations
+
+- Public sources only; no interviews with Mayo personnel.
+- Most quotations in the Main Case come from Mayo voices (see the bias report).
+- AI-generated analysis may reflect biases in training data.
+- Lawsuit allegations are unproven; figures reflect sources as of December 2026.
+
+---
+
+### About This Case
+
+**Prepared for**: ITEC-617 at Kogod School of Business, American University, Fall 2026
+**Development methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
+**AI tools used**: Claude (Anthropic, via Claude Code) for research, drafting and verification
+**Source verification**: Quotes and data points traced to dated sources; see `verify-all-2026-12-15.log` for what was checked and what remains open
+**Date completed**: December 15, 2026

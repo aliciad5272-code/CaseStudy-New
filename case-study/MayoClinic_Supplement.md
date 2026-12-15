@@ -2,6 +2,8 @@
 
 *Companion to "Mayo Clinic Platform: Speed, Trust, and the Race to Build Health Care's AI Foundation." Source IDs in brackets [S#] refer to the Additional Sources document and `sources/Source_Registry.md`. [S1] is an edited transcript and is paraphrased, not quoted.*
 
+> **AI-Assisted Case Study**: This case study was developed with AI assistance using the Agentic AI Case Study Development methodology (v4.5.0). All quotes and data points come from publicly available sources listed in the Additional Sources document. Verification to date is a self-review by the AI session that drafted the text; open items are listed in `verification-debt.yaml`. This case is intended for classroom discussion and is not intended to serve as an endorsement, source of primary data, or illustration of effective or ineffective management.
+
 ## 1. Industry Economics
 
 National health spending in the United States grew 7.2% to $5.3 trillion in 2024, or 18.0% of GDP [S34]. A large share of that spending is overhead. The Peterson Health Technology Institute (PHTI) estimates $350 billion a year in administrative waste [S30].
@@ -56,3 +58,13 @@ Mayo also relies on technology giants it cannot replace. Google Cloud became the
 - **IRB (institutional review board):** the committee that must approve research on human subjects.
 - **Point solution:** an AI tool built for a single disease, organ or task.
 - **Real-world data / real-world evidence (RWD/RWE):** data from routine care (records, claims), and the evidence drawn from it, as opposed to data from clinical trials.
+
+---
+
+### About This Case
+
+**Prepared for**: ITEC-617 at Kogod School of Business, American University, Fall 2026
+**Development methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
+**AI tools used**: Claude (Anthropic, via Claude Code) for research, drafting and verification
+**Source verification**: Quotes and data points traced to dated sources; see `verify-all-2026-12-15.log` for what was checked and what remains open
+**Date completed**: December 15, 2026

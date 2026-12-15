@@ -1,0 +1,104 @@
+# Bias Assessment Report
+
+Generated: 2026-12-15
+Case: Mayo Clinic: Mayo Clinic Platform, speed vs. trust in building health care's AI foundation
+Verifier: SAME SESSION AS AUTHOR (self-review)
+Inputs: sources/Source_Registry.md (36 active sources; S28 retired), the three case-study documents, and the full texts in /sources
+
+## Source Composition (by outlet)
+
+| Perspective | Count | % of Total | Sources | Assessment |
+|-------------|-------|-----------|---------|------------|
+| Company-generated | 9 | 25% | S2, S3, S4, S5, S10, S18, S19, S22, S36 | ⚠️ High when combined with executive voice |
+| Executive voice | 9 | 25% | S1, S7, S8, S9, S15, S16, S17, S20, S24 | ⚠️ |
+| Independent journalism (incl. investigative/critical) | 7 | 19% | S6, S13, S14, S26, S31, S32, S33 | ✅ |
+| Academic/analyst/industry | 8 | 22% | S11, S12, S21, S23, S25, S27, S29, S30 | ✅ Includes 3 interested (S11 consultancy, S23 Epic, S25 Truveta) |
+| Employee perspective | 0 direct | 0% | Eto appears only through her complaint, as reported in S13, S26, S27 and S32 | ⚠️ Indirect only |
+| Customer/user | 0 | 0% | — | 🔴 Missing |
+| Critic/skeptic | (inside journalism) | — | S6, S13, S14, S26, S32 | ✅ |
+| Regulatory/government | 3 | 8% | S34 (CMS), S35 (FDA), S37 (court docket) | ✅ Data only, no regulator voice |
+
+**Company vs. Independent ratio (registry Independence column)**: COMPANY 14 : INTERESTED 7 : INDEPENDENT 15. Independent share 42%, above the 1/3 gate.
+**Bias risk from source composition**: LOW to MEDIUM. Half the sources (18 of 36) are Mayo or Mayo executives speaking.
+
+## Voice analysis (who is speaking, not who published)
+
+Count: 42 attributed, substantive quotations in the Main Case. Labels such as "One Table" and "this senator" are excluded.
+
+| Voice | Affiliation | Interest | Sources appearing in | Claims carried |
+|-------|-------------|----------|---------------------|----------------|
+| Mayo institutional (releases, magazine, leaders quoted in S21) | Mayo | High | S2, S4, S10, S16, S21, S22 | 17 |
+| John Halamka | Mayo, protagonist | High | S1, S10, S15 | 4 |
+| Maneesh Goyal | Mayo Platform COO | High | S8 | 3 |
+| Mayo spokespeople (Kalmanovitz, legal statements) | Mayo | High | S13, S14, S32 | 3 |
+| Gianrico Farrugia | Mayo CEO | High | S5, S22 | 2 |
+| Micky Tripathi | Mayo AI officer | High | S24 | 2 |
+| Platform VP ("hype cycle"); executives as summarized by STAT | Mayo | High | S9, S6 | 2 |
+| Mustafa Suleyman | Microsoft (partner) | Interested | S22 | 1 |
+| Truveta | Competitor | Interested | S25 | 1 |
+| Traci Tamiko Eto (via complaint) | Former employee, plaintiff | Adverse interest | S13, S32 | 3 |
+| STAT (Casey Ross) and the ethics experts it cites | Independent press | None | S6 | 2 |
+| Francis Shen | University of Minnesota law professor | None | S14 | 1 |
+| Karola Kreitmair | UW-Madison ethicist | None | S26 | 1 |
+
+- **Voice concentration**: company-affiliated voices carry 33 of 42 quotations (79%). The single largest voice is Mayo's institutional voice (17, or 40%); Halamka personally carries 4 (10%).
+- **Independent-voice share**: 4 of 42 (10%) come from voices with no stake (STAT, Shen, Kreitmair). Counting Eto, whose interest is adverse to Mayo, the non-company share is 7 of 42 (17%).
+- **Missing voices**: patients and patient advocates, regulators (as speakers), companies or startups that use the Platform, and competitors speaking in their own words.
+- **Interested non-company voices**: Microsoft (S22, a joint release), Epic (S23) and Truveta (S25). Each describes its own platform, so none independently checks Mayo's claims.
+
+By the skill's rule (more than 50% of claims from company-affiliated speakers), voice risk is at least **MEDIUM**. There is **no blocking gap**: an affected party (the former employee, Eto) is a named voice, and independent experts are quoted.
+
+Mitigating context: most company quotations describe Mayo's own design, intent and claims (for example, how "data behind glass" works), which only Mayo can describe. The critical claims (consent, the lawsuit, re-identification risk) all come from independent or adverse voices.
+
+## Bias Type Assessment
+
+| Bias Type | Risk Level | Evidence |
+|-----------|-----------|---------|
+| Selection | MEDIUM | 79% of quotations are company voices. No patient, customer or regulator speaks. Critical material is present, but it comes from a small set of voices (Eto, STAT, Shen, Kreitmair). |
+| Survivorship | LOW–MEDIUM | The case includes the lawsuit, the 2020 consent concerns and the "hype cycle" admission. It does not discuss any Platform product or partnership that failed or was dropped, or whether the 2019 Google partnership met its goals. |
+| Framing | LOW | Section 9 presents a real dilemma with three options and no favored answer. The Case uses "allegedly" and "the complaint claims" for lawsuit material, and Mayo's denial is included. |
+| Authority | MEDIUM | In Section 5, company-reported Platform metrics are stated as plain fact (9 partners, 56M patient lives, 81 developers, 61 providers [S2]; 22 solutions [S3]) with no "Mayo reported". AS labels them correctly ("Self-reported"), but the Case does not. The 99.6% de-identification claim is kept out of the Case and labeled in AS, which is good. |
+| Recency | LOW | 2026 events dominate, which fits a December 2026 decision point. 2019–2022 history gets its own section. |
+
+## Quote Balance
+
+| Speaker/Category | Quotes | Favorable | Neutral | Critical |
+|-----------------|--------|-----------|---------|----------|
+| Halamka (protagonist) | 4 | 2 | 1 | 1 (the "credibility problem" of AI tools generally) |
+| Other Mayo insiders and institutional | 29 | 21 | 6 | 2 (hype cycle; HIPAA "not sufficient") |
+| Interested outsiders (Microsoft, Truveta) | 2 | 2 | 0 | 0 |
+| External: Eto, STAT, Shen, Kreitmair | 7 | 0 | 1 | 6 |
+| **Total** | **42** | **25** | **8** | **9** |
+
+Quotes that challenge the protagonist's strategy: 9 of 42 (21%). Uncited framing sentences were reviewed in verify-all; none favors one side consistently. Section 8's "its name" line leans slightly toward Mayo.
+
+## Missing Perspectives
+
+- **Patients / patient advocates**: No patient voice, although patient consent is central to Discussion Q3.
+  - Why it matters: the decision turns on patient trust, yet patients never speak.
+  - How to address: the patient advisory council mentioned in Section 4 (find a named member quote), or a patient-privacy group commenting on the lawsuit (for example, in the MPR or WPR coverage).
+- **Regulators**: FDA and CMS appear only as data, and HHS/OCR (HIPAA enforcement) does not appear.
+  - How to address: an HHS/OCR statement on de-identification guidance, or FDA statements on AI device oversight.
+- **Platform customers/partners**: No startup, pharma company or health-system partner describes using the Platform.
+  - How to address: a partner quote from a Platform_Insights or Orchestrate announcement. It would be INTERESTED, but it is still a different voice.
+- **Competitors in their own words**: Epic and Truveta appear only through their own papers.
+- **Other Mayo clinicians/staff**: Only leadership and one plaintiff.
+
+## Overall Bias Assessment
+
+**Risk Level**: MEDIUM
+
+**Summary**: The source base passes the independence gate (42%). However, the voices quoted in the Main Case are mostly Mayo's (79%), as is typical for a protagonist-centered case. Critical perspectives are present and fairly presented, but they come from only four voices. Patients, regulators and customers have no named voice. The one fixable authority issue is that company-reported Platform metrics in Section 5 are stated without "Mayo reported."
+
+## Recommendations
+
+### Must Address (before publication)
+- None blocking.
+
+### Should Address (strengthens the case)
+- Section 5: attribute the Platform metrics ("Mayo reported that by 2024…"). This is a three-word change.
+- If you can find one, add a named patient or patient-advocate voice. It would add balance to Discussion Q3.
+
+### Acknowledge (acceptable for classroom use)
+- No interviews were conducted, and company voices dominate the quotations. State this in the Limitations note (add-disclaimers) and in a Teaching Note if you write one.
+- Lawsuit allegations are unproven. The Case already says so ("None of the claims had been proven").

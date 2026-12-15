@@ -4,6 +4,8 @@
 
 *Bracketed IDs such as [S13] refer to entries in the companion document, MayoClinic_Additional_Sources.md. Quotations marked [S1] come from a transcript that KFF says was created with AI assistance and edited by its staff.*
 
+> **AI-Assisted Case Study**: This case study was developed with AI assistance using the Agentic AI Case Study Development methodology (v4.5.0). All quotes and data points come from publicly available sources listed in the Additional Sources document. Verification to date is a self-review by the AI session that drafted the text; open items are listed in `verification-debt.yaml`. This case is intended for classroom discussion and is not intended to serve as an endorsement, source of primary data, or illustration of effective or ineffective management.
+
 ---
 
 ## 1. Five Weeks
@@ -32,7 +34,7 @@ By 2026, though, he was not the only senior figure shaping Mayo's AI strategy. T
 
 Mayo Clinic is a nonprofit academic medical center based in Rochester, Minnesota. In 2024 it cared for patients from every U.S. state and 135 countries and employed nearly 83,000 people [S2]. Its strategy, called Bold. Forward., aimed to "Cure, Connect and Transform healthcare for its patients and as a blueprint for all of healthcare" [S2]. Mayo Clinic Platform was a central part of that plan. The idea was that Mayo "could turn the data of past patients into new cures and treatments for future patients" by de-identifying "more than 150 years' worth of patient data" and opening it to innovators, "from small startups to large companies" [S10].
 
-The case for a platform rested on a gap in the industry. Many AI tools never made it into everyday care. Mayo Clinic Platform's own leaders wrote in 2025 that AI adoption "remains limited due to safety, efficacy, and equity concerns" [S16]. By mid-2024 the U.S. Food and Drug Administration had cleared some 950 AI-enabled medical algorithms. Even so, Halamka and his co-authors argued that many such tools "have a credibility problem because they lack transparency, measures of reliability, and demonstrated consistency" [S15]. A platform could provide the scarce ingredients: large, well-curated data, rigorous validation, and a route into clinical workflows.
+The case for a platform rested on a gap in the industry. Many AI tools never made it into everyday care. Mayo Clinic Platform's own leaders wrote in 2025 that AI adoption "remains limited due to safety, efficacy, and equity concerns" [S16]. By 2024 the U.S. Food and Drug Administration had cleared some 950 AI-enabled medical algorithms, up from almost 700 a year earlier [S15]. Even so, Halamka and his co-authors argued that many such tools "have a credibility problem because they lack transparency, measures of reliability, and demonstrated consistency" [S15]. A platform could provide the scarce ingredients: large, well-curated data, rigorous validation, and a route into clinical workflows.
 
 Mayo's own data had a limit, too. Despite seeing 10 million patients, Mayo "mostly sees people from the Midwest, Arizona and Florida, meaning the data are not representative of populations around the world" [S10]. An algorithm trained on one population could fail on another. "The question is, 'Are we going to be able to take technologies, like emerging AI, and make them fair, appropriate, valid, equitable and safe? How can you reach even beyond Mayo Clinic's extraordinary data and harness the data of the world?'" Halamka asked [S10].
 
@@ -52,7 +54,7 @@ For other health systems, Mayo's advice was "starting small, thinking big, and m
 
 ## 5. Scaling and Selling, 2023–2026
 
-By 2024 the Platform had grown from a Mayo project into a network. Nine data partners on four continents had joined, covering 56 million patient lives, an increase of about 29 million in a single year [S2]. The number of companies building solutions on the Platform nearly doubled, to 81, and 61 health care providers were using Platform-based tools in their workflows [S2]. Mayo's own share was about 15.1 million de-identified patient records [S17].
+By 2024 the Platform had grown from a Mayo project into a network. Mayo reported that nine data partners on four continents had joined, covering 56 million patient lives, an increase of about 29 million in a single year [S2]. The number of companies building solutions on the Platform nearly doubled, to 81, and 61 health care providers were using Platform-based tools in their workflows [S2]. Mayo's own share was about 15.1 million de-identified patient records [S17].
 
 Mayo then began to sell more of what it had built. Platform_Orchestrate, aimed at drug and device makers, paired Mayo data with Mayo specialists and laboratories, and access was "subscription based" [S8]. Platform_Insights, launched in November 2025, offered health systems worldwide analytics drawn from 26 petabytes of clinical data [S12]. Inside Mayo, 22 Platform-driven solutions were in clinical practice by the end of 2025 [S3].
 
@@ -62,7 +64,7 @@ The pitch to partners rested on trust. Each new partner, product and data source
 
 ## 6. From Google to Microsoft
 
-In 2019 Mayo had made Google Cloud the "cornerstone" of its digital transformation [S4], but Google ran the infrastructure. The Microsoft deal went further. This time Mayo would own the model itself, and Microsoft would offer it to other organizations [S22]. Neither company disclosed financial terms. Microsoft AI's chief executive, Mustafa Suleyman, said: "Frontier medical intelligence is around the corner" [S22].
+In 2019 Mayo had made Google Cloud the "cornerstone" of its digital transformation, using Google's cloud computing, data analytics and AI tools [S4]. The Microsoft deal went further. This time Mayo would own the model itself, and Microsoft would offer it to other organizations [S22]. The announcement did not disclose financial terms [S22]. Microsoft AI's chief executive, Mustafa Suleyman, said: "Frontier medical intelligence is around the corner" [S22].
 
 For Micky Tripathi, the chief AI implementation officer, the model answered a limit of the Platform's success. Mayo had 128 clinical AI tools in practice, but each was a "point solution" for one disease or specialty [S24]. "What if we looked at every patient and their entire story?" he asked [S24].
 
@@ -96,6 +98,16 @@ Steve Bethke, a Platform vice president, had said it plainly: "I think we're def
 
 1. **Digital transformation.** Mayo describes a move "from a pipeline to a platform model" [S22]. Which parts of Mayo Clinic Platform are a genuine transformation of how Mayo creates and captures value, and which are existing work done digitally? What changes when a hospital's most valuable asset becomes its data?
 2. **Speed versus safeguards.** Halamka described AI review as taking "a week or two" [S1]. The lawsuit alleges that reviews were skipped to protect "competitive advantage" [S13]. How should an organization decide how much review is enough, and who should make that call?
-3. **Data and consent.** Mayo's de-identified data can be used and licensed without asking patients. Is "data behind glass" a sufficient answer to the consent concerns raised since 2020? What would you change?
+3. **Data and consent.** In 2020, STAT reported that Mayo patients were not notified of the data deals or asked to consent to the use of their data [S6]. Is "data behind glass" a sufficient answer to the consent concerns raised since 2020? What would you change?
 4. **Partners and ownership.** Compare the Google (2019) and Microsoft (2026) partnerships. Does owning the AI model reduce Mayo's dependence on big technology companies, or deepen it?
 5. **The decision.** You are Halamka in December 2026. Which of the options in Section 9 would you choose, and how would you explain it to patients, partners and Mayo's board?
+
+---
+
+### About This Case
+
+**Prepared for**: ITEC-617 at Kogod School of Business, American University, Fall 2026
+**Development methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
+**AI tools used**: Claude (Anthropic, via Claude Code) for research, drafting and verification
+**Source verification**: Quotes and data points traced to dated sources; see `verify-all-2026-12-15.log` for what was checked and what remains open
+**Date completed**: December 15, 2026
