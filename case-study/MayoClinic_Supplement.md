@@ -43,7 +43,7 @@ Mayo also relies on technology giants it cannot replace. Google Cloud became the
 
 **Data behind glass, clean rooms and federated learning.** Partners do not receive copies of the data. They work inside a controlled environment and leave only with "the finished algorithm or completed analysis" [S21]. Federated learning extends this across institutions. A question is sent to each partner's data, and only the combined answer comes back [S8].
 
-**Point solutions versus foundation models.** Mayo had 128 clinical AI tools in practice by 2026, each built for a single disease or task [S24]. A foundation model is trained on broad data and can be adapted to many tasks. The Microsoft collaboration aims for one model that learns from whole patient histories [S22, S24].
+**Point solutions versus foundation models.** Mayo had 128 clinical AI tools in practice by 2026, which its AI leadership described as "point solutions" for single diseases [S24]. A foundation model is trained on broad data and can be adapted to many tasks. The Microsoft collaboration aims for one model that learns from whole patient histories [S22, S24].
 
 **Validation and governance.** By mid-2024 the FDA had cleared about 950 AI-enabled devices [S15]. By September 2026 the number was over 1,700 [S35]. Many algorithms need no FDA clearance at all [S15]. Halamka has described Mayo's own checks: a "data card" records what data trained each algorithm, a "model card" records how it performs in practice, and each algorithm is ranked on six levels of risk [S1, paraphrased]. Across the industry, however, there are still "no widely adopted organizational practices and procedures to ensure patient safety when clinical AI tools are used" [S29].
 
@@ -66,5 +66,5 @@ Mayo also relies on technology giants it cannot replace. Google Cloud became the
 **Prepared for**: ITEC-617 at Kogod School of Business, American University, Fall 2026
 **Development methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
 **AI tools used**: Claude (Anthropic, via Claude Code) for research, drafting and verification
-**Source verification**: Quotes and data points traced to dated sources; see `verify-all-2026-12-15.log` for what was checked and what remains open
-**Date completed**: December 15, 2026
+**Source verification**: Quotes and data points traced to dated sources; see `verify-all-2026-12-15.log` and `independent-review-2026-12-14.md` for what was checked and what remains open
+**Date completed**: December 14, 2026

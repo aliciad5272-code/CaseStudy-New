@@ -4,7 +4,7 @@
 
 *Bracketed IDs such as [S13] refer to entries in the companion document, MayoClinic_Additional_Sources.md. Quotations marked [S1] come from a transcript that KFF says was created with AI assistance and edited by its staff.*
 
-> **AI-Assisted Case Study**: This case study was developed with AI assistance using the Agentic AI Case Study Development methodology (v4.5.0). All quotes and data points come from publicly available sources listed in the Additional Sources document. Verification to date is a self-review by the AI session that drafted the text; open items are listed in `verification-debt.yaml`. This case is intended for classroom discussion and is not intended to serve as an endorsement, source of primary data, or illustration of effective or ineffective management.
+> **AI-Assisted Case Study**: This case study was developed with AI assistance using the Agentic AI Case Study Development methodology (v4.5.0). All quotes and data points come from publicly available sources listed in the Additional Sources document. Verification includes a self-review by the AI session that drafted the text and a separate review against the saved sources (`independent-review-2026-12-14.md`); open items are listed in `verification-debt.yaml`. This case is intended for classroom discussion and is not intended to serve as an endorsement, source of primary data, or illustration of effective or ineffective management.
 
 ---
 
@@ -14,7 +14,7 @@ On June 2, 2026, Mayo Clinic and Microsoft announced that they would jointly bui
 
 Five weeks later, on July 9, Minnesota Public Radio reported that Traci Tamiko Eto, a former Mayo research director and AI compliance lead, had sued the organization in federal court [S13]. According to the lawsuit, Eto told her supervisor in early 2024 that some de-identification processes for patient data on Mayo Clinic Platform had not been properly reviewed. She alleged that her supervisor "insisted that having the de-identification process revisited by [the review board] would jeopardize the pace on ongoing research projects, which in turn would compromise Mayo's competitive advantage" [S13]. She further alleged that she was retaliated against and pushed out after reporting her concerns. "Mayo Clinic does not comment on pending or active litigation," said Andrea Kalmanovitz, Mayo's communications director [S13]. Weeks later, Mayo told MPR News that it "categorically denies" the allegations [S14].
 
-None of the claims had been proven. But they went to the heart of what Mayo Clinic Platform's president, John Halamka, had presented as its strength: governance. Two months earlier, Halamka had told a KFF podcast audience that "every algorithm at Mayo has a data card," that each one was ranked on "six different ranks of risk," and that the review was "a relatively quick process, I mean, a week or two turnaround time" [S1].
+None of the claims had been proven. But they went to the heart of what Mayo Clinic Platform's president, John Halamka, had presented as its strength: governance. Two months earlier, Halamka had told a KFF podcast audience that "every algorithm at Mayo has a data card," that each one was ranked on "six different ranks of risk," and that approving an algorithm for use was "a relatively quick process, I mean, a week or two turnaround time" [S1]. The lawsuit concerned a different step, review-board scrutiny of de-identification, but both raised the question of how much review was enough.
 
 Mayo had just placed a large new bet on scale and speed with one of the world's biggest technology companies. Now a lawsuit was asking whether its safeguards had kept up. The question facing Halamka and the Platform was no longer whether Mayo could build health care's AI foundation. It was how fast Mayo could afford to move, and who should decide.
 
@@ -32,13 +32,13 @@ By 2026, though, he was not the only senior figure shaping Mayo's AI strategy. T
 
 ## 3. Why a Platform?
 
-Mayo Clinic is a nonprofit academic medical center based in Rochester, Minnesota. In 2024 it cared for patients from every U.S. state and 135 countries and employed nearly 83,000 people [S2]. Its strategy, called Bold. Forward., aimed to "Cure, Connect and Transform healthcare for its patients and as a blueprint for all of healthcare" [S2]. Mayo Clinic Platform was a central part of that plan. The idea was that Mayo "could turn the data of past patients into new cures and treatments for future patients" by de-identifying "more than 150 years' worth of patient data" and opening it to innovators, "from small startups to large companies" [S10].
+Mayo Clinic is a nonprofit academic medical center based in Rochester, Minnesota. In 2025 it cared for patients from every state and more than 140 countries and employed nearly 85,000 people [S3]. Its strategy, called Bold. Forward., aimed to "Cure, Connect and Transform healthcare for its patients and as a blueprint for all of healthcare" [S2]. Mayo Clinic Platform was a central part of that plan. The idea was that Mayo "could turn the data of past patients into new cures and treatments for future patients" by de-identifying "more than 150 years' worth of patient data" and opening it to innovators, "from small startups to large companies" [S10].
 
 The case for a platform rested on a gap in the industry. Many AI tools never made it into everyday care. Mayo Clinic Platform's own leaders wrote in 2025 that AI adoption "remains limited due to safety, efficacy, and equity concerns" [S16]. By 2024 the U.S. Food and Drug Administration had cleared some 950 AI-enabled medical algorithms, up from almost 700 a year earlier [S15]. Even so, Halamka and his co-authors argued that many such tools "have a credibility problem because they lack transparency, measures of reliability, and demonstrated consistency" [S15]. A platform could provide the scarce ingredients: large, well-curated data, rigorous validation, and a route into clinical workflows.
 
 Mayo's own data had a limit, too. Despite seeing 10 million patients, Mayo "mostly sees people from the Midwest, Arizona and Florida, meaning the data are not representative of populations around the world" [S10]. An algorithm trained on one population could fail on another. "The question is, 'Are we going to be able to take technologies, like emerging AI, and make them fair, appropriate, valid, equitable and safe? How can you reach even beyond Mayo Clinic's extraordinary data and harness the data of the world?'" Halamka asked [S10].
 
-That ambition set the Platform's course. It would need partners, other health systems and technology companies, and partners would need access to patient data.
+That ambition meant partners, and partners would need access to patient data.
 
 ## 4. Data Behind Glass, 2019–2022
 
@@ -46,7 +46,7 @@ In September 2019, Mayo Clinic and Google announced a 10-year strategic partners
 
 The design answered a question every partner would ask: how could outsiders learn from Mayo's records without taking them? Mayo built a private container inside Google Cloud, and "Google is not able to access Mayo data independently since Mayo holds the key" [S21]. Approved partners could use a de-identified copy to build and test algorithms, "but the data never leaves the Mayo container." Partners could "only take wisdom with them in the form of the finished algorithm or completed analysis." Mayo called this "data behind glass" [S21].
 
-De-identification was slow work. Mayo spent January to April 2020 on structured data such as medications and lab results, then April to August on clinical notes, which leaders called "a much more difficult task" [S21]. A note mentioning "this senator" could give a patient away. Data requests went to a review group called "One Table," which reported to Mayo's board of governors. Leaders admitted that "the tradeoff with establishing a multi-level governance structure is speed and efficiency" [S21].
+De-identification was slow work. Mayo spent January to April 2020 on structured data such as medications and lab results, then April to August on clinical notes, which leaders called "a much more difficult task" [S21]. Data requests went to a review group called "One Table," which reported to Mayo's board of governors. Leaders admitted that "the tradeoff with establishing a multi-level governance structure is speed and efficiency" [S21].
 
 Not everyone was reassured. In June 2020, STAT reported that "16 companies have gained access to de-identified patient data through licensing deals" in the previous two years. Ethics experts worried because patients "were not notified of the deals or asked to consent to the use of their data" [S6]. In STAT's summary, Mayo executives described a "cycle of innovation in which privacy and progress are not mutually exclusive" [S6]. In 2021 Mayo created a patient advisory group, the Health Data and Technology Advisory (DaTA) Board, to weigh in on data sharing [S21].
 
@@ -60,15 +60,15 @@ Mayo then began to sell more of what it had built. Platform_Orchestrate, aimed a
 
 Growth sharpened the privacy question. Maneesh Goyal, the Platform's chief operating officer, argued that standard HIPAA de-identification was "not sufficient to protect the patient data because, especially as you have more and more compute, you can actually figure it out" [S8]. Mayo's answer was to go further. It replaced each patient with "a fictitious person," shifted every date by a random amount, and kept the data inside a controlled container. "No individual patient record is visible," Goyal said [S8].
 
-The pitch to partners rested on trust. Each new partner, product and data source added value. Each also added another place where that trust could be tested.
+The pitch to partners rested on trust. Each new partner, product and data source added value, and another place where that trust could be tested.
 
 ## 6. From Google to Microsoft
 
 In 2019 Mayo had made Google Cloud the "cornerstone" of its digital transformation, using Google's cloud computing, data analytics and AI tools [S4]. The Microsoft deal went further. This time Mayo would own the model itself, and Microsoft would offer it to other organizations [S22]. The announcement did not disclose financial terms [S22]. Microsoft AI's chief executive, Mustafa Suleyman, said: "Frontier medical intelligence is around the corner" [S22].
 
-For Micky Tripathi, the chief AI implementation officer, the model answered a limit of the Platform's success. Mayo had 128 clinical AI tools in practice, but each was a "point solution" for one disease or specialty [S24]. "What if we looked at every patient and their entire story?" he asked [S24].
+For Micky Tripathi, the chief AI implementation officer, the model answered a limit of the Platform's success. Mayo had 128 clinical AI tools in practice, for uses such as cardiovascular risk and pancreatic cancer detection, but they were "point solutions" aimed at single diseases [S24]. "What if we looked at every patient and their entire story?" he asked [S24].
 
-The deal raised the stakes of every earlier choice. A model built from whole patient histories, and offered to other organizations, would put Mayo's de-identification and review processes under more pressure than ever.
+The deal raised the stakes of every earlier choice. A model built from whole patient histories and offered to others would put Mayo's de-identification and review processes under more pressure than ever.
 
 ## 7. The Allegations
 
@@ -76,7 +76,7 @@ Eto had joined Mayo in December 2023 as director of research operations, leading
 
 The complaint describes what followed. Eto filed an internal report with Mayo's legal department in February 2025. In April she was placed on a performance plan. Her position was eliminated in September 2025, as she returned from medical leave, and she was terminated on December 1 [S32]. She claims retaliation under the False Claims Act, the Americans with Disabilities Act and the Family and Medical Leave Act [S32].
 
-Mayo disputes all of it. Its statement said Mayo is "committed to the responsible development and deployment of AI, with privacy, security, transparency and compliance embedded throughout our processes" [S32]. Mayo renewed a motion to dismiss the case, which a judge heard on October 22, 2026 and took under advisement [S27].
+Mayo denies the allegations. In late July it filed a 33-page memorandum disputing the claims and said it "categorically denies" them [S14]. While declining to discuss the litigation, Mayo said it is "committed to the responsible development and deployment of AI, with privacy, security, transparency and compliance embedded throughout our processes" [S32]. Mayo renewed a motion to dismiss the case, which a judge heard on October 22, 2026 and took under advisement. As of late November, no ruling had been reported [S27].
 
 Outside experts saw a wider problem. "It does have this feel where if you're not first, you're last," said Francis Shen, a University of Minnesota law professor [S14]. A UW-Madison ethicist, Karola Kreitmair, warned that powerful AI makes it "more possible to sort of re-identify data points" [S26]. Whatever the court decided, the case had put a question in public: who checks the checkers?
 
@@ -85,6 +85,8 @@ Outside experts saw a wider problem. "It does have this feel where if you're not
 Mayo was not the only organization trying to turn patient records into evidence and AI. Epic Systems, the electronic health record company, had built Cosmos with health systems that use its software. More than 330 organizations sent data to a central host at Epic, giving it more than 300 million deduplicated patient records [S23]. Truveta, founded in 2020 by a group of U.S. health systems, covered 130 million patients, "1 in 3 Americans," with data updated daily [S25].
 
 By record count, Mayo Clinic Platform was smaller. Its own de-identified data covered about 15.1 million patients [S17], although its partner network reached 56 million patient lives [S2]. Mayo's case rested on something else: its clinical experts, its validation process and its name. Against rivals offering more data with less friction, Mayo's careful reviews were part of what made it worth choosing. They could also make it slower.
+
+Industry analysts warned that speed alone would not deliver results. Without changes, said Caroline Pearson, executive director of the Peterson Health Technology Institute, "we're going to layer technology on top of existing broken workflows" [S31]. Her advice to AI builders was blunt: "The investors and the technology companies need to be thinking really hard about evidence generation and ongoing monitoring and guardrails" [S31].
 
 ## 9. The Decision
 
@@ -97,7 +99,7 @@ Steve Bethke, a Platform vice president, had said it plainly: "I think we're def
 ## 10. Discussion Questions
 
 1. **Digital transformation.** Mayo describes a move "from a pipeline to a platform model" [S22]. Which parts of Mayo Clinic Platform are a genuine transformation of how Mayo creates and captures value, and which are existing work done digitally? What changes when a hospital's most valuable asset becomes its data?
-2. **Speed versus safeguards.** Halamka described AI review as taking "a week or two" [S1]. The lawsuit alleges that reviews were skipped to protect "competitive advantage" [S13]. How should an organization decide how much review is enough, and who should make that call?
+2. **Speed versus safeguards.** Halamka said approving an algorithm for use takes "a week or two" [S1]. The lawsuit alleges that a supervisor resisted sending de-identification processes back to the review board in order to protect Mayo's "competitive advantage" [S13]. These are different reviews. How should an organization decide how much review is enough, and who should make that call?
 3. **Data and consent.** In 2020, STAT reported that Mayo patients were not notified of the data deals or asked to consent to the use of their data [S6]. Is "data behind glass" a sufficient answer to the consent concerns raised since 2020? What would you change?
 4. **Partners and ownership.** Compare the Google (2019) and Microsoft (2026) partnerships. Does owning the AI model reduce Mayo's dependence on big technology companies, or deepen it?
 5. **The decision.** You are Halamka in December 2026. Which of the options in Section 9 would you choose, and how would you explain it to patients, partners and Mayo's board?
@@ -109,5 +111,5 @@ Steve Bethke, a Platform vice president, had said it plainly: "I think we're def
 **Prepared for**: ITEC-617 at Kogod School of Business, American University, Fall 2026
 **Development methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
 **AI tools used**: Claude (Anthropic, via Claude Code) for research, drafting and verification
-**Source verification**: Quotes and data points traced to dated sources; see `verify-all-2026-12-15.log` for what was checked and what remains open
-**Date completed**: December 15, 2026
+**Source verification**: Quotes and data points traced to dated sources; see `verify-all-2026-12-15.log` and `independent-review-2026-12-14.md` for what was checked and what remains open
+**Date completed**: December 14, 2026

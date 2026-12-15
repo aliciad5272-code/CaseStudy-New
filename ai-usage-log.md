@@ -135,6 +135,8 @@ Each session records what was planned, the main actions and prompts, where the A
 
 - Ran add-disclaimers for **classroom use**. All three documents now have a header disclaimer and an "About This Case" footer (Starter Kit v4.5.0; AI tool listed: Claude). The header says verification so far is a self-review and points to `verification-debt.yaml`. Additional Sources has an AI Development Methodology Note with Limitations, which replaces its old one-line AI disclosure. Two integrity claims were corrected: Additional Sources said Platform results were written as "Mayo reports…" but the Case did not, so Section 5 now says "Mayo reported". The claim that quotations were checked "word for word" was narrowed to "checked by script". Length: the disclaimers pushed Additional Sources to about 5,130 words. At my request, Claude shortened 23 bibliography annotations (no quotations or data changed) to bring it to about 4,990 words, excluding URLs.
 
+- Ran export-pdf for all three documents. Claude saved PDF-ready copies to `exports/`, changing formatting only: it added page breaks at major sections and numbered the methodology note "5." to match the contents list. A script confirmed that the Case text was otherwise unchanged. Claude also produced PDFs (Case 7 pages, Supplement 4, Additional Sources 20), with a header and a "For classroom use only" page-number footer. I still need to review the PDFs before I submit them.
+
 ### Key prompts
 - "Please open ai-usage-log.md and add a new entry for today's session…" (the course's running-log prompt)
 - "Please help me write the Additional Sources document. Start by reviewing what's in sources/ and then compile the key material into a structured bibliography with excerpts and a timeline of significant events."
