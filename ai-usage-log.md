@@ -248,3 +248,32 @@ Each session records what was planned, the main actions and prompts, where the A
   - This means the open-items table in my VERIFICATION_PLEDGE.md can say "None".
 - Asked about three figures flagged in an earlier verify-all statistics table. **99.6% de-identification (S10):** this is Halamka's own claim, quoted correctly from S10. Nobody outside Mayo has confirmed it, and the data table now says "Halamka's own claim; not independently verified" (it used to say "unverified"). **1.2M records in Mayo Clinic Cloud (S21):** this figure was cut in an earlier trim and no longer appears. **85% of 150 leaders (S11):** this is on the saved first page of the McKinsey PDF, so it is verified. The "open debt" note in the old table is out of date.
 - Ran /verify-all again (run 5, final). **GREEN:** all quotes, statistics and dates trace to sources; no [unverified] markers remain; verification debt is 0 open; all word counts are within limits. The only unticked item is VERIFICATION_PLEDGE.md, which I complete myself.
+- **Signed VERIFICATION_PLEDGE.md myself** (5:19 PM): case title, author, last clean run (Dec 15, run 5), no open items, both attachments ticked, signed. Claude checked the saved file for formatting only. It caught a table row with missing separators and a first save that had not gone through.
+
+### Key prompts
+- The running-log prompt (to open the session).
+- "run the assignment using this rubric, does it meet the standard for high grading" and "what do I need to have exceptional outside the reflection"
+- "Please run all quality checks on my case study. Check every factual claim against the sources in sources/, flag any quotes or statistics you cannot trace back to a named source, and identify anything that may be AI-generated rather than sourced" (verify-all runs 3, 4 and 5)
+- "give me the links for…" (my manual checks of the S17, S27 and S23 links, the Lancet DOI and the Eto docket)
+- "reword the 12 sentences" and then "rewrite in laymans terms" (the framing sentences)
+- "take these out" (the 7 open verification-debt items)
+
+### Where AI helped / where I intervened
+- **Helped:** finding a regulator and patient-advocate voice (S39) and federal data (S40) to fill the gap the rubric check named; re-checking every quote and number after each edit; finding the Lancet DOI through Crossref; keeping the Case under 3,000 words after the rewrites.
+- **Intervened / verified myself:** I opened the S17, S27 and S23 pages and the court docket myself. The docket showed no ruling, so the Case wording stayed. I rejected the AI's narrative-sounding framing sentences and had them rewritten in plain language, then approved the final wording. I signed the verification pledge myself.
+- **AI errors caught this session:** a shortened Halamka quote that no longer matched the source; "ethics review" where S8 says IRB review and "core lab expertise" (in both the Case and the Supplement); the hyphenated "decision-making" where the NAM source reads "decisionmaking"; and a first draft of the plain-language rewrites that pushed the Case over 3,000 words.
+- **What I learned:** an open debt item can't just be deleted. Each one had to be verified or its claim cut from the case.
+
+### Closing entry: Session 3
+- **Completed:**
+  - Rubric check, then two new independent voices (S39 Lancet, S40 ONC) and S38 (Healthcare Dive) added, for 39 registered sources, 46% of them independent.
+  - All manual checks done: the S17, S27 and S23 links, the Lancet DOI and the Eto docket (no ruling through Dec 1).
+  - Framing sentences rewritten in plain language and approved by me.
+  - Verification debt closed: 6 verified, 4 removed, 0 open.
+  - verify-all run 5: GREEN. Final PDF word counts: Main Case 2,986, Technical Supplement 1,349, Additional Sources 4,674.
+  - VERIFICATION_PLEDGE.md signed.
+- **Next:**
+  - Write the two-page report (my own words), using this log for examples.
+  - Commit and push everything in GitHub Desktop, then make the repository public.
+  - Before submitting, re-check the Eto docket. If the court has ruled, update one sentence in Section 7.
+  - Submit the report PDF, the three case PDFs and the public repo link on Canvas.

@@ -2,11 +2,11 @@
 
 *Attach this signed checklist when sharing a case study built with this kit. It tells a colleague, department chair, or editor what checking was actually done and who is accountable for it — so they can weigh it themselves rather than take a tool's word for it.*
 
-**Case**: ______________________________________
-**Author(s)**: ______________________________________
-**Date of last clean `/verify-all` run**: ______________
-**That run was against a frozen package** (no edits during the check): ☐ yes
-**Corrections since that run were re-verified by someone who did not make them**: ☐ yes ☐ none made
+**Case**: Mayo Clinic Platform: Speed, Trust, and the Race to Build Health Care's AI Foundation 
+**Author(s)**: Alicia Dixon
+**Date of last clean `/verify-all` run**: December 15, 2026 (run 5)
+**That run was against a frozen package** (no edits during the check): x yes
+**Corrections since that run were re-verified by someone who did not make them**: ☐ yes x none made
 **Template version**: 4.5.0
 
 ## The pledge
@@ -27,7 +27,7 @@ machine-generated transcript, the package says so and uses the appropriate conve
 
 2. **I checked the numbers.** Financial figures, dates, and metrics cite the document
 they came from, and I reviewed the cross-document consistency results rather than only
-noting that the check ran.
+noting that the check ran.| 
 
 3. **Verification debt is zero or disclosed below.** Claims the AI produced from general
 knowledge were logged, then verified, corrected, or removed. Anything still open is
@@ -65,11 +65,11 @@ the result.
 
 | Item | Status | Reason it remains open |
 |------|--------|------------------------|
-|      |        |                        |
+| None | — | All 10 debt items verified or removed (see verification-debt.yaml) |
 
 ## Attachments
 
-- [ ] Latest `/verify-all` quality report (`verify-all-YYYY-MM-DD.log`)
-- [ ] Source Registry (`sources/Source_Registry.md`)
+- [x] Latest `/verify-all` quality report (`verify-all-2026-12-15.log`)
+- [x] Source Registry (`sources/Source_Registry.md`)
 
-**Signature**: ______________________________________
+**Signature**: Alicia Dixon, December 15, 2026
