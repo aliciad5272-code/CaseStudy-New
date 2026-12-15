@@ -84,7 +84,7 @@ Outside experts saw a wider problem. "It does have this feel where if you're not
 
 Mayo was not the only organization trying to turn patient records into evidence and AI. Epic Systems, the electronic health record company, had built Cosmos with health systems that use its software. More than 330 organizations sent data to a central host at Epic, giving it more than 300 million deduplicated patient records [S23]. Truveta, founded in 2020 by a group of U.S. health systems, covered 130 million patients, "1 in 3 Americans," with data updated daily [S25].
 
-By record count, Mayo Clinic Platform was smaller. Its own de-identified data covered about 15.1 million patients [S17], although its partner network reached 56 million patient lives [S2]. Mayo's case rested on something else: its clinical experts, its validation process and its name.
+By record count, Mayo Clinic Platform was smaller. Its own de-identified data covered about 15.1 million patients [S17], although its partner network reached 56 million patient lives [S2]. Mayo competed instead on depth, pairing its data with Mayo specialists, IRB review and core lab expertise [S8].
 
 Industry analysts warned that speed alone would not deliver results. Without changes, said Caroline Pearson, executive director of the Peterson Health Technology Institute, "we're going to layer technology on top of existing broken workflows" [S31]. Her advice to AI builders was blunt: "The investors and the technology companies need to be thinking really hard about evidence generation and ongoing monitoring and guardrails" [S31].
 

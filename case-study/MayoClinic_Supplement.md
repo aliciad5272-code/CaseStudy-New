@@ -10,7 +10,7 @@ National health spending in the United States grew 7.2% to $5.3 trillion in 2024
 
 AI money has followed the payment system. Under fee-for-service, providers are paid per encounter. Administrative AI, such as billing and coding tools, has therefore spread fastest, because it earns money for the organizations that adopt it [S31]. PHTI warns that providers and insurers deploying AI against each other "risks increasing levels of system activity without reducing costs" [S30]. Clinical AI, the kind Mayo Clinic Platform builds, faces higher barriers: thin evidence standards, unclear liability, workflows not designed for AI, and payment models that do not pay for AI-delivered care [S31].
 
-Mayo can absorb those barriers better than most. In 2025 it took in about $21.5 billion in revenue and earned $1.5 billion in net income [S33]. Its operating income alone was $473 million, a 2.3% margin [S3]. (The two figures measure different things: Mayo reports investment returns and philanthropy separately from operating income [S2].) Mayo is spending $9 billion on Bold. Forward. Unbound., a program that combines digital capabilities with construction of new facilities [S3].
+Mayo has more financial room than most health systems. In 2025 it took in about $21.5 billion in revenue and earned $1.5 billion in net income [S33]. Its operating income alone was $473 million, a 2.3% margin [S3]. (The two figures measure different things: Mayo reports investment returns and philanthropy separately from operating income [S2].) Mayo is spending $9 billion on Bold. Forward. Unbound., a program that combines digital capabilities with construction of new facilities [S3].
 
 The Platform makes money in several ways:
 - **Data licensing.** By 2020, 16 companies had licensed de-identified Mayo patient data [S6].
@@ -33,7 +33,7 @@ Several organizations are racing to become the place where health data is turned
 
 Each model has a weakness. Cosmos draws only on organizations that use Epic, which can bias its data [S23]. Truveta relies on its member health systems to keep contributing data. Mayo Clinic Platform is the smallest by record count. It competes on depth instead. Orchestrate pairs Mayo's data with a Mayo specialist, ethics review and Mayo's own labs [S8].
 
-Mayo also relies on technology giants it cannot replace. Google Cloud became the "cornerstone" of Mayo's digital transformation in a 10-year deal signed in 2019 [S4]. In 2026, Mayo turned to Microsoft to build a frontier AI model that Mayo will own [S22]. Each deal brings engineering power, but also dependence and questions about how patient data is used.
+Mayo also depends on large technology partners. Google Cloud became the "cornerstone" of Mayo's digital transformation in a 10-year deal signed in 2019 [S4]. In 2026, Mayo turned to Microsoft to build a frontier AI model that Mayo will own [S22]. Each deal brings engineering power, but also dependence and questions about how patient data is used.
 
 ## 3. Key Technology Concepts
 

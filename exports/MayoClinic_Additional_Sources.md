@@ -82,7 +82,7 @@ Investigative report on Mayo licensing de-identified data to 16 companies withou
 
 **S38. Pifer Parduhn, R., "Mayo Clinic, Google announce 10-year cloud data partnership."** *Healthcare Dive*, September 11, 2019.
 https://www.healthcaredive.com/news/mayo-clinic-google-announce-10-year-cloud-data-partnership/562636/
-Independent report on the Google deal: terms undisclosed; third-party research use likely to concern patient advocates. *INDEPENDENT; T1.*
+Terms undisclosed; third-party research use likely to concern patient advocates. *INDEPENDENT; T1.*
 
 **S7. Bruce, G., "Mayo Clinic Platform leader Dr. John Halamka is turning 'healthcare data into wisdom.'"** *Becker's Hospital Review*, July 14, 2022.
 https://www.beckershospitalreview.com/innovation/mayo-clinic-platform-leader-john-halamka-md-turning-healthcare-data-into-wisdom.html
@@ -171,7 +171,7 @@ News feature: a UK regulator and a patient advocate warn about Big Tech patient-
 
 **S40. Chang, W., et al., "Hospital Trends in the Use, Evaluation, and Governance of Predictive AI, 2023–2024."** ASTP/ONC Data Brief 80, September 2025.
 https://www.healthit.gov/data/data-briefs/hospital-trends-use-evaluation-and-governance-predictive-ai-2023-2024
-Federal survey data: 71% of hospitals used predictive AI in 2024; fewer evaluated all or most models. *INDEPENDENT (federal); T1.*
+71% of hospitals used predictive AI in 2024; fewer evaluated all or most models. *INDEPENDENT (federal); T1.*
 
 ### 1.6 Competitor platforms
 

@@ -1,3 +1,69 @@
+# verify-all report: RUN 3 (final pre-submission check)
+Date: 2026-12-15, about 4:20 PM ET
+Verifier: SAME SESSION AS AUTHOR (self-review). The independent check was done separately on December 14 (independent-review-2026-12-14.md). Runs 1 and 2 are kept below.
+
+## Frozen tree (re-checked at the end: unchanged on the device, so this report is valid)
+| File | Words (wc) | PDF words | Bytes |
+|---|---|---|---|
+| case-study/MayoClinic_Case.md | 2,944 | 2,977 (limit 3,000) | 18,800 |
+| case-study/MayoClinic_Supplement.md | 1,343 | 1,324 (limit 1,500) | 8,704 |
+| case-study/MayoClinic_Additional_Sources.md | 5,002 (raw count includes 36 URLs and table markup) | 4,681 (limit 5,000) | 34,850 |
+
+## Executive Summary
+Overall status: GREEN. No critical issues, no untraceable quotes or statistics, and 3 minor notes.
+
+| Check | Units examined | Result |
+|---|---|---|
+| Quotes (Case) | 58 | PASS: 58/58 found in the source cited in the same paragraph |
+| Quotes (Supplement) | 13 | PASS: 12/12 sourced quotes; the 13th is the glossary label "Frontier" |
+| Quotes (Additional Sources) | 99 | PASS: 95 found; the 4 unmatched are the document's own guidance text and source titles |
+| Statistics (Case + Supplement) | 52 | PASS: 52/52 found in the cited sources |
+| Dates (Case + Supplement) | 16 dated references | PASS: all match the cited sources; "December 2026" is the case's decision point, not a claim |
+| Uncited sentences | 223 sentences reviewed; those without their own citation sit in cited paragraphs or are framing | See "Possibly AI-generated" |
+| New sources S38–S40 | 3 PDFs + notes + registry rows | PASS: the 4 new Case quotes (Denham, Booth, ONC) match the PDFs; the UK quotes are framed as UK context, not as comments on Mayo |
+| Cross-document consistency | 12 shared figures | PASS: no conflicting values |
+| Links | 36 URLs | 33 resolve with matching titles; S17 (nature.com) and S27 (jmir.org) block automated access; the Cosmos DOI (S23) was rate-limited by the fetch service |
+| Independence | 39 registered sources | GREEN: 18/39 (46%) |
+| Verification debt | 10 items | 7 open (disclosed in the disclaimers) |
+
+## Critical Issues
+None.
+
+## Notes
+N1. Additional Sources: a raw `wc -w` gives 5,002 because it counts URLs and table pipes. The PDF counts 4,681. If the grader counts the .md file directly, it reads as just over 5,000.
+N2. Links: S17, S27 and the S23 DOI need a manual click before submission.
+N3. S39 note: the Lancet DOI is not recorded yet.
+
+## Possibly AI-generated rather than sourced (author framing, no citation of its own)
+These are the author's narrative and analysis, not sourced facts. Each one should be read and owned by the author:
+- Section 1, closing (4 sentences): "Mayo had just placed a large new bet… who should decide."
+- Section 1: "The lawsuit concerned a different step… how much review was enough." (added in the independent review)
+- Section 4: "Outside Mayo, such deals drew warnings." and "Speed was part of the model from the start."
+- Section 6, closing: "The deal raised the stakes… more pressure than ever."
+- Section 7: "Whatever the court decided… who checks the checkers?"
+- Section 8: "Mayo's case rested on something else: its clinical experts, its validation process and its name." Also "Industry analysts warned that speed alone would not deliver results."
+- Section 9: the transformation framing, the three options (the author's construction) and the closing question.
+- Supplement: "Mayo can absorb those barriers better than most", "It competes on depth instead", "Mayo also relies on technology giants it cannot replace" ("cannot replace" is stronger than any source) and "Each deal brings… dependence."
+Since run 2, two framing passages were removed: the Section 5 closing and "Against rivals… slower".
+No invented fact, quote, number or date was found.
+
+## Bias (updated estimate)
+Named non-company voices in the Case now include Eto, STAT, Shen, Kreitmair, Pearson (PHTI), the UK information commissioner and patient advocate Phil Booth, plus federal ONC data. That is about a quarter of the quotations, up from 17% in run 2. Patients are represented only through an advocate. The source-composition risk is still MEDIUM by voice, but the case now has a regulator voice and a patient-advocate voice.
+
+## Pre-Publication Checklist
+- [x] All quotes trace to a named source
+- [x] All statistics trace to a named source
+- [x] All dates trace to a named source
+- [x] Word counts within assignment ranges (PDF)
+- [x] Disclaimers name all AI tools used (Claude, Perplexity)
+- [x] Independent review done (separate session, Dec 14)
+- [ ] Manual link check: S17, S27, S23 DOI
+- [ ] Eto docket checked by hand
+- [ ] Author has read and owns the framing sentences above
+- [ ] VERIFICATION_PLEDGE.md completed
+
+======================================================================
+
 > Note added later on 2026-12-15: both runs below were made before the independent review's edits (independent-review-2026-12-14.md), so their word counts and some warnings describe earlier versions of the files.
 
 # verify-all report: RUN 2 (re-verification after fixes)

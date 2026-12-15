@@ -219,3 +219,12 @@ Each session records what was planned, the main actions and prompts, where the A
   - **Cuts to make room:** two author-framing passages flagged in verify-all (the closing of Section 5, and "Against rivals… slower" in Section 8). A long Halamka quote was turned into a short quoted phrase.
 - **Caught during the check:** shortening the Halamka quote had moved its inner closing quotation mark, so it no longer matched the source exactly. Claude replaced it with a paraphrase that quotes only the exact phrase.
 - **Result:** all 58 Case quotations match their sources. PDF word counts: Case 2,977, Supplement 1,324, Additional Sources 4,681.
+- Re-ran the full quality-check prompt as run 3 of verify-all, logged at the top of `verify-all-2026-12-15.log`. **GREEN:**
+  - 58/58 Case quotations, 52/52 statistics and all 16 dates traced to named sources.
+  - 33 of 36 links resolve. S17, S27 and the S23 DOI need a manual check.
+  - About 20 framing sentences are listed for me to review and own. No invented facts were found.
+- Asked Claude to make the edits from run 3:
+  - **Case, Section 8:** "Mayo's case rested on… its name" became "Mayo competed instead on depth, pairing its data with Mayo specialists, IRB review and core lab expertise [S8]". Claude first wrote "ethics review", then changed it to match S8's wording, which mentions an IRB and "core lab expertise".
+  - **Supplement:** "Mayo can absorb those barriers better than most" became "Mayo has more financial room than most health systems", followed by the sourced figures. "Relies on technology giants it cannot replace" became "depends on large technology partners".
+  - **Additional Sources:** shortened two annotations so the raw word count is under 5,000 (4,993).
+  - Claude could not find the Lancet DOI.
