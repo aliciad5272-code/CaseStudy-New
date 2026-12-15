@@ -14,9 +14,9 @@ On June 2, 2026, Mayo Clinic and Microsoft announced that they would jointly bui
 
 Five weeks later, on July 9, Minnesota Public Radio reported that Traci Tamiko Eto, a former Mayo research director and AI compliance lead, had sued the organization in federal court [S13]. According to the lawsuit, Eto told her supervisor in early 2024 that some de-identification processes for patient data on Mayo Clinic Platform had not been properly reviewed. She alleged that her supervisor "insisted that having the de-identification process revisited by [the review board] would jeopardize the pace on ongoing research projects, which in turn would compromise Mayo's competitive advantage" [S13]. She further alleged that she was retaliated against and pushed out after reporting her concerns. "Mayo Clinic does not comment on pending or active litigation," said Andrea Kalmanovitz, Mayo's communications director [S13]. Weeks later, Mayo told MPR News that it "categorically denies" the allegations [S14].
 
-None of the claims had been proven. But they went to the heart of what Mayo Clinic Platform's president, John Halamka, had presented as its strength: governance. Two months earlier, Halamka had told a KFF podcast audience that "every algorithm at Mayo has a data card," that each one was ranked on "six different ranks of risk," and that approving an algorithm for use was "a relatively quick process, I mean, a week or two turnaround time" [S1]. The lawsuit concerned a different step, review-board scrutiny of de-identification, but both raised the question of how much review was enough.
+None of the claims had been proven. But they went to the heart of what Mayo Clinic Platform's president, John Halamka, had presented as its strength: governance. Two months earlier, Halamka had told a KFF podcast audience that "every algorithm at Mayo has a data card," that each one was ranked on "six different ranks of risk," and that approving an algorithm for use was "a relatively quick process, I mean, a week or two turnaround time" [S1]. These were two different checks. The lawsuit was about whether Mayo's review board looked closely enough at how it removed personal details from patient records. But both come down to the same question: how much checking is enough?
 
-Mayo had just placed a large new bet on scale and speed with one of the world's biggest technology companies. Now a lawsuit was asking whether its safeguards had kept up. The question facing Halamka and the Platform was no longer whether Mayo could build health care's AI foundation. It was how fast Mayo could afford to move, and who should decide.
+In just five weeks, Mayo had signed a big AI deal with Microsoft and been sued by a former employee who said its safety checks fell short. Halamka no longer had to prove that Mayo could build the technology. He had to decide how fast to go, and who should get a say.
 
 ## 2. The Protagonist
 
@@ -44,7 +44,7 @@ That ambition meant partners, and partners would need access to patient data.
 
 In September 2019, Mayo Clinic and Google announced a 10-year strategic partnership [S4]. Google Cloud would "secure and store Mayo Clinic's data," but Mayo "will continue to control access and use of its patient data" [S4]. Halamka joined Mayo to lead the new Platform on January 1, 2020 [S5].
 
-Outside Mayo, such deals drew warnings. After a London hospital trust shared patient records with Google DeepMind, the UK information commissioner said "the price of innovation does not need to be the erosion of fundamental privacy rights," and patient advocate Phil Booth warned that governments "are losing control of patient data" [S39].
+In the UK, deals like this had already drawn public criticism. After a London hospital trust shared patient records with Google DeepMind, the UK information commissioner said "the price of innovation does not need to be the erosion of fundamental privacy rights," and patient advocate Phil Booth warned that governments "are losing control of patient data" [S39].
 
 The design answered a question every partner would ask: how could outsiders learn from Mayo's records without taking them? Mayo built a private container inside Google Cloud, and "Google is not able to access Mayo data independently since Mayo holds the key" [S21]. Approved partners could use a de-identified copy to build and test algorithms, "but the data never leaves the Mayo container." Partners could "only take wisdom with them in the form of the finished algorithm or completed analysis." Mayo called this "data behind glass" [S21].
 
@@ -52,7 +52,7 @@ De-identification was slow work. Mayo spent January to April 2020 on structured 
 
 Not everyone was reassured. In June 2020, STAT reported that "16 companies have gained access to de-identified patient data through licensing deals" in the previous two years. Ethics experts worried because patients "were not notified of the deals or asked to consent to the use of their data" [S6]. In STAT's summary, Mayo executives described a "cycle of innovation in which privacy and progress are not mutually exclusive" [S6]. In 2021 Mayo created a patient advisory group, the Health Data and Technology Advisory (DaTA) Board, to weigh in on data sharing [S21].
 
-For other health systems, Mayo's advice was "starting small, thinking big, and moving fast" [S21]. Speed was part of the model from the start.
+From the beginning, Mayo saw moving quickly as an advantage. Its advice to other health systems was "starting small, thinking big, and moving fast" [S21].
 
 ## 5. Scaling and Selling, 2023–2026
 
@@ -68,7 +68,7 @@ In 2019 Mayo had made Google Cloud the "cornerstone" of its digital transformati
 
 For Micky Tripathi, the chief AI implementation officer, the model answered a limit of the Platform's success. Mayo had 128 clinical AI tools in practice, for uses such as cardiovascular risk and pancreatic cancer detection, but they were "point solutions" aimed at single diseases [S24]. "What if we looked at every patient and their entire story?" he asked [S24].
 
-The deal raised the stakes of every earlier choice. A model built from whole patient histories and offered to others would put Mayo's de-identification and review processes under more pressure than ever.
+This deal raised the stakes. The new AI would learn from years of patient records and be offered to other organizations [S22], testing Mayo's privacy and review methods on a much larger scale.
 
 ## 7. The Allegations
 
@@ -78,7 +78,7 @@ The complaint describes what followed. Eto filed an internal report with Mayo's 
 
 Mayo denies the allegations. In late July it filed a 33-page memorandum disputing the claims and said it "categorically denies" them [S14]. While declining to discuss the litigation, Mayo said it is "committed to the responsible development and deployment of AI, with privacy, security, transparency and compliance embedded throughout our processes" [S32]. Mayo renewed a motion to dismiss the case, which a judge heard on October 22, 2026 and took under advisement. As of late November, no ruling had been reported [S27].
 
-Outside experts saw a wider problem. "It does have this feel where if you're not first, you're last," said Francis Shen, a University of Minnesota law professor [S14]. A UW-Madison ethicist, Karola Kreitmair, warned that powerful AI makes it "more possible to sort of re-identify data points" [S26]. Whatever the court decided, the case had put a question in public: who checks the checkers?
+Outside experts saw a wider problem. "It does have this feel where if you're not first, you're last," said Francis Shen, a University of Minnesota law professor [S14]. A UW-Madison ethicist, Karola Kreitmair, warned that powerful AI makes it "more possible to sort of re-identify data points" [S26]. No matter how the court ruled, the lawsuit raised a basic question: if Mayo checks its own AI, who makes sure those checks are good enough?
 
 ## 8. Rivals
 
@@ -86,15 +86,15 @@ Mayo was not the only organization trying to turn patient records into evidence 
 
 By record count, Mayo Clinic Platform was smaller. Its own de-identified data covered about 15.1 million patients [S17], although its partner network reached 56 million patient lives [S2]. Mayo competed instead on depth, pairing its data with Mayo specialists, IRB review and core lab expertise [S8].
 
-Industry analysts warned that speed alone would not deliver results. Without changes, said Caroline Pearson, executive director of the Peterson Health Technology Institute, "we're going to layer technology on top of existing broken workflows" [S31]. Her advice to AI builders was blunt: "The investors and the technology companies need to be thinking really hard about evidence generation and ongoing monitoring and guardrails" [S31].
+Industry experts doubted that simply moving faster would pay off. Without changes, said Caroline Pearson, executive director of the Peterson Health Technology Institute, "we're going to layer technology on top of existing broken workflows" [S31]. Her advice to AI builders was blunt: "The investors and the technology companies need to be thinking really hard about evidence generation and ongoing monitoring and guardrails" [S31].
 
 ## 9. The Decision
 
-By December 2026, Mayo Clinic Platform was more than a technology project. It was a digital transformation of an institution with "150 years' worth of patient data" [S10]. An organization built on caring for patients one at a time was becoming a data and AI business serving partners, drug makers and other health systems. That transformation rested on one asset that could not be rebuilt once lost: patients' trust that their records were handled carefully.
+By December 2026, Mayo Clinic Platform was more than a tech project. It was changing what Mayo was. A hospital with "150 years' worth of patient data" [S10] was becoming a data and AI business serving companies, drug makers and other health systems. That depended on patients trusting Mayo with their records, and lost trust is hard to win back.
 
-Halamka faced choices that pulled against each other. He could keep the pace the Microsoft partnership and the competition seemed to demand, and rely on governance that Mayo said was working. He could slow down to commission an outside review of the de-identification and review processes that the lawsuit challenged, at the risk of delay and of appearing to concede the point while the motion to dismiss was pending. Or he could change who decides, separating compliance from the teams under pressure to ship, or giving patients more say over how their data is used.
+Halamka had three options, each with a cost. He could keep moving fast, as the Microsoft deal and rivals seemed to require, and trust Mayo's existing checks. He could slow down and bring in outside experts to review the privacy processes the lawsuit questioned, though that meant delays and could look like an admission while Mayo was asking the court to dismiss the case. Or he could change who makes the call: make the people who check the rules independent of the teams rushing to launch, or give patients more say over their data.
 
-Steve Bethke, a Platform vice president, had said it plainly: "I think we're definitely in the hype cycle" [S9]. The question was how fast to move, and who should decide.
+Steve Bethke, a Platform vice president, had said it plainly: "I think we're definitely in the hype cycle" [S9]. The question was how fast Mayo should move, and who should decide.
 
 ## 10. Discussion Questions
 

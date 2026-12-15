@@ -167,6 +167,7 @@ https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-
 The FDA's list of authorized AI-enabled devices. *INDEPENDENT (federal); T1.*
 
 **S39. Webster, P., "Patient data in the cloud."** *The Lancet Digital Health* 1(8), December 2019.
+https://doi.org/10.1016/S2589-7500(19)30202-X
 News feature: a UK regulator and a patient advocate warn about Big Tech patient-data deals (UK context, not Mayo). *INDEPENDENT; T1.*
 
 **S40. Chang, W., et al., "Hospital Trends in the Use, Evaluation, and Governance of Predictive AI, 2023–2024."** ASTP/ONC Data Brief 80, September 2025.

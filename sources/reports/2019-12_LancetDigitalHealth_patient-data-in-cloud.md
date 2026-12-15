@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| URL | The Lancet Digital Health 1(8): E391–E392, December 2019 (open access; DOI to be added from the PDF page) |
+| URL | The Lancet Digital Health 1(8): E391–E392, December 2019 (open access). DOI: https://doi.org/10.1016/S2589-7500(19)30202-X (matched by title, author, volume, issue and pages via Crossref, Dec 15, 2026) |
 | Publisher / outlet | The Lancet Digital Health (news feature) |
 | Author / speaker | Paul Webster |
 | Published | 2019-12 |
