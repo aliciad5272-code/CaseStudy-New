@@ -117,7 +117,7 @@ The lawsuit's dated timeline, from the complaint, plus Mayo's statement. *INDEPE
 
 **S33. Castle Work, M., "Mayo Clinic earned $1.5 billion profit in 2025, but is still below average in charity care."** *MPR News*, March 5, 2026.
 https://www.mprnews.org/story/2026/03/05/mayo-clinic-posts-15b-profit-in-2025-charity-care-remains-below-average
-Mayo's total revenue and profit, with outside analysts. *INDEPENDENT; T2 (PDF pending): figures are [unverified].*
+Mayo's total revenue and profit, with outside analysts. *INDEPENDENT; T1.*
 
 ### 1.5 Research and industry reports
 
@@ -155,11 +155,11 @@ Economics of AI in billing and prior authorization; estimates $350 billion a yea
 
 **S34. Centers for Medicare & Medicaid Services, "National Health Expenditure Fact Sheet."** Last modified June 24, 2026.
 https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
-*INDEPENDENT (federal); T2 (PDF pending).*
+*INDEPENDENT (federal); T1.*
 
-**S35. U.S. Food and Drug Administration, "Artificial Intelligence-Enabled Medical Devices."** Content current as of December 9, 2026.
+**S35. U.S. Food and Drug Administration, "Super Intelligence-Enabled Medical Devices"** (SI is the FDA's new name for AI). Content current as of December 9, 2026.
 https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices
-*INDEPENDENT (federal); T2 (PDF pending).*
+*INDEPENDENT (federal); T1.*
 
 ### 1.6 Competitor platforms
 
@@ -376,7 +376,7 @@ Mayo Clinic told MPR News that it "categorically denies" the allegations (S14).
 | Outpatient digital appointments | more than 1.04 million (up more than 17%) | 1.2 million (up 17%) |
 | Bold. Forward. Unbound. | — | "$9 billion investment integrating advanced digital capabilities with modern clinical environments". **This includes construction; it is not a $9B AI budget.** |
 
-Independent figures for 2025 (S33, **[unverified]** until the PDF is saved): revenue about $21.5 billion; expenses about $20 billion; net income $1.5 billion; charity care $157 million (0.7% of revenue).
+Independent figures for 2025 (S33): revenue about $21.5 billion; expenses about $20 billion; net income $1.5 billion; charity care $157 million (0.7% of revenue).
 
 Partnership values: the Google (S4) and Microsoft (S22) agreements disclose **no dollar amounts**.
 
@@ -389,9 +389,9 @@ Partnership values: the Google (S4) and Microsoft (S22) agreements disclose **no
 | **Epic Cosmos:** contributing organizations / records | over 330 / more than 300 million (39% with more than 5 years of data) | Apr 2026 | S23 |
 | **Truveta:** patients covered | 130 million, "1 in 3 Americans"; founded 2020 by a consortium of health systems | Jul 2026 | S25 |
 | Mayo Clinic Platform: de-identified records | over 15.1 million | Feb 2026 | S17 |
-| U.S. national health expenditure | $5.3 trillion (+7.2%), 18.0% of GDP **[unverified]** | 2024 | S34 |
+| U.S. national health expenditure | $5.3 trillion (+7.2%), 18.0% of GDP | 2024 | S34 |
 | U.S. health-care administrative waste (estimate) | $350 billion a year | 2026 | S30 |
-| AI-enabled devices authorized by the FDA | over 1,700 **[unverified]** | Sep 2026 | S35 |
+| AI-enabled devices authorized by the FDA | over 1,700 (the FDA now calls them "SI-enabled") | Sep 2026 | S35 |
 
 ### 3.5 Whistleblower allegations (unproven)
 
@@ -452,7 +452,7 @@ Partnership values: the Google (S4) and Microsoft (S22) agreements disclose **no
 | Feb 16, 2026 | npj Health Systems paper: 15.1M patient records, four demonstration studies | S17 |
 | Feb 22, 2026 | Eto files an EEOC charge (right-to-sue letter Apr 17, 2026) | S32 |
 | Mar 3, 2026 | 2025 results: 22 Platform solutions in practice; $9B Bold. Forward. Unbound. program | S3 |
-| Mar 5, 2026 | MPR: Mayo earned $1.5B in 2025; charity care 0.7% of revenue [unverified] | S33 |
+| Mar 5, 2026 | MPR: Mayo earned $1.5B in 2025; charity care 0.7% of revenue | S33 |
 | Mar 26, 2026 | Duke-Margolis white paper finds no widely adopted AI patient-safety practices | S29 |
 | May 5, 2026 | Halamka on KFF podcast: "every algorithm at Mayo has a data card" | S1 |
 | **Jun 2, 2026** | Mayo and Microsoft announce a Mayo-owned frontier AI model for healthcare | S22 |

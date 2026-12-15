@@ -481,3 +481,37 @@ Depth 5 | Breadth 5 | Reliability 5 (T2 share rises to 7 of 34, which is still l
 
 ## Go / No-Go
 **GREEN.**
+
+---
+
+# Update 15: two sources from the Perplexity review (2026-12-14, about 7:10 PM ET)
+
+A Perplexity review, merged in through Git, added two sources. Its numbers (#15, #16) clashed with existing IDs, so they are registered as:
+- **#36 Mayo Clinic consolidated financial report, 2025 and 2024** (audited; EMMA). COMPANY, externally audited. T2 (note with extracted figures; no PDF in the repo). It reconciles Mayo's reported operating income ($473M in 2025; $275M in 2024) with total revenue of $21,526M and expenses of $20,058M in 2025. These agree with MPR's figures (#33).
+- **#37 Eto v. Mayo Clinic, No. 0:26-cv-03189 (D. Minn.)**, CourtListener docket snapshot. INDEPENDENT procedural record. T2. The last visible entries are Nov 20 and Nov 23, 2026. Recheck before submission.
+
+## Tier breakdown
+T1: 27 | T2: 9 | T3: 0 | **Total: 36** (#28 retired)
+
+## Independence cap
+**15 of 36 = 42%** (14 of 36 = 39% if #12 is reclassified). No cap. **GREEN.**
+
+## Note on the Perplexity review's readiness claims
+`research/evidence-review.md` describes a "fresh Git checkout" with 16 partial records and no full texts. That was true of the older copy it worked from. The current repository has 36 registered sources, 27 of them with full-text PDFs saved in the repository. Check in GitHub Desktop that the PDFs are committed.
+
+---
+
+# Update 16: PDFs saved for #33–#35 (2026-12-14, about 7:20 PM ET)
+
+Alicia saved full-text PDFs for the three sources Claude found while drafting the Technical Supplement. Every figure used was checked against them:
+- **#33 MPR (Mayo 2025 finances):** $21.5 billion revenue, about $20 billion expenses, $1.5 billion net income, $157 million charity care (0.7%). All match. These also agree with the audited statements (#36).
+- **#34 CMS NHE Fact Sheet:** $5.3 trillion in 2024, +7.2%, 18.0% of GDP. Matches.
+- **#35 FDA:** "over 1,700" devices as of September 2026. Matches. The page now uses "Super Intelligence (SI, formerly known as artificial intelligence or AI)." The case documents keep "AI-enabled", the former name, which the page itself gives.
+
+All three moved from T2 to **T1**; their 3 verification-debt items are now verified.
+
+## Tier breakdown
+T1: 30 | T2: 6 | T3: 0 | **Total: 36** (#28 retired)
+
+## Independence cap
+15 of 36 = 42%. **GREEN.**

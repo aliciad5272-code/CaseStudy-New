@@ -72,6 +72,16 @@ Each session records what was planned, the main actions and prompts, where the A
 
 ---
 
+## Perplexity review | December 14, 2026, 5:14 PM ET start
+
+- Prior state: Claude had registered 14 partial sources. Request: “Yes, go ahead and work in my GitHub repository alongside Claude”. Goal: strengthen evidence before drafting.
+- Perplexity opened all 14 cited URLs for selected checks, found Mayo’s audited statements and the court docket, and aligned nine conflicting shortlist IDs with the registry. See [the review](research/evidence-review.md) for evidence, limitations and corrections.
+- Useful finding: the audit lets us reconcile operating income without mistaking Mayo-wide results or construction spending for Platform returns. The KFF transcript is edited, so paraphrase rather than claiming audio accuracy.
+- Handoff: four study extracts prepared separately for local use. Git-only counts stay T2. Next: install the local copies, reassess, read READING_A_CASE.md before drafting, and personally check all facts used. This entry records AI work, not a student attestation.
+- *Note added by Claude, 7:10 PM ET:* this entry arrived through a Git merge. Perplexity worked from an older copy of the repository (16 sources), so its source numbers #15 (audited statements) and #16 (court docket) are registered as **S36** and **S37** to avoid clashing with existing S15 and S16.
+
+---
+
 ## Session 2 — December 14, 2026, 5:49 PM ET
 
 **Tool:** Claude (Claude Code session working in the local repository folder)
@@ -110,6 +120,12 @@ Each session records what was planned, the main actions and prompts, where the A
   - **Resolved an inconsistency:** Eto's position was eliminated in September 2025 (JMIR and Fierce), not "September 2024" (MPR). Added a new one: March vs. April 2025 for the "poor cultural fit" claim.
   - **Traceability:** every quotation in the Technical Supplement can now be traced to this document. A script found all 103 quotations from saved sources word for word. The only unmatched spans are titles of sources not yet saved as PDFs, and the document's own guidance text.
   - **Length:** the additions pushed it to about 5,140 words, over the course maximum of 5,000. Claude shortened only annotation and instruction prose, not quotations or data, to bring it to about 4,990 words (excluding URLs).
+- Re-ran the Main Case prompt; chose to continue from Section 5 rather than restart. Claude drafted Sections 5–10 one at a time, and I reviewed each before it continued. The case is complete at about 2,640 words (target 2,500, about 6% over; course range 1,500–3,000).
+  - **Corrections:** Claude caught that Section 6 repeated the Microsoft deal details and Farrugia's quote from Section 1, and cut the repetition after I had approved it. It removed an unsupported claim about Epic's market reach, and it replaced "one of the oldest names in American medicine" with a sourced phrase.
+  - **My direction:** I asked whether the case covered digital transformation. It did only in passing, so Section 9 now frames the decision as a digital transformation, and discussion question 1 is about it directly.
+  - **Verification:** all 54 quotations in the case match the saved source text. The case uses April 2025 for the performance plan and leaves the "poor cultural fit" date out, because the sources disagree.
+- Found an unfinished Git merge: Perplexity had pushed a review to GitHub from an older copy of the repository, so `ai-usage-log.md`, the registry and the shortlist had merge conflicts. Claude resolved them by keeping the current version of each file, adding Perplexity's two new sources as S36 (audited financial statements) and S37 (the court docket), and keeping Perplexity's log entry below. **I still need to finish the merge in GitHub Desktop.**
+- Saved PDFs for S33 (MPR), S34 (CMS) and S35 (FDA). Claude checked every figure against them; all matched, and the three moved from T2 to T1. The FDA page confirmed that the agency now uses "super intelligence (SI, formerly known as artificial intelligence or AI)".
 
 ### Key prompts
 - "Please open ai-usage-log.md and add a new entry for today's session…" (the course's running-log prompt)

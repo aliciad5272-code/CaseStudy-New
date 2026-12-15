@@ -53,15 +53,15 @@ items:
   - claim: "Mayo 2025 revenue about $21.5B, expenses about $20B, net income $1.5B (S33, MPR 2026-03-05)"
     document: "Technical Supplement"
     source_needed: "Save the MPR article as a PDF in sources/news/ and confirm the figures"
-    status: unverified
+    status: verified
     date_added: "2026-12-14"
   - claim: "U.S. national health expenditure $5.3 trillion in 2024, +7.2%, 18.0% of GDP (S34, CMS)"
     document: "Technical Supplement"
     source_needed: "Save the CMS NHE Fact Sheet as a PDF in sources/reports/"
-    status: unverified
+    status: verified
     date_added: "2026-12-14"
   - claim: "FDA has authorized over 1,700 AI-enabled devices as of September 2026 (S35); page may now say 'SI-enabled'"
     document: "Technical Supplement"
     source_needed: "Save the FDA page as a PDF in sources/reports/ and confirm count, date and terminology"
-    status: unverified
+    status: verified
     date_added: "2026-12-14"
