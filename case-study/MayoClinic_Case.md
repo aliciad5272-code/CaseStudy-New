@@ -34,15 +34,17 @@ By 2026, though, he was not the only senior figure shaping Mayo's AI strategy. T
 
 Mayo Clinic is a nonprofit academic medical center based in Rochester, Minnesota. In 2025 it cared for patients from every state and more than 140 countries and employed nearly 85,000 people [S3]. Its strategy, called Bold. Forward., aimed to "Cure, Connect and Transform healthcare for its patients and as a blueprint for all of healthcare" [S2]. Mayo Clinic Platform was a central part of that plan. The idea was that Mayo "could turn the data of past patients into new cures and treatments for future patients" by de-identifying "more than 150 years' worth of patient data" and opening it to innovators, "from small startups to large companies" [S10].
 
-The case for a platform rested on a gap in the industry. Many AI tools never made it into everyday care. Mayo Clinic Platform's own leaders wrote in 2025 that AI adoption "remains limited due to safety, efficacy, and equity concerns" [S16]. By 2024 the U.S. Food and Drug Administration had cleared some 950 AI-enabled medical algorithms, up from almost 700 a year earlier [S15]. Even so, Halamka and his co-authors argued that many such tools "have a credibility problem because they lack transparency, measures of reliability, and demonstrated consistency" [S15]. A platform could provide the scarce ingredients: large, well-curated data, rigorous validation, and a route into clinical workflows.
+The case for a platform rested on a gap in the industry. Many AI tools never made it into everyday care. Mayo Clinic Platform's own leaders wrote in 2025 that AI adoption "remains limited due to safety, efficacy, and equity concerns" [S16]. By 2024 the U.S. Food and Drug Administration had cleared some 950 AI-enabled medical algorithms, up from almost 700 a year earlier [S15]. Even so, Halamka and his co-authors argued that many such tools "have a credibility problem because they lack transparency, measures of reliability, and demonstrated consistency" [S15]. Federal data showed a governance gap: in 2024, 71% of U.S. hospitals used predictive AI, but fewer checked all or most of their models for accuracy and bias [S40].
 
-Mayo's own data had a limit, too. Despite seeing 10 million patients, Mayo "mostly sees people from the Midwest, Arizona and Florida, meaning the data are not representative of populations around the world" [S10]. An algorithm trained on one population could fail on another. "The question is, 'Are we going to be able to take technologies, like emerging AI, and make them fair, appropriate, valid, equitable and safe? How can you reach even beyond Mayo Clinic's extraordinary data and harness the data of the world?'" Halamka asked [S10].
+Mayo's own data had a limit, too. Despite seeing 10 million patients, Mayo "mostly sees people from the Midwest, Arizona and Florida, meaning the data are not representative of populations around the world" [S10]. An algorithm trained on one population could fail on another. Halamka framed the challenge as making emerging AI "fair, appropriate, valid, equitable and safe" [S10].
 
 That ambition meant partners, and partners would need access to patient data.
 
 ## 4. Data Behind Glass, 2019–2022
 
 In September 2019, Mayo Clinic and Google announced a 10-year strategic partnership [S4]. Google Cloud would "secure and store Mayo Clinic's data," but Mayo "will continue to control access and use of its patient data" [S4]. Halamka joined Mayo to lead the new Platform on January 1, 2020 [S5].
+
+Outside Mayo, such deals drew warnings. After a London hospital trust shared patient records with Google DeepMind, the UK information commissioner said "the price of innovation does not need to be the erosion of fundamental privacy rights," and patient advocate Phil Booth warned that governments "are losing control of patient data" [S39].
 
 The design answered a question every partner would ask: how could outsiders learn from Mayo's records without taking them? Mayo built a private container inside Google Cloud, and "Google is not able to access Mayo data independently since Mayo holds the key" [S21]. Approved partners could use a de-identified copy to build and test algorithms, "but the data never leaves the Mayo container." Partners could "only take wisdom with them in the form of the finished algorithm or completed analysis." Mayo called this "data behind glass" [S21].
 
@@ -59,8 +61,6 @@ By 2024 the Platform had grown from a Mayo project into a network. Mayo reported
 Mayo then began to sell more of what it had built. Platform_Orchestrate, aimed at drug and device makers, paired Mayo data with Mayo specialists and laboratories, and access was "subscription based" [S8]. Platform_Insights, announced in November 2025, offered health systems worldwide analytics drawn from 26 petabytes of clinical data [S12]. Inside Mayo, 22 Platform-driven solutions were in clinical practice by the end of 2025 [S3].
 
 Growth sharpened the privacy question. Maneesh Goyal, the Platform's chief operating officer, argued that standard HIPAA de-identification was "not sufficient to protect the patient data because, especially as you have more and more compute, you can actually figure it out" [S8]. Mayo's answer was to go further. It replaced each patient with "a fictitious person," shifted every date by a random amount, and kept the data inside a controlled container. "No individual patient record is visible," Goyal said [S8].
-
-The pitch to partners rested on trust. Each new partner, product and data source added value, and another place where that trust could be tested.
 
 ## 6. From Google to Microsoft
 
@@ -84,7 +84,7 @@ Outside experts saw a wider problem. "It does have this feel where if you're not
 
 Mayo was not the only organization trying to turn patient records into evidence and AI. Epic Systems, the electronic health record company, had built Cosmos with health systems that use its software. More than 330 organizations sent data to a central host at Epic, giving it more than 300 million deduplicated patient records [S23]. Truveta, founded in 2020 by a group of U.S. health systems, covered 130 million patients, "1 in 3 Americans," with data updated daily [S25].
 
-By record count, Mayo Clinic Platform was smaller. Its own de-identified data covered about 15.1 million patients [S17], although its partner network reached 56 million patient lives [S2]. Mayo's case rested on something else: its clinical experts, its validation process and its name. Against rivals offering more data with less friction, Mayo's careful reviews were part of what made it worth choosing. They could also make it slower.
+By record count, Mayo Clinic Platform was smaller. Its own de-identified data covered about 15.1 million patients [S17], although its partner network reached 56 million patient lives [S2]. Mayo's case rested on something else: its clinical experts, its validation process and its name.
 
 Industry analysts warned that speed alone would not deliver results. Without changes, said Caroline Pearson, executive director of the Peterson Health Technology Institute, "we're going to layer technology on top of existing broken workflows" [S31]. Her advice to AI builders was blunt: "The investors and the technology companies need to be thinking really hard about evidence generation and ongoing monitoring and guardrails" [S31].
 
@@ -110,6 +110,6 @@ Steve Bethke, a Platform vice president, had said it plainly: "I think we're def
 
 **Prepared for**: ITEC-617 at Kogod School of Business, American University, Fall 2026
 **Development methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
-**AI tools used**: Claude (Anthropic, via Claude Code) for research, drafting and verification
+**AI tools used**: Claude (Anthropic) for drafting, verification and independent review; Perplexity for evidence review
 **Source verification**: Quotes and data points traced to dated sources; see `verify-all-2026-12-15.log` and `independent-review-2026-12-14.md` for what was checked and what remains open
 **Date completed**: December 14, 2026

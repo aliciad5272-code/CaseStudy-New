@@ -12,10 +12,10 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 30 | Full-text source in `sources/` folder |
+| T1 — Primary | 33 | Full-text source in `sources/` folder |
 | T2 — Partial | 6 | Partial text, search-derived, or paywalled |
 | T3 — Referenced | 0 | Cited but not in repo; unverified |
-| **Total** | **36** | |
+| **Total** | **39** | |
 
 ### Tier Definitions
 
@@ -74,6 +74,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | # | Source | Tier | Date | Publication | Author | Independence | Key Content |
 |---|--------|------|------|-------------|--------|--------------|-------------|
 | 4 | Mayo selects Google as strategic partner (`news/2019-09-10_Mayo_Google-Cloud-partnership.md`) | **T1** | 2019-09-10 | Mayo Clinic News Network | Mayo Clinic | COMPANY: joint release with the vendor (Google) | 10-year Google Cloud deal; Mayo keeps control of the data |
+| 38 | Mayo Clinic, Google announce 10-year cloud data partnership (`news/2019-09-11_HealthcareDive_Mayo-Google-partnership.pdf` + notes `.md`) | **T1** | 2019-09-11 | Healthcare Dive | Rebecca Pifer Parduhn | INDEPENDENT: trade-press staff reporter | Financial terms not disclosed; third-party research use likely to concern patient advocates |
 | 5 | Halamka named president of Mayo Clinic Platform (`news/2019-12-03_Mayo_Halamka-named-president.md`) | **T1** | 2019-12-03 | Mayo Clinic News Network | Traci Klein | COMPANY: press release | Appointment effective 2020-01-01; protagonist background |
 | 6 | Sharing patient data fuels AI innovation and consent concerns (`news/2020-06-03_STAT_Mayo-data-sharing-consent.md`) | T2 (PDF partial: paywall / first page only) | 2020-06-03 | STAT News | Casey Ross | INDEPENDENT: investigative health journalism (may be paywalled) | 16 data-licensing deals; consent critique; Mayo response |
 | 7 | Mayo Clinic Platform leader turning "healthcare data into wisdom" (`news/2022-07-14_Beckers_Halamka-data-into-wisdom.md`) | T2 | 2022-07-14 | Becker's Hospital Review | Giles Bruce | INTERESTED (reclassified 2026-12-14 for consistency with #8, #9 and #24): independent outlet, but the profile relays only the protagonist's own account | Background; 10M de-identified patients; 220M images in Google Cloud |
@@ -108,6 +109,8 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | 30 | Administrative AI: Current Use and Potential Impact | **T1** | 2026-04 | Peterson Health Technology Institute (Industry Insight) | INDEPENDENT: nonprofit research institute (funding not stated in PDF); Mayo not mentioned | `reports/2026-04_PHTI_administrative-AI.pdf` + notes | $350B admin waste; AI in prior auth and billing may raise activity without cutting costs |
 | 34 | National Health Expenditure Fact Sheet | **T1** (VERBATIM PDF) | 2026-06-24 (2024 data) | Centers for Medicare & Medicaid Services | INDEPENDENT: federal statistics | `reports/2026-06_CMS_NHE-fact-sheet.pdf` + notes | NHE $5.3T in 2024, +7.2%, 18.0% of GDP |
 | 35 | Super Intelligence-Enabled Medical Devices (FDA resource page; "SI, formerly known as artificial intelligence or AI") | **T1** (VERBATIM PDF) | current as of 2026-12-09 | U.S. FDA, Digital Health Center of Excellence | INDEPENDENT: federal regulator | `reports/2026-12_FDA_AI-enabled-devices-list.pdf` + notes | Over 1,700 AI-enabled devices authorized as of Sept 2026 |
+| 39 | Patient data in the cloud (Paul Webster) | **T1** | 2019-12 | The Lancet Digital Health (news feature) | INDEPENDENT: journal correspondent; quotes UK regulator Denham and patient advocate Booth (UK context, not about Mayo) | `reports/2019-12_LancetDigitalHealth_patient-data-in-cloud.pdf` + notes | Regulator and patient-advocate warnings on Big Tech data deals; Mayo CIO says Mayo "retains complete control" |
+| 40 | Hospital Trends in the Use, Evaluation, and Governance of Predictive AI, 2023–2024 (Data Brief 80) | **T1** | 2025-09 | ASTP/ONC, HHS | INDEPENDENT: federal agency analysis | `reports/2025-09_ONC_predictive-AI-hospital-trends.pdf` + notes | 71% of hospitals used predictive AI in 2024; fewer evaluated all or most models for accuracy and bias |
 
 ---
 

@@ -5,7 +5,7 @@
 **Course:** ITEC-617, Kogod School of Business, American University, Fall 2026
 **Compiled:** December 2026 (draft; updated December 14 with S26–S35)
 
-> Evidence file for the Main Case and Technical Supplement. Source IDs (S1–S35; S28 retired) match `sources/Source_Registry.md`.
+> Evidence file for the Main Case and Technical Supplement. Source IDs (S1–S40; S28 retired; S36–S37 registry only) match `sources/Source_Registry.md`.
 
 > **AI-Assisted Case Study**: This case study was developed with AI assistance using the Agentic AI Case Study Development methodology (v4.5.0). All quotes and data points come from publicly available sources listed in the Additional Sources document. Verification includes a self-review by the AI session that drafted the text and a separate review against the saved sources (`independent-review-2026-12-14.md`); open items are listed in `verification-debt.yaml`. This case is intended for classroom discussion and is not intended to serve as an endorsement, source of primary data, or illustration of effective or ineffective management.
 
@@ -79,6 +79,10 @@ https://newsnetwork.mayoclinic.org/discussion/mayo-clinics-2025-performance-adva
 **S6. Ross, C., "At Mayo Clinic, sharing patient data with companies fuels AI innovation — and concerns about consent."** *STAT*, June 3, 2020.
 https://www.statnews.com/?p=537676
 Investigative report on Mayo licensing de-identified data to 16 companies without notifying patients. *INDEPENDENT; T2 (paywall; only the opening saved; the rest [unverified]).*
+
+**S38. Pifer Parduhn, R., "Mayo Clinic, Google announce 10-year cloud data partnership."** *Healthcare Dive*, September 11, 2019.
+https://www.healthcaredive.com/news/mayo-clinic-google-announce-10-year-cloud-data-partnership/562636/
+Independent report on the Google deal: terms undisclosed; third-party research use likely to concern patient advocates. *INDEPENDENT; T1.*
 
 **S7. Bruce, G., "Mayo Clinic Platform leader Dr. John Halamka is turning 'healthcare data into wisdom.'"** *Becker's Hospital Review*, July 14, 2022.
 https://www.beckershospitalreview.com/innovation/mayo-clinic-platform-leader-john-halamka-md-turning-healthcare-data-into-wisdom.html
@@ -162,6 +166,13 @@ Official U.S. health spending totals. *INDEPENDENT (federal); T1.*
 https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices
 The FDA's list of authorized AI-enabled devices. *INDEPENDENT (federal); T1.*
 
+**S39. Webster, P., "Patient data in the cloud."** *The Lancet Digital Health* 1(8), December 2019.
+News feature: a UK regulator and a patient advocate warn about Big Tech patient-data deals (UK context, not Mayo). *INDEPENDENT; T1.*
+
+**S40. Chang, W., et al., "Hospital Trends in the Use, Evaluation, and Governance of Predictive AI, 2023–2024."** ASTP/ONC Data Brief 80, September 2025.
+https://www.healthit.gov/data/data-briefs/hospital-trends-use-evaluation-and-governance-predictive-ai-2023-2024
+Federal survey data: 71% of hospitals used predictive AI in 2024; fewer evaluated all or most models. *INDEPENDENT (federal); T1.*
+
 ### 1.6 Competitor platforms
 
 **S23. Howat, M., Martell, S., Tarabichi, Y., Kaelber, D. C., Chen, S. S., & Freedman, H., "Advancing Real-World Evidence Generation: Growth and Lessons Learned from the Early Years of Cosmos."** *Applied Clinical Informatics Open* 10(1):e10–e23, April 24, 2026. https://doi.org/10.1055/a-2842-3407 (PMC13404524)
@@ -176,9 +187,9 @@ Truveta: a consortium of health systems with 130 million patients. *INTERESTED (
 |---|---|---|
 | COMPANY | 13 | S1 (voice), S2, S3, S4, S5, S10, S15, S16, S17, S18, S19, S20, S22 |
 | INTERESTED | 7 | S7, S8, S9, S11, S23, S24, S25 |
-| INDEPENDENT | 14 | S6, S12, S13, S14, S21, S26, S27, S29, S30, S31, S32, S33, S34, S35 |
+| INDEPENDENT | 17 | S6, S12, S13, S14, S21, S26, S27, S29, S30, S31, S32, S33, S34, S35, S38, S39, S40 |
 
-Independence: 14 of 34 here (41%); with S36 and S37 the registry is 15 of 36 (42%). Platform **results** come almost entirely from Mayo; treat them as self-reported.
+Independence: 17 of 37 here (46%); with S36 and S37 the registry is 18 of 39 (46%). Platform **results** come almost entirely from Mayo; treat them as self-reported.
 
 ---
 
@@ -441,7 +452,7 @@ Partnership values: the Google (S4) and Microsoft (S22) agreements disclose **no
 
 ## 5. AI Development Methodology Note
 
-1. **Sources:** gathered and saved by the author; S36 and S37 came from a separate evidence review (`ai-usage-log.md`).
+1. **Sources:** gathered and saved by the author; S36 and S37 came from a Perplexity evidence review (`ai-usage-log.md`).
 2. **Writing:** Claude extracted quotations and data and drafted each section; the author reviewed each one.
 3. **Quotations:** copied from saved full texts. S1 is a KFF transcript created with AI assistance and edited by KFF staff, marked *(edited transcript)*. Items without a saved full text are **[unverified]**.
 4. **Checks (December 14, 2026):** verify-all, validate-financials, assess-bias (self-reviews), plus an independent review against the saved PDFs (`independent-review-2026-12-14.md`). Debt resolved: 3 of 10.
@@ -459,6 +470,6 @@ Partnership values: the Google (S4) and Microsoft (S22) agreements disclose **no
 
 **Prepared for**: ITEC-617 at Kogod School of Business, American University, Fall 2026
 **Development methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
-**AI tools used**: Claude (Anthropic, via Claude Code) for research, drafting and verification
+**AI tools used**: Claude (Anthropic) for drafting, verification and independent review; Perplexity for evidence review
 **Source verification**: Quotes and data points traced to dated sources; see `verify-all-2026-12-15.log` and `independent-review-2026-12-14.md` for what was checked and what remains open
 **Date completed**: December 14, 2026

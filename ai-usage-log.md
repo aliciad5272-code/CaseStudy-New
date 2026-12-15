@@ -161,7 +161,61 @@ Each session records what was planned, the main actions and prompts, where the A
 - "Please help me write the Additional Sources document. Start by reviewing what's in sources/ and then compile the key material into a structured bibliography with excerpts and a timeline of significant events."
 - "Please help me write the Technical Supplement. Cover the industry economics, competitive landscape, and key technology concepts relevant to [Company]’s initiative."
 - "Please help me write the Main Case. Before you start, offer me 2–3 options for the opening scene — I want a moment of decision or tension, not a company history summary. Then write section by section, pausing after each section for my feedback before continuing."
+- "Please run all quality checks on my case study. Check every factual claim against the sources in sources/, flag any quotes or statistics you cannot trace back to a named source, and identify anything that may be AI-generated rather than sourced."
+- "/validate-financials", "/assess-bias", "/add-disclaimers" (classroom use), "/export-pdf", "/verify-all"
+- The course check prompt: "paste your document and your key sources into the chat. Ask the AI to flag every quote, statistic, and date it cannot trace to a named source. Then check the flagged items yourself."
 
 ### Where AI helped / where I intervened
 - **Helped:** organizing 25 sources into themes, and mechanically checking 34 quotes against the PDFs (far faster than by hand).
 - **Caught:** small rewordings inside quotation marks, which is exactly the kind of "silent edit" the kit warns about.
+- **Helped:** running whole-document checks by script, covering every quote, statistic and date against the source text. It also recomputed Mayo's margins from the audited statements and produced the PDFs.
+- **Had to correct or verify:**
+  - The quality check found four claims Claude had written without a source. Examples: "Neither company disclosed financial terms" and "Google ran the infrastructure."
+  - The independent review found that Section 1 compared two different review processes.
+  - Claude's "Mayo reports…" integrity claim in Additional Sources did not match the Case.
+  - One of Claude's saves (the second verify-all log) silently failed to reach the repository and had to be re-saved.
+  - I told Claude there was a ruling in the Eto lawsuit. The two articles I uploaded did not report one, so the case was not changed. The docket still needs a manual check.
+
+### Closing entry: Session 2
+- **Completed:**
+  - All three documents are drafted, checked and within the assignment ranges. PDF word counts: Main Case 2,991 (1,500–3,000), Technical Supplement 1,322 (500–1,500), Additional Sources 4,557 (3,000–5,000).
+  - Quality checks run: verify-all twice (self-review), validate-financials (clean), assess-bias (MEDIUM) and an independent review in a separate Claude session.
+  - Classroom-use disclaimers added. PDFs exported to `exports/` and committed.
+- **Next:**
+  - Check the Eto v. Mayo Clinic docket by hand.
+  - Complete `VERIFICATION_PLEDGE.md`.
+  - Write the two-page report.
+  - Review the open verification-debt items (7) and the author-framing sentences flagged in verify-all.
+  - Make the repository public.
+
+---
+
+## Session 3 — December 15, 2026, 4:00 PM ET
+
+**Tool:** Claude (Claude Code session working in the local repository folder)
+
+**Where we left off:** All three case documents are complete, checked (including an independent review), within the word limits, exported to PDF and committed. Only the submission tasks remain.
+
+**Plan for today:**
+- Check the Eto v. Mayo Clinic court docket by hand and update Section 7 if there has been a ruling.
+- Complete `VERIFICATION_PLEDGE.md`.
+- Write the two-page report on how AI was used.
+- Make the repository public and push the final commit.
+
+### Actions taken
+- Opened this session with the running-log prompt.
+- Asked Claude to grade the work against the course rubric. It rated three criteria on track for Exceptional. The fourth, Reflection & Learning, depends on the two-page report, which isn't written yet. It named two gaps: the case has no patient or regulator voice, and the disclaimers named only Claude even though Perplexity was used.
+- Added Perplexity to the "AI tools used" line in all three documents, and to the methodology note in Additional Sources (S36 and S37 came from its evidence review). PDFs regenerated: Case 2,993 words, Supplement 1,324, Additional Sources 4,559.
+- Claude searched for a patient-privacy or regulator voice. It found two candidates: EPIC's March 2, 2026 comments to HHS, and an HHS/ONC statement by Thomas Keane (December 19, 2025). Neither is in the case yet. I need to save the pages first.
+- Uploaded four more PDFs. Claude read each one before using it:
+  - **WPR:** a duplicate of S26, so it was not added.
+  - **Healthcare Dive, Sept 11, 2019:** registered as S38, independent.
+  - **Lancet Digital Health, "Patient data in the cloud", Dec 2019:** registered as S39, independent. It quotes UK Information Commissioner Elizabeth Denham and patient advocate Phil Booth.
+  - **ONC Data Brief 80, Sept 2025:** registered as S40, federal.
+  - Registry: 39 sources, 18 independent (46%).
+- **Case changes:**
+  - **Section 4 gains a regulator and a patient-advocate voice.** The Denham and Booth quotes are presented as UK context on Big Tech data deals, not as comments on Mayo, because that is what the source supports.
+  - **Section 3 gains federal data on the governance gap:** 71% of hospitals used predictive AI in 2024, but fewer evaluated all or most of their models [S40].
+  - **Cuts to make room:** two author-framing passages flagged in verify-all (the closing of Section 5, and "Against rivals… slower" in Section 8). A long Halamka quote was turned into a short quoted phrase.
+- **Caught during the check:** shortening the Halamka quote had moved its inner closing quotation mark, so it no longer matched the source exactly. Claude replaced it with a paraphrase that quotes only the exact phrase.
+- **Result:** all 58 Case quotations match their sources. PDF word counts: Case 2,977, Supplement 1,324, Additional Sources 4,681.

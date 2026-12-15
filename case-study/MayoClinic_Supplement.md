@@ -65,6 +65,6 @@ Mayo also relies on technology giants it cannot replace. Google Cloud became the
 
 **Prepared for**: ITEC-617 at Kogod School of Business, American University, Fall 2026
 **Development methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
-**AI tools used**: Claude (Anthropic, via Claude Code) for research, drafting and verification
+**AI tools used**: Claude (Anthropic) for drafting, verification and independent review; Perplexity for evidence review
 **Source verification**: Quotes and data points traced to dated sources; see `verify-all-2026-12-15.log` and `independent-review-2026-12-14.md` for what was checked and what remains open
 **Date completed**: December 14, 2026
