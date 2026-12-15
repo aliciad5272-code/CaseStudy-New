@@ -1,3 +1,67 @@
+> Note added later on 2026-12-15: both runs below were made before the independent review's edits (independent-review-2026-12-14.md), so their word counts and some warnings describe earlier versions of the files.
+
+# verify-all report: RUN 2 (re-verification after fixes)
+Date: 2026-12-15 (about 7:50 PM ET)
+Verifier: SAME SESSION AS AUTHOR (self-review). This is still a draft check. The kit recommends that the independent re-verification be done in a fresh session.
+Run 1 (earlier the same day) is kept below for the record.
+
+## Frozen tree (re-checked at the end: unchanged on the device, so this report is valid)
+| File | Words (wc) | Bytes | Device mtime unchanged |
+|---|---|---|---|
+| case-study/MayoClinic_Case.md | 2,828 | 17,907 | yes |
+| case-study/MayoClinic_Supplement.md | 1,335 | 8,599 | yes |
+| case-study/MayoClinic_Additional_Sources.md | 5,314 (4,928 in the PDF; about 4,710 excluding URLs and table markup) | 36,065 | yes |
+
+## Executive Summary
+Overall status: GREEN WITH WARNINGS. No critical issues. The 4 claim fixes from run 1 are confirmed. 5 minor warnings remain, and 7 debt items are still open.
+
+| Check | Units examined | Result |
+|---|---|---|
+| Quotes (Case) | 54 quoted spans | PASS: 53 found in the source cited in the same paragraph; 1 citation mismatch (W1) |
+| Quotes (Supplement) | 12 quoted spans | PASS: the only miss is the case's own title |
+| Quotes (Additional Sources) | 42 key quotations + 104 inline spans | PASS: 42/42; the 4 inline misses are the document's own guidance text and 2 source titles without saved text |
+| Statistics | 49 figures in the Case and Supplement | PASS: all found in the cited sources; the only misses are kit version and date metadata in the disclaimers |
+| Run 1 fixes (W1, W2, W3, W6) | 4 | PASS: the old wording is gone and each sentence is now cited |
+| Cross-document consistency | 26 shared figures + independence count | PASS: the AS independence count now matches the registry (15/36) |
+| Financials | 6 recomputed | PASS (see validate-financials-2026-12-15.log) |
+| Links | 32 URLs (the set is unchanged since run 1, checked by diff) | WARN: 30 resolve; the S17 (nature.com) and S27 (jmir.org) pages need a manual check |
+| Bias | 36 sources; 42 Case quotations by voice | MEDIUM (see assess-bias-2026-12-15.log); not blocking |
+| Disclaimer integrity claims | 6 assertions in the headers, footers and methodology note | WARN: 1 claim is slightly overstated (W2) |
+| Verification debt | 10 items | 7 OPEN (6 unverified, 1 flagged); 3 verified |
+
+## Critical Issues
+None.
+
+## Warnings
+W1. Case, Discussion Q3: "data behind glass" is quoted in a paragraph that cites only [S6]. The phrase comes from S21. Add [S21] after the phrase.
+W2. Additional Sources methodology note says S1 quotations "are marked *(edited transcript)*". One is not: the May 5, 2026 timeline row quotes S1 ("every algorithm at Mayo has a data card") without the marker. Add "(edited transcript)" to that row.
+W3. Supplement, Section 2 (carried from run 1): "Mayo also relies on technology giants it cannot replace" and "Truveta relies on its member health systems to keep contributing data" are uncited analysis. "Cannot replace" goes beyond the sources. The author should decide whether to keep or soften them.
+W4. Author framing (carried from run 1): about 19 sentences are the author's analysis rather than sourced fact, including the closing lines of Sections 1, 3, 5 and 6, the Section 9 options, and the Section 8 line about Mayo's "name". These are acceptable in a teaching case once the author has read and owns them.
+W5. Links: open S17 and S27 in a browser. If S15 and S20 work for you, close the "S15/S20 URLs" debt item.
+
+## Verification debt summary
+Open: STAT S6 full text; Becker's S7; McKinsey S11 (85% figure); Cosmos affiliations S23; S15/S20 URLs (now resolving); NAM title hyphenation; lawsuit wording S13 vs S14 (flagged; the Case quotes S13, as AS 3.6 advises). The disclaimers disclose that open items exist.
+
+## Recommendations
+1. Fix W1 and W2. These are two one-line edits that add about 4 words.
+2. Decide on W3 and W4.
+3. Manually check the S17 and S27 links, and close the S15/S20 debt item.
+4. Run verify-all in a fresh session for the independent check the kit calls for, and record it in ai-usage-log.md.
+
+## Pre-Publication Checklist
+- [x] All quotes trace to a named source
+- [x] All statistics trace to a named source
+- [x] Uncited factual claims from run 1 fixed
+- [x] Disclaimers added (classroom use)
+- [x] Word counts within assignment ranges
+- [ ] W1 and W2 one-line fixes
+- [ ] Link check complete (2 of 32 pending a manual check)
+- [ ] Verification debt resolved or disclosed (disclosed; 7 open)
+- [ ] Independent re-verification in a fresh session
+- [ ] Author has read and owns all framing sentences
+
+======================================================================
+
 # verify-all report — Mayo Clinic Platform case study
 Date: 2026-12-15
 Verifier: SAME SESSION AS AUTHOR (self-review). This is a DRAFT CHECK, not independent verification.

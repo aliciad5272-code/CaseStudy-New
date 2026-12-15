@@ -100,7 +100,7 @@ Steve Bethke, a Platform vice president, had said it plainly: "I think we're def
 
 1. **Digital transformation.** Mayo describes a move "from a pipeline to a platform model" [S22]. Which parts of Mayo Clinic Platform are a genuine transformation of how Mayo creates and captures value, and which are existing work done digitally? What changes when a hospital's most valuable asset becomes its data?
 2. **Speed versus safeguards.** Halamka said approving an algorithm for use takes "a week or two" [S1]. The lawsuit alleges that a supervisor resisted sending de-identification processes back to the review board in order to protect Mayo's "competitive advantage" [S13]. These are different reviews. How should an organization decide how much review is enough, and who should make that call?
-3. **Data and consent.** In 2020, STAT reported that Mayo patients were not notified of the data deals or asked to consent to the use of their data [S6]. Is "data behind glass" a sufficient answer to the consent concerns raised since 2020? What would you change?
+3. **Data and consent.** In 2020, STAT reported that Mayo patients were not notified of the data deals or asked to consent to the use of their data [S6]. Is "data behind glass" [S21] a sufficient answer to the consent concerns raised since 2020? What would you change?
 4. **Partners and ownership.** Compare the Google (2019) and Microsoft (2026) partnerships. Does owning the AI model reduce Mayo's dependence on big technology companies, or deepen it?
 5. **The decision.** You are Halamka in December 2026. Which of the options in Section 9 would you choose, and how would you explain it to patients, partners and Mayo's board?
 

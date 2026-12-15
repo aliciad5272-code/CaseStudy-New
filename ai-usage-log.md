@@ -137,6 +137,19 @@ Each session records what was planned, the main actions and prompts, where the A
 
 - Ran export-pdf for all three documents. Claude saved PDF-ready copies to `exports/`, changing formatting only: it added page breaks at major sections and numbered the methodology note "5." to match the contents list. A script confirmed that the Case text was otherwise unchanged. Claude also produced PDFs (Case 7 pages, Supplement 4, Additional Sources 20), with a header and a "For classroom use only" page-number footer. I still need to review the PDFs before I submit them.
 
+- **Independent review (separate Claude session, December 14):** a second Claude session that did not draft the case reviewed all three documents against the source PDFs (`independent-review-2026-12-14.md`). It found nothing invented. It flagged three issues to fix before submission: the lawsuit status may be out of date; Section 1 and Q2 compared two different review processes; and "Mayo disputes all of it" cited the wrong source. That session applied fixes in two rounds:
+  - Section 1 and Q2 now distinguish algorithm approval from IRB review of de-identification.
+  - The denial is cited to S14.
+  - Section 3 now uses the 2025 figures (S3).
+  - The "point solutions" wording now matches S24.
+  - A new analyst voice, Caroline Pearson (PHTI, S31), was added to Section 8.
+  - The unverifiable "this senator" sentence was removed.
+  - Additional Sources was cut to 4,876 words.
+- Asked the drafting session to apply that review's changes. They were already in the files, so it checked them: all 56 Case quotations and 13 Supplement quotations still match their cited sources, including both Pearson quotes, and the 2025 figures (140 countries, nearly 85,000 staff) match S3. It regenerated the three PDFs, which the reviewing session could not do. PDF word counts: Case 2,989 (limit 3,000), Supplement 1,321, Additional Sources 4,554.
+  - **Still open:** check the court docket by hand before submitting. The run-2 verify-all warnings (W1: "data behind glass" needs [S21] in Q3; W2: the KFF timeline row needs the "edited transcript" marker) were not part of the review's edits.
+
+- Applied the two remaining run-2 fixes: Q3's "data behind glass" now cites [S21], and the KFF timeline row in Additional Sources now carries "(edited transcript)". PDFs regenerated. Claude tried to check the Eto docket on CourtListener and through a web search, but the site refused automated access and no news of a ruling turned up. **I still need to check the docket myself before submitting.**
+
 ### Key prompts
 - "Please open ai-usage-log.md and add a new entry for today's session…" (the course's running-log prompt)
 - "Please help me write the Additional Sources document. Start by reviewing what's in sources/ and then compile the key material into a structured bibliography with excerpts and a timeline of significant events."

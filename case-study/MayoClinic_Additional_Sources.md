@@ -428,7 +428,7 @@ Partnership values: the Google (S4) and Microsoft (S22) agreements disclose **no
 | Feb 22, 2026 | Eto files an EEOC charge (right-to-sue letter Apr 17, 2026) | S32 |
 | Mar 3, 2026 | 2025 results: 22 Platform solutions in practice; $9B Bold. Forward. Unbound. program | S3 |
 | Mar 5, 2026 | MPR: Mayo earned $1.5B in 2025; charity care 0.7% of revenue | S33 |
-| May 5, 2026 | Halamka on KFF podcast: "every algorithm at Mayo has a data card" | S1 |
+| May 5, 2026 | Halamka on KFF podcast: "every algorithm at Mayo has a data card" (edited transcript) | S1 |
 | **Jun 2, 2026** | Mayo and Microsoft announce a Mayo-owned frontier AI model for healthcare | S22 |
 | **Jul 2026** (reported Jul 9) | Eto files a federal whistleblower and retaliation lawsuit | S13 |
 | Late Jul 2026 | Mayo files a 33-page memorandum; "categorically denies" the allegations | S14 |
