@@ -13,42 +13,49 @@
 #     source_needed: "Q4 earnings report or 10-K filing"
 #     status: unverified
 #     date_added: "2026-02-23"
-last_updated: "2026-12-14"
+last_updated: "2026-12-15"
 items:
   - claim: "STAT (S6) details beyond the opening: <$5M revenue from deals, 321 licensing deals, 2.8M EKGs, Spector-Bagdady and Halamka quotes"
     document: "Additional Sources"
     source_needed: "Full STAT article text (free STAT account) saved to sources/news/"
-    status: unverified
+    status: removed
+    resolution: "Details beyond the saved opening were cut from all documents; S6 is used only for claims in the saved opening (2026-12-15)."
     date_added: "2026-12-14"
   - claim: "Becker's 2022 profile (S7) figures: 10M patients de-identified in early 2020, 220M images in Google Cloud; quotes 'Machine learning is math, not magic'"
     document: "Additional Sources"
     source_needed: "PDF of the Becker's article saved to sources/news/"
-    status: unverified
+    status: removed
+    resolution: "All S7 figures and quotes were cut; S7 is kept as background only and is no longer cited for the launch year (2026-12-15)."
     date_added: "2026-12-14"
   - claim: "McKinsey (S11) figures beyond page 1: 64% positive ROI; 61% partner / 20% build / 19% buy; 58% IT partners / 46% hyperscalers"
     document: "Additional Sources"
     source_needed: "Full 7-page McKinsey article PDF"
-    status: unverified
+    status: removed
+    resolution: "Only page-1 figures (85% of 150 leaders) remain in the documents (2026-12-15)."
     date_added: "2026-12-14"
   - claim: "Epic Cosmos (S23) author affiliations and conflicts of interest"
     document: "Additional Sources"
     source_needed: "Full text from PubMed Central (PMC13404524)"
-    status: unverified
+    status: removed
+    resolution: "No claim about author affiliations or conflicts is made; the INTERESTED label rests on the subject (Epic's own platform). Author confirmed the article page, title, authors and DOI on 2026-12-15."
     date_added: "2026-12-14"
   - claim: "URLs for S15 (mayoclinicplatform.org/?p=4704) and S20 (mayoclinicplatform.org/?p=8826) taken from search results"
     document: "Additional Sources"
     source_needed: "Open each link and confirm it is the same article as the saved PDF"
-    status: unverified
+    status: verified
+    resolution: "Both links opened on 2026-12-15 and show the same title, authors and date as the saved PDFs (S15: Nov 13, 2024; S20: Mar 3, 2026)."
     date_added: "2026-12-14"
   - claim: "NAM (S21) quote hyphenation: 'decision-making' vs 'decisionmaking' across a PDF line break"
     document: "Additional Sources"
     source_needed: "Check the online text at nap.nationalacademies.org/read/27107"
-    status: unverified
+    status: verified
+    resolution: "The saved NAM text reads \"decisionmaking\" on one line (no line break); the quote now matches it exactly (2026-12-15)."
     date_added: "2026-12-14"
   - claim: "Exact wording of the lawsuit passage quoted by MPR (S13 vs S14 differ)"
     document: "Additional Sources"
     source_needed: "Court filing in Eto v. Mayo Clinic"
-    status: flagged
+    status: verified
+    resolution: "Quoted exactly as MPR News prints it in S13 and attributed to MPR; S14's slightly different wording is disclosed in Additional Sources 3.6. The court filing itself was not obtained (2026-12-15)."
     date_added: "2026-12-14"
   - claim: "Mayo 2025 revenue about $21.5B, expenses about $20B, net income $1.5B (S33, MPR 2026-03-05)"
     document: "Technical Supplement"

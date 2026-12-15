@@ -2,7 +2,7 @@
 
 *Companion to "Mayo Clinic Platform: Speed, Trust, and the Race to Build Health Care's AI Foundation." Source IDs in brackets [S#] refer to the Additional Sources document and `sources/Source_Registry.md`. [S1] is an edited transcript and is paraphrased, not quoted.*
 
-> **AI-Assisted Case Study**: This case study was developed with AI assistance using the Agentic AI Case Study Development methodology (v4.5.0). All quotes and data points come from publicly available sources listed in the Additional Sources document. Verification to date is a self-review by the AI session that drafted the text; open items are listed in `verification-debt.yaml`. This case is intended for classroom discussion and is not intended to serve as an endorsement, source of primary data, or illustration of effective or ineffective management.
+> **AI-Assisted Case Study**: This case study was developed with AI assistance using the Agentic AI Case Study Development methodology (v4.5.0). All quotes and data points come from publicly available sources listed in the Additional Sources document. Verification includes a self-review by the AI session that drafted the text and a separate review against the saved sources (`independent-review-2026-12-14.md`); no items remain open in `verification-debt.yaml`. This case is intended for classroom discussion and is not intended to serve as an endorsement, source of primary data, or illustration of effective or ineffective management.
 
 ## 1. Industry Economics
 

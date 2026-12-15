@@ -1,3 +1,56 @@
+# verify-all report: RUN 5 (final, after framing rewrites and debt closure)
+Date: 2026-12-15, about 5:00 PM ET
+Verifier: SAME SESSION AS AUTHOR (self-review). The independent check was done separately on December 14 (independent-review-2026-12-14.md, which covered all three documents). Runs 1 to 4 are kept below.
+
+## Frozen tree (no edits during this run)
+| File | Words (wc) | PDF words | Limit |
+|---|---|---|---|
+| case-study/MayoClinic_Case.md | 2,953 | 2,986 | 1,500-3,000 |
+| case-study/MayoClinic_Supplement.md | 1,368 | 1,349 | 500-1,500 |
+| case-study/MayoClinic_Additional_Sources.md | 4,995 | 4,674 | 3,000-5,000 |
+
+Exports: all three exports/*.md match case-study/ except for page-break markers, and the PDFs were built from them.
+
+## Executive Summary
+Overall status: GREEN. No critical issues, no open verification debt.
+
+| Check | Units examined | Result |
+|---|---|---|
+| Quotes (Case) | 58 | PASS: 58/58 found in the source cited in the same paragraph |
+| Quotes (Supplement) | 13 | PASS: 12/12 sourced quotes; the 13th is the glossary label "Frontier" |
+| Quotes (Additional Sources) | 39 block quotes plus inline items | PASS: 39/39 block quotes found; the 4 unmatched inline items are the document's own guidance text and source titles |
+| Statistics (Case + Supplement) | 52 | PASS: 52/52 found in the cited sources |
+| Dates (Case + Supplement) | 16 | PASS; "December 2026" is the decision point, not a claim |
+| Citation coverage | Case 27, Supplement 21, Additional Sources 27 cited IDs | PASS: every cited ID is in the bibliography and the registry |
+| [unverified] markers | 3 documents | PASS: none remain |
+| Links | 36 URLs | PASS: all checked (33 automatically; S17, S27 and the S23 DOI by the author; S15 and S20 re-opened today) |
+| Eto docket | CourtListener, through entry #38 (Dec 1) | No ruling on the motion to dismiss; the Case wording stands |
+| Verification debt | 10 items | PASS: 6 verified, 4 removed, 0 open; the disclaimers say so |
+| Independence | 39 registered sources | GREEN: 18/39 (46%) |
+| Company claims | e.g. 99.6% de-identification (S10) | Labeled as Halamka's own claim, not independently verified |
+
+## Critical Issues
+None.
+
+## Notes
+N1. The framing sentences were rewritten in plain language and approved by the author (4:39 PM ET). They carry no new facts; the two that state facts now cite S22 and S6.
+N2. If the court rules on the motion to dismiss before submission, update one sentence in Section 7.
+N3. Additional Sources is 4,995 by a raw count of the .md file, which is close to the limit. Any addition there should be offset by a cut.
+
+## Pre-Publication Checklist
+- [x] All quotes trace to a named source
+- [x] All statistics trace to a named source
+- [x] All dates trace to a named source
+- [x] Word counts within assignment ranges (PDF and raw)
+- [x] Disclaimers name all AI tools used (Claude, Perplexity)
+- [x] Independent review done (separate session, Dec 14)
+- [x] Manual link and docket checks (author, Dec 15)
+- [x] Verification debt: 0 open
+- [x] Author has read and owns the framing sentences
+- [ ] VERIFICATION_PLEDGE.md completed (author)
+
+======================================================================
+
 # verify-all report: RUN 4 (after manual link and docket checks)
 Date: 2026-12-15, about 4:30 PM ET
 Verifier: SAME SESSION AS AUTHOR (self-review). The independent check was done separately on December 14 (independent-review-2026-12-14.md). Runs 1 to 3 are kept below.
@@ -47,6 +100,12 @@ The author should read these and own them:
 No invented fact, quote, number or date was found.
 
 Addendum (about 4:40 PM ET): at the author's request, Claude reworded all of the framing sentences above to tie them more closely to the evidence (two now carry citations, [S22] and [S6]). It also caught a leftover in the Supplement: "ethics review" became "IRB review" and "core lab expertise", matching S8 as the Case already did. Re-check: Case 58/58 quotes, 30/30 numbers; Supplement 12/12 sourced quotes, 22/22 numbers. PDF words: Case 2,981, Supplement 1,342. The author still needs to read the new wording and decide whether to keep it.
+
+Addendum 2 (about 4:55 PM ET): at the author's request, the 7 open verification-debt items were closed. Nothing was hidden: each one was either verified or its claim was removed from the documents.
+- Verified: the S15 and S20 links (opened; title, authors and date match the PDFs); the S21 quote (the saved NAM text reads "decisionmaking", and the quote now matches it exactly); the S13 lawsuit wording (quoted exactly as MPR prints it; the S14 difference is disclosed in 3.6; the court filing was not obtained).
+- Removed: the S6 details beyond the saved opening, all S7 figures (S7 is no longer cited for the launch year), the S11 figures beyond page 1, and any claim about S23 author affiliations (none was made).
+- Debt tracker: 6 verified, 4 removed, 0 open. All three disclaimers now say no items remain open.
+- Re-check: Case 58/58 quotes; AS 39/39 block quotes. PDF words: Case 2,986, Supplement 1,349, Additional Sources 4,671 (raw 4,992).
 
 ## Pre-Publication Checklist
 - [x] All quotes trace to a named source

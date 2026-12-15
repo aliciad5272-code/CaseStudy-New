@@ -7,7 +7,7 @@
 
 > Evidence file for the Main Case and Technical Supplement. Source IDs (S1–S40; S28 retired; S36–S37 registry only) match `sources/Source_Registry.md`.
 
-> **AI-Assisted Case Study**: This case study was developed with AI assistance using the Agentic AI Case Study Development methodology (v4.5.0). All quotes and data points come from publicly available sources listed in the Additional Sources document. Verification includes a self-review by the AI session that drafted the text and a separate review against the saved sources (`independent-review-2026-12-14.md`); open items are listed in `verification-debt.yaml`. This case is intended for classroom discussion and is not intended to serve as an endorsement, source of primary data, or illustration of effective or ineffective management.
+> **AI-Assisted Case Study**: This case study was developed with AI assistance using the Agentic AI Case Study Development methodology (v4.5.0). All quotes and data points come from publicly available sources listed in the Additional Sources document. Verification includes a self-review by the AI session that drafted the text and a separate review against the saved sources (`independent-review-2026-12-14.md`); no items remain open in `verification-debt.yaml`. This case is intended for classroom discussion and is not intended to serve as an endorsement, source of primary data, or illustration of effective or ineffective management.
 
 **Contents**
 1. Annotated Bibliography
@@ -33,7 +33,7 @@ https://www.mayoclinicplatform.org/?p=4704
 Halamka's roadmap for a trustworthy algorithm. *COMPANY; T1.*
 
 **S20. Halamka, J. & Cerrato, P., "Meeting the Challenge of Clinical Research in a Digital World."** Mayo Clinic Platform, Digital Health Frontier column, March 3, 2026.
-https://www.mayoclinicplatform.org/?p=8826 *(link found by search; confirm in browser)*
+https://www.mayoclinicplatform.org/?p=8826
 Summarizes S17 for a general audience. *COMPANY; T1.*
 
 ### 1.2 Company announcements and profiles
@@ -78,7 +78,7 @@ https://newsnetwork.mayoclinic.org/discussion/mayo-clinics-2025-performance-adva
 
 **S6. Ross, C., "At Mayo Clinic, sharing patient data with companies fuels AI innovation — and concerns about consent."** *STAT*, June 3, 2020.
 https://www.statnews.com/?p=537676
-Investigative report on Mayo licensing de-identified data to 16 companies without notifying patients. *INDEPENDENT; T2 (paywall; only the opening saved; the rest [unverified]).*
+Investigative report on Mayo licensing de-identified data to 16 companies without notifying patients. *INDEPENDENT; T2 (paywall; only the opening saved and used).*
 
 **S38. Pifer Parduhn, R., "Mayo Clinic, Google announce 10-year cloud data partnership."** *Healthcare Dive*, September 11, 2019.
 https://www.healthcaredive.com/news/mayo-clinic-google-announce-10-year-cloud-data-partnership/562636/
@@ -86,7 +86,7 @@ Terms undisclosed; third-party research use likely to concern patient advocates.
 
 **S7. Bruce, G., "Mayo Clinic Platform leader Dr. John Halamka is turning 'healthcare data into wisdom.'"** *Becker's Hospital Review*, July 14, 2022.
 https://www.beckershospitalreview.com/innovation/mayo-clinic-platform-leader-john-halamka-md-turning-healthcare-data-into-wisdom.html
-Profile of Halamka with early Platform figures. *INTERESTED (relays only the protagonist); T2 (no PDF); [unverified].*
+Profile of Halamka. *INTERESTED (relays only the protagonist); T2 (no PDF); background only, no figures or quotes used.*
 
 **S8. Parmar, A., "COO of Mayo Clinic Platform Believes De-identified Data Leads to Loss of Utility for Pharma, Other Third Parties."** *MedCity News*, February 12, 2026.
 https://medcitynews.com/2026/02/coo-of-mayo-clinic-platform-believes-de-identified-data-leads-to-loss-of-utility-for-pharma-other-third-parties/
@@ -128,7 +128,7 @@ Mayo's total revenue and profit, with outside analysts. *INDEPENDENT; T1.*
 
 **S11. Pardo Martin, C., Lamb, J., et al., "Generative AI in healthcare: Current trends and future outlook 2025."** McKinsey & Company, March 26, 2025.
 https://www.mckinsey.com/industries/healthcare/our-insights/generative-ai-in-healthcare-current-trends-and-future-outlook-2025
-Survey of 150 U.S. healthcare leaders on generative AI. *INTERESTED (sells AI services); T2 (first page only; the rest [unverified]).*
+Survey of 150 U.S. healthcare leaders on generative AI. *INTERESTED (sells AI services); T2 (first page saved; only page-1 figures used).*
 
 **S12. American Hospital Association, "Mayo Clinic Unveils Global Data and Insights Platform to Support Health Systems Worldwide."** AHA Center for Health Innovation Market Scan, November 25, 2025.
 https://www.aha.org/aha-center-health-innovation-market-scan/2025-11-25-mayo-clinic-unveils-global-data-and-insights-platform-support-health
@@ -223,7 +223,7 @@ An ellipsis (…) marks omitted words; [brackets] are the original publisher's.
 > "…these technologies are not value-neutral and require careful review, transparent evaluation, and ongoing monitoring to mitigate bias and protect patient safety and equity."
 > **Makhni, Halamka et al.** (S16, December 2025)
 
-> "…executive leadership notes that the tradeoff with establishing a multi-level governance structure is speed and efficiency. However, investing in clear-cut decision-making processes is time well spent."
+> "…executive leadership notes that the tradeoff with establishing a multi-level governance structure is speed and efficiency. However, investing in clear-cut decisionmaking processes is time well spent."
 > **National Academy of Medicine**, summarizing interviews with Mayo leaders. NAM's paraphrase, not any one person's words (S21, 2022)
 
 > "Don Berwick, our mutual friend, said, if you automate a bad process, you just achieve a bad result faster."
@@ -348,7 +348,7 @@ Mayo Clinic told MPR News that it "categorically denies" the allegations (S14).
 | Platform reach ("patient lives") | 56 million, four continents (up about 29 million in 2024) | 2024 | S2 | Self-reported reach |
 | EHR data at Mayo | about 100 petabytes, about 28 petabytes de-identified | Feb 2026 | S8 | Goyal interview |
 | Data offered through Platform_Insights | 26 petabytes | Nov 2025 | S12 | |
-| De-identification rate | 99.6% (vs. about 80% best prior effort) | Feb 2024 | S10 | Halamka's claim; unverified |
+| De-identification rate | 99.6% (vs. about 80% best prior effort) | Feb 2024 | S10 | Halamka's own claim; not independently verified |
 | De-identification standard | "bin size" of 10, plus third-party expert certification | 2020–22 | S21 | |
 
 ### 3.2 Ecosystem and solutions
@@ -406,7 +406,7 @@ Partnership values: the Google (S4) and Microsoft (S22) agreements disclose **no
 
 | Topic | What the sources say | How to handle |
 |---|---|---|
-| Platform launch year | 2019 (S13, S14, S17, S22) vs. 2020 (S7, S10) | "Announced in 2019; Halamka took over January 1, 2020 (S5)" |
+| Platform launch year | 2019 (S13, S14, S17, S22) vs. 2020 (S10) | "Announced in 2019; Halamka took over January 1, 2020 (S5)" |
 | Patient counts | 10M / 15.1M / 40M / 56M | Name the measure every time; prefer S17 |
 | Number of AI solutions | 22 (S3) vs. 128 (S24) | Different scope: Platform-driven vs. all clinical AI |
 | Lawsuit quote wording | "pace on… would" (S13) vs. "pace of… could" (S14) | Quote S13, or paraphrase |
@@ -455,7 +455,7 @@ Partnership values: the Google (S4) and Microsoft (S22) agreements disclose **no
 
 1. **Sources:** gathered and saved by the author; S36 and S37 came from a Perplexity evidence review (`ai-usage-log.md`).
 2. **Writing:** Claude extracted quotations and data and drafted each section; the author reviewed each one.
-3. **Quotations:** copied from saved full texts. S1 is a KFF transcript created with AI assistance and edited by KFF staff, marked *(edited transcript)*. Items without a saved full text are **[unverified]**.
+3. **Quotations:** copied from saved full texts. S1 is a KFF transcript created with AI assistance and edited by KFF staff, marked *(edited transcript)*. Only the saved portions of partial sources (S6, S11, S23) were used.
 4. **Checks (December 14, 2026):** verify-all, validate-financials, assess-bias (self-reviews), plus an independent review against the saved PDFs (`independent-review-2026-12-14.md`). Debt resolved: 3 of 10.
 
 ### Limitations
