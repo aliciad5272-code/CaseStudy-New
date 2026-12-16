@@ -348,3 +348,5 @@ Most of my GitHub Desktop commits were saved with the message "update". Commits 
 | 18 | Dec 16, 9:02 AM | b2dda35 | update | Session 4: docket re-check and report fact-check |
 
 From now on, each commit gets a descriptive message in GitHub Desktop.
+- **Committed and pushed** (9:35 AM) with a descriptive message: "Session 4: report fact-check". Claude confirmed that GitHub has the same latest commit as my computer (c0c0aa4).
+- **Made the repository public** (9:38 AM). Claude confirmed it can be read without my account: the public repo shows my latest commit (c0c0aa4).
