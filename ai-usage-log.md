@@ -315,10 +315,10 @@ Each session records what was planned, the main actions and prompts, where the A
   - Two-page report written, fact-checked against the log and revised.
   - Final PDFs confirmed in `exports/`.
   - GitHub repository link: https://github.com/aliciad5272-code/CaseStudy-New
+  - All work committed and pushed. The final commit, "Made it Public" (cf613a1), is on GitHub, and the repository is public.
 - **Next:**
-  - Commit and push this log and all final files in GitHub Desktop.
-  - Make the repository public and test the link in a private window.
-  - Submit on Canvas: the report PDF, the three case PDFs and the repository link.
+  - Submit on Canvas: the report PDF, the three case PDFs from `exports/` and the repository link (https://github.com/aliciad5272-code/CaseStudy-New).
+  - Optional, before the deadline: re-check the Eto docket. If the court has ruled, update one sentence in Section 7 and re-export the Case PDF.
 
 ---
 
@@ -350,3 +350,4 @@ Most of my GitHub Desktop commits were saved with the message "update". Commits 
 From now on, each commit gets a descriptive message in GitHub Desktop.
 - **Committed and pushed** (9:35 AM) with a descriptive message: "Session 4: report fact-check". Claude confirmed that GitHub has the same latest commit as my computer (c0c0aa4).
 - **Made the repository public** (9:38 AM). Claude confirmed it can be read without my account: the public repo shows my latest commit (c0c0aa4).
+- **Session closed** (11:02 AM). The final commit "Made it Public" (cf613a1) was pushed. Claude confirmed that GitHub and my computer match.
