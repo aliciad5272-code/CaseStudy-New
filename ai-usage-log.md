@@ -296,3 +296,55 @@ Each session records what was planned, the main actions and prompts, where the A
 - Opened the session with the running-log prompt.
 - **Docket re-check (my own, 8:10 AM):** I opened the Eto v. Mayo Clinic docket on CourtListener myself, because Claude cannot reach the site. There is nothing after entry #38 (Dec 1, 2026) and no ruling on the motion to dismiss. The Case wording in Section 7 ("As of late November, no ruling had been reported") stays as it is, and no documents changed.
 - **Prompt:** I uploaded my two-page report draft ("Mayo Clinic Platform: Who Decides When AI Is Ready?") and asked Claude to fact-check it against this log and the case files. Claude flagged facts to correct but did not rewrite my reflection: assess-bias was MEDIUM, not green; the old pre-publication checklist came from an earlier verify-all run, not verification-debt.yaml; the 7 debt items were closed by verifying or cutting claims, not by uploading new PDFs; the word-count screenshot shows an outdated 5,214 for Additional Sources (final 4,674); plus typos, and a suggestion to add specific AI errors I caught.
+- Revised my two-page report after the fact-check (9:03 AM). Asked for my GitHub link: https://github.com/aliciad5272-code/CaseStudy-New. Before submitting, I need to commit and push in GitHub Desktop and make the repository public.
+- Confirmed with Claude that the three PDFs in `exports/` are the final versions: Case 2,986 words, Supplement 1,349, Additional Sources 4,674. Claude spot-checked each PDF for the latest edits.
+
+### Key prompts
+- The running-log prompt (to open the session).
+- "let do number 2" (the docket re-check), then "there is nothing after December 1".
+- Uploaded my report draft for a fact-check against this log.
+- "Now I need the link to my GitHub" and "are the most recent PDFs in the export folder"
+
+### Where AI helped / where I intervened
+- **Helped:** Claude checked my report against the log and caught factual slips in my own writing. For example, assess-bias was MEDIUM, not green; the old checklist came from an earlier verify-all run, not verification-debt.yaml; and my word-count screenshot was out of date. It flagged them without rewriting my reflection.
+- **Intervened / verified myself:** Claude cannot open CourtListener, so I checked the docket myself and found no ruling after Dec 1. I revised the report myself.
+
+### Closing entry: Session 4
+- **Completed:**
+  - Docket re-checked: no ruling, so the case is unchanged.
+  - Two-page report written, fact-checked against the log and revised.
+  - Final PDFs confirmed in `exports/`.
+  - GitHub repository link: https://github.com/aliciad5272-code/CaseStudy-New
+- **Next:**
+  - Commit and push this log and all final files in GitHub Desktop.
+  - Make the repository public and test the link in a private window.
+  - Submit on Canvas: the report PDF, the three case PDFs and the repository link.
+
+---
+
+## Commit history with descriptive names
+
+Most of my GitHub Desktop commits were saved with the message "update". Commits that have already been pushed can't be renamed without rewriting the repository's history, so the original messages stay as they are. Claude read each commit's list of changed files, and this table gives each one a descriptive name. Times are Eastern.
+
+| # | Date and time | Commit | Original message | Descriptive name (what changed) |
+|---|---|---|---|---|
+| 1 | Dec 14, 4:28 PM | d5164c8 | Update | Set up the starter kit: saved the original quickstart and starter-prompt files and updated them |
+| 2 | Dec 14, 4:32 PM | bf90b41 | configuration | Configure the case (case-config.yaml) and start ai-usage-log.md |
+| 3 | Dec 14, 5:09 PM | ea0b0f3 | sources | Register the first 14 sources and run assess-sources |
+| 4 | Dec 14, 5:46 PM | be31d03 | update | Save the source PDFs next to each note, add more sources, and update the registry |
+| 5 | Dec 14, 6:04 PM | b567571 | update | Draft the Main Case and Additional Sources; start the verification-debt tracker |
+| 6 | Dec 14, 6:55 PM | 2c7b829 | update | Draft the Technical Supplement and add 10 more sources (JMIR, Fierce, WPR, Duke-Margolis, PHTI, CMS, FDA and others) |
+| 7 | Dec 14, 7:16 PM | 22c5fc8 | update (merge) | Merge the Perplexity evidence review: audited financials, the court docket and the CMS and FDA PDFs |
+| 8 | Dec 14, 7:20 PM | e69d9c3 | Delete 2026-04_ACM-CSCW… | Remove the retired source S28 |
+| 9 | Dec 14, 7:37 PM | 8a05695 | update | Run verify-all and assess-bias, and revise all three documents |
+| 10 | Dec 14, 8:08 PM | 7131ba8 | update | Independent review in a separate Claude session; first PDF exports |
+| 11 | Dec 14, 8:18 PM | a17ff76 | update | Verify-all run 2 fixes; re-export the PDFs |
+| 12 | Dec 14, 8:23 PM | 2450cd4 | update | Further edits to the Case and Supplement; re-export |
+| 13 | Dec 15, 4:14 PM | 1ffcce8 | update | Add Perplexity to the disclaimers; add regulator, patient-advocate and federal sources (S38–S40) |
+| 14 | Dec 15, 4:17 PM | 75ecc04 | update | Verify-all run 3 (GREEN) and its edits (IRB wording; Supplement softened) |
+| 15 | Dec 15, 4:39 PM | 71058c7 | update | Manual link and docket checks, Lancet DOI, verify-all run 4, plain-language framing sentences |
+| 16 | Dec 15, 5:01 PM | b96b7f6 | update | Close all 7 verification-debt items; verify-all run 5 (final, GREEN) |
+| 17 | Dec 15, 5:24 PM | 43b8ce5 | update | Sign VERIFICATION_PLEDGE.md; Session 3 closing entry |
+| 18 | Dec 16, 9:02 AM | b2dda35 | update | Session 4: docket re-check and report fact-check |
+
+From now on, each commit gets a descriptive message in GitHub Desktop.
