@@ -277,3 +277,22 @@ Each session records what was planned, the main actions and prompts, where the A
   - Commit and push everything in GitHub Desktop, then make the repository public.
   - Before submitting, re-check the Eto docket. If the court has ruled, update one sentence in Section 7.
   - Submit the report PDF, the three case PDFs and the public repo link on Canvas.
+
+---
+
+## Session 4 — December 16, 2026, 8:06 AM ET
+
+**Tool:** Claude (Claude Code session working in the local repository folder)
+
+**Where we left off:** The three case documents passed the final verify-all (run 5, GREEN, 0 open verification debt), the PDFs are exported and the verification pledge is signed; only the two-page report, the final commit and push, and making the repository public remain.
+
+**Plan for today:**
+- Write the two-page report on how AI was used (in my own words), using the outline from Session 3 and the examples in this log.
+- Re-check the Eto v. Mayo Clinic docket before submitting, and update Section 7 only if the court has ruled.
+- Commit and push everything in GitHub Desktop, then make the repository public.
+- Submit the report PDF, the three case PDFs and the repository link on Canvas.
+
+### Actions taken
+- Opened the session with the running-log prompt.
+- **Docket re-check (my own, 8:10 AM):** I opened the Eto v. Mayo Clinic docket on CourtListener myself, because Claude cannot reach the site. There is nothing after entry #38 (Dec 1, 2026) and no ruling on the motion to dismiss. The Case wording in Section 7 ("As of late November, no ruling had been reported") stays as it is, and no documents changed.
+- **Prompt:** I uploaded my two-page report draft ("Mayo Clinic Platform: Who Decides When AI Is Ready?") and asked Claude to fact-check it against this log and the case files. Claude flagged facts to correct but did not rewrite my reflection: assess-bias was MEDIUM, not green; the old pre-publication checklist came from an earlier verify-all run, not verification-debt.yaml; the 7 debt items were closed by verifying or cutting claims, not by uploading new PDFs; the word-count screenshot shows an outdated 5,214 for Additional Sources (final 4,674); plus typos, and a suggestion to add specific AI errors I caught.
