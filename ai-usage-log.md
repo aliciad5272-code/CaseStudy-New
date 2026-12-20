@@ -396,3 +396,5 @@ From now on, each commit gets a descriptive message in GitHub Desktop.
      - All other links, 29 web links plus every file link, are still checked.
 - **Where I verified:** the skip list covers only the sites that failed in my own run log, plus sites I had already verified by hand. No source link was removed or changed.
 - **Next:** commit and push in GitHub Desktop, then open the Actions tab and confirm Validate Links shows a green check. If any other site still fails, send the error lines to Claude.
+- **Result (6:04 AM ET):** I pasted the new settings into `validate-links.yml` on github.com and committed them to main. The Validate Links check now shows a **green check**. All links pass, or are skipped with a hand-checked note.
+- **Session 5 closing:** the link-check email is resolved. Next: Fetch and Pull in GitHub Desktop, then commit and push this log update.
