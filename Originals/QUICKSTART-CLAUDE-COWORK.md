@@ -4,7 +4,7 @@ This guide walks you through building your Harvard Business School (HBS)-style c
 
 No terminal. No command-line tools. No extensions to install beyond Claude itself.
 
-NOTE: See **[WORKFLOW.md](WORKFLOW.md)** in the repository for more guidance about the process you can use for building your business case.
+NOTE: See **[WORKFLOW.md](../WORKFLOW.md)** in the repository for more guidance about the process you can use for building your business case.
 
 ---
 
@@ -82,7 +82,7 @@ This produces the iterative, timestamped log the assignment requires and serves 
 
 ## Step 5: Configure Your Case Study
 
-*<mark>**NOTE**</mark>: Additional guidance on the process you can take to build the case can be found in [WORKFLOW.md](WORKFLOW.MD).*
+*<mark>**NOTE**</mark>: Additional guidance on the process you can take to build the case can be found in [WORKFLOW.md](../WORKFLOW.md).*
 
 Tell Claude about your company and DT initiative. In the Cowork chat, say:
 

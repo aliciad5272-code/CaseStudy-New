@@ -134,7 +134,7 @@ Survey of 150 U.S. healthcare leaders on generative AI. *INTERESTED (sells AI se
 https://www.aha.org/aha-center-health-innovation-market-scan/2025-11-25-mayo-clinic-unveils-global-data-and-insights-platform-support-health
 Industry association brief on Platform_Insights (26 petabytes of clinical data). *INDEPENDENT; T1.*
 
-**S16. Makhni, S., Rico, J., Cerrato, P., … Otley, C., Halamka, J., et al., "A Comprehensive Approach to Responsible AI Development and Deployment."** *Mayo Clinic Proceedings: Digital Health* 3(4):100294, December 2025 (online November 4, 2025). doi:10.1016/j.mcpdig.2025.100294
+**S16. Makhni, S., Rico, J., Cerrato, P., … Otley, C., Halamka, J., et al., "A Comprehensive Approach to Responsible AI Development and Deployment."** *Mayo Clinic Proceedings: Digital Health* 3(4):100294, December 2025 (online November 4, 2025). https://doi.org/10.1016/j.mcpdig.2025.100294
 https://pmc.ncbi.nlm.nih.gov/articles/PMC12634285
 Peer-reviewed paper setting out the Platform's four-phase responsible-AI framework. *COMPANY (Platform authors); T1.*
 
@@ -146,7 +146,7 @@ Peer-reviewed paper with the most precise data counts (15.1 million patients) an
 https://nap.nationalacademies.org/read/27107
 Policy case study of "data behind glass," de-identification and governance (One Table, the DaTA patient board). *INDEPENDENT publisher, though built on Mayo interviews; T1.*
 
-**S27. Spichak, S., "The First Lawsuits at the Center of Medical AI Adoption."** *Journal of Medical Internet Research* 28:e116575, November 24, 2026. doi:10.2196/116575
+**S27. Spichak, S., "The First Lawsuits at the Center of Medical AI Adoption."** *Journal of Medical Internet Research* 28:e116575, November 24, 2026. https://doi.org/10.2196/116575
 https://www.jmir.org/2026/1/e116575
 Journal feature placing the Eto case among the first medical-AI lawsuits, with its status. *INDEPENDENT; T1.*
 
