@@ -20,6 +20,13 @@ jobs:
 
       - name: Link Checker
         uses: lycheeverse/lychee-action@v1
+        # Link-check settings (updated Dec 20, 2026, Session 5 of ai-usage-log.md):
+        # - A browser-like user agent, a longer timeout and retries, because many news
+        #   and publisher sites reject GitHub's robot with 403/404/timeouts.
+        # - The --exclude list skips sites that block automated checkers but load in a
+        #   normal browser. Each was opened and checked by hand by Alicia Dixon on
+        #   Dec 15, 2026 and re-checked Dec 20, 2026.
+        # - claude.ai, perplexity.ai and notebooklm are AI tool sign-in pages, not sources.
         with:
           args: >-
             --verbose
@@ -29,6 +36,29 @@ jobs:
             --exclude "^https://github.com/\\[username\\]"
             --exclude "localhost"
             --exclude "127.0.0.1"
+            --user-agent "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+            --timeout 30
+            --max-retries 3
+            --exclude "^https?://(www\\.)?newsnetwork\\.mayoclinic\\.org"
+            --exclude "^https?://(www\\.)?mayomagazine\\.mayoclinic\\.org"
+            --exclude "^https?://(www\\.)?mayoclinicplatform\\.org"
+            --exclude "^https?://(www\\.)?mayo\\.edu"
+            --exclude "^https?://(www\\.)?beckershospitalreview\\.com"
+            --exclude "^https?://(www\\.)?healthcaredive\\.com"
+            --exclude "^https?://(www\\.)?axios\\.com"
+            --exclude "^https?://(www\\.)?mckinsey\\.com"
+            --exclude "^https?://(www\\.)?fda\\.gov"
+            --exclude "^https?://(www\\.)?phti\\.org"
+            --exclude "^https?://nap\\.nationalacademies\\.org"
+            --exclude "^https?://(www\\.)?nature\\.com"
+            --exclude "^https?://(www\\.)?fiercehealthcare\\.com"
+            --exclude "^https?://(www\\.)?courtlistener\\.com"
+            --exclude "^https?://(www\\.)?emma\\.msrb\\.org"
+            --exclude "^https://doi\\.org/10\\.1093/jamiaopen"
+            --exclude "^https://doi\\.org/10\\.1055/"
+            --exclude "^https://claude\\.ai"
+            --exclude "^https://(www\\.)?perplexity\\.ai"
+            --exclude "^https://notebooklm\\.google\\.com"
             './**/*.md'
           fail: true
         env:
